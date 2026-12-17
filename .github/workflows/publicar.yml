@@ -1,0 +1,20 @@
+name: publicar
+# Dispara uma publicação do site (Cloudflare Pages) depois da coleta diária de dados.
+# Requer o segredo CF_DEPLOY_HOOK (URL do deploy hook do projeto no Cloudflare). Sem ele, não faz nada.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "41 10 * * *"
+permissions:
+  contents: read
+jobs:
+  disparar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Deploy hook
+        env:
+          HOOK: ${{ secrets.CF_DEPLOY_HOOK }}
+        run: |
+          if [ -z "$HOOK" ]; then echo "CF_DEPLOY_HOOK não configurado; nada a fazer"; exit 0; fi
+          curl -fsS -X POST "$HOOK" > /dev/null && echo "publicação solicitada"
