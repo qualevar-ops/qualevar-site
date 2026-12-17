@@ -1,6 +1,6 @@
 # Relatório comercial
 
-Gerado em 2026-12-17T10:24Z pelo workflow de ofertas. Nada aqui é manual: a coleta roda 3 vezes ao dia.
+Gerado em 2026-12-17T22:14Z pelo workflow de ofertas. Nada aqui é manual: a coleta roda 3 vezes ao dia.
 
 ## Indicadores
 
@@ -78,21 +78,21 @@ Gerado em 2026-12-17T10:24Z pelo workflow de ofertas. Nada aqui é manual: a col
 
 ### Amostra de vínculos (conferência manual)
 
-- ean · MacBook Air Apple 13" Chip M5, CPU de 10 Núcleos, GPU de 10 Núcleos, Neural Engine de 24 N → apple-mdhd4bza
-- ean · Memória RAM Para Notebook Kingston Fury Impact, 8GB, 3200MHz, DDR4, CL20 - KF432S20IB/8 → kingston-kf432s20ib8
-- ean · Notebook Gamer MSI Cyborg 15 Intel Core i7-13, 16GB RAM, SSD 512GB, 15.6" FHD 144Hz, GeFor → msi-9s715k1111462
-- ean · Memória RAM para Notebook Rise Mode Value Series, 4GB, 1600MHz, DDR3, CL11 - RM-D3-4G1600N → rise-mode-rmd34g1600nl
-- ean · Notebook Acer AG15-71P-71YM CI713620H, 16GB, 512GB SSD, WNHPSL64, 15.6" FHD, Windows 11, C → acer-nxjf6al009
-- ean · Robô Aspirador e Passa Pano KABUM! smart K800, Mapeia a Laser, 5 Modos de Limpeza, 5000Pa, → kabum-smart-ksar800pt
-- ean · Mesa Multivisão para Notebook NT-HOME Preto - 34219 → multivisao-nthome
-- ean · Memória RAM Para Notebook Lexar, 8GB, 3200MHz, DDR4, CL22, Preto - LD4AS008G-B3200GSST → lexar-ld4as008gb3200gsst
+- ean · Microfone Supercardioide Sennheiser, Compacto, Direcional, Kit Mobile MKE 200: Clip para S → sennheiser-509256
+- ean · Notebook Copilot+ Lenovo IdeaPad Slim 3x, Snapdragon X, 16GB RAM, SSD 1TB, 15.3 WUXGA, Win → lenovo-83tw0003bo
+- ean · Mochila Gamer Rise Mode para Notebook até 15.6", Expansível, Style 03 Backpack, Preto - RM → rise-mode-rmbpst03b
 - ean · Base para Notebook 15,6´ C3Tech - NBC-50V2BK → c3tech-nbc50v2bk
-- ean · Notebook ASUS TUF Gaming F16 Intel Core 5 210H, RTX 4050, 8GB, 512GB SSD, KeepOS/Linux,16. → asus-90nr0n06m005t0
-- ean · Headset Gamer Corsair HS35 V2, Neodímio de 50mm, Com Microfone, Para PC, Mac, Consoles e C → corsair-ca9011377na
-- ean · Memória para Notebook Corsair Vengeance, 48GB (1x48GB), 4800MHz, DDR5, CL40, Preto - CMSX4 → corsair-cmsx48gx5m1a4800c40
-- ean · Notebook Lenovo IdeaPad Slim 3, i7-13620H, 8GB DDR5, 512GB SSD, 15.6" FHD, W11, Cinza - 83 → lenovo-83ns0004br
-- ean · Notebook Gamer Gigabyte Gaming A18, 18" QHD+ 165Hz, AMD Ryzen 7 260, 32GB, 1TB SSD, NVIDIA → gigabyte-9rga8ab7whkdjh4us0x0
-- ean · Robô Aspirador de Pó e Passa Pano KABUM! smart K1000, Mapeamento, MOP rotativo, até 7000PA → kabum-smart-ksar1000pt
+- ean · Memória RAM Para Notebook Adata XPG, 8GB, 5600MHz, DDR5, CL46 - AD5S56008G-S → adata-ad5s56008gs
+- ean · Robô Aspirador de Pó e Passa Pano KABUM! smart K1100, Mapeamento, MOP rotativo, Autolimpan → kabum-smart-ksar110020br
+- ean · Memória RAM para Notebook Kingston Fury Impact, 32GB, 4800MHz, CL38, DDR5 - KF548S38IB-32 → kingston-kf548s38ib32
+- ean · Robô Aspirador e Passa Pano KABUM! smart K800 Pro, Mapeia a Laser, Autolimpante, Recarga a → kabum-smart-ksar81010br
+- ean · Memória RAM Para Notebook Adata XPG, 16GB, 4800MHz, DDR5, CL42 - AD5S480016G-S → adata-ad5s480016gs
+- ean · Notebook Gamer MSI Thin A15 Amd Ryzen 7-7735hs, 16gb Ram, Ssd 512gb, 15.6" Ips Fhd 144hz,  → msi-9s716rk11279
+- ean · Mesa Multivisão para Notebook NT-HOME Preto - 34219 → multivisao-nthome
+- ean · Mochila Gamer Rise Mode para Notebook até 15.6", Expansível, Style 02 Backpack, Preto - RM → rise-mode-rmbpst02b
+- ean · Robô Aspirador de Pó e Passa Pano KABUM! smart K1100, Mapeamento, MOP rotativo, Autolimpan → kabum-smart-ksar110020pt
+- ean · Robô Aspirador de Pó e Passa Pano KABUM! smart K1100, Mapeia, MOP rotativo, Autolimpante,  → kabum-smart-ksar110020cz
+- ean · Memória RAM Para Notebook Kingston Fury Impact, 8GB, 3200MHz, DDR4, CL20 - KF432S20IB/8 → kingston-kf432s20ib8
 
 ## Links
 
