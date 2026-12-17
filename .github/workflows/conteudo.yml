@@ -1,0 +1,68 @@
+name: conteudo
+# Redes sociais: gera as artes e vídeos dos próximos dias a partir do calendário e dos dados publicados,
+# e publica as peças do dia pelas APIs oficiais quando as credenciais existem.
+on:
+  schedule:
+    - cron: "17 8 * * *"   # 05:17 em Brasília: gera D+0 a D+3
+    - cron: "47 14 * * *"  # 11:47 em Brasília: publica as peças das 12h
+    - cron: "47 21 * * *"  # 18:47 em Brasília: publica os Reels das 19h
+  workflow_dispatch:
+    inputs:
+      slug: {description: "gerar só esta peça (opcional)", required: false}
+      publicar: {description: "publicar as peças de hoje", type: boolean, default: false}
+      amostras: {description: "gerar as amostras da linha visual 2 (fotos e narração)", type: boolean, default: false}
+permissions: {contents: write}
+concurrency: {group: conteudo, cancel-in-progress: false}
+jobs:
+  conteudo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - name: Preparar navegador e ffmpeg
+        if: github.event.schedule == '17 8 * * *' || github.event_name == 'workflow_dispatch'
+        run: |
+          npm i --no-save --no-package-lock playwright@1
+          npx playwright install --with-deps chromium
+          sudo apt-get install -y -qq ffmpeg > /dev/null
+      - name: Amostras da linha visual 2
+        if: inputs.amostras
+        run: |
+          python3 -m pip install -q --break-system-packages piper-tts
+          mkdir -p .cache/voz
+          for f in pt_BR-faber-medium.onnx pt_BR-faber-medium.onnx.json; do curl -sSL -o .cache/voz/$f "https://huggingface.co/rhasspy/piper-voices/resolve/main/pt/pt_BR/faber/medium/$f"; done
+          node scripts/social/amostras.mjs --voz .cache/voz/pt_BR-faber-medium.onnx
+      - name: Gerar peças
+        if: github.event.schedule == '17 8 * * *' || github.event_name == 'workflow_dispatch' && !inputs.amostras
+        run: |
+          # Linha visual 3 (aprovada em 07/12/2026): lote do Instagram + agenda. O gerar.mjs (linha 2) fica só para uso manual.
+          python3 -m pip install -q --break-system-packages piper-tts
+          mkdir -p .cache/voz
+          for f in pt_BR-faber-medium.onnx pt_BR-faber-medium.onnx.json; do curl -sSL -o .cache/voz/$f "https://huggingface.co/rhasspy/piper-voices/resolve/main/pt/pt_BR/faber/medium/$f"; done
+          if [ -n "${{ inputs.slug }}" ]; then node scripts/social/gerar.mjs --slug "${{ inputs.slug }}"; fi
+          node scripts/social/insta.mjs --saida content/social/instagram --voz .cache/voz/pt_BR-faber-medium.onnx
+          node scripts/social/agendar.mjs
+      - name: Publicar peças do dia
+        if: github.event.schedule == '47 14 * * *' || github.event.schedule == '47 21 * * *' || inputs.publicar
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          PINTEREST_TOKEN: ${{ secrets.PINTEREST_TOKEN }}
+          PINTEREST_BOARD_ID: ${{ secrets.PINTEREST_BOARD_ID }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: node scripts/social/publicar.mjs --verificar; node scripts/social/agendar.mjs && node scripts/social/publicar.mjs
+      - name: Gravar
+        run: |
+          git config user.name qualevar-bot
+          git config user.email qualevar-bot@users.noreply.github.com
+          find content/social -name .voz -type d -prune -exec rm -rf {} +
+          git add content/social
+          git diff --cached --quiet && echo "sem mudanças" && exit 0
+          git commit -q -m "Redes sociais: peças e registro de publicações [CF-Pages-Skip]"
+          git pull -q --rebase -X theirs origin main && git push -q origin HEAD:main

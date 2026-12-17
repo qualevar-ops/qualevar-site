@@ -1,0 +1,36 @@
+{
+ "linha": 0,
+ "slug": "cafeteira-filtro-ou-espresso",
+ "data": "2026-12-23",
+ "hora": "12:00",
+ "serie": "Qual você levaria?",
+ "fixar": false,
+ "titulo": "Coado ou espresso?",
+ "base": "instagram/posts/cafeteira-filtro-ou-espresso",
+ "arquivos": [
+  "slide-01.png",
+  "slide-02.png"
+ ],
+ "pin": "slide-01.png",
+ "capa": null,
+ "legendas": {
+  "instagram": "Time do café coado ou do espresso? ☕ A de filtro faz várias xícaras de uma vez; a espresso com vaporizador faz cappuccino em casa, mas pede mais preparo.\n\nComenta: ☕ coado ou 🥛 cappuccino?\n\n🔗 Link na bio\n\n#qualevar #dicasdecompra #comprainteligente #comparativo #tecnologia #casa",
+  "facebook": "Time do café coado ou do espresso? ☕ A de filtro faz várias xícaras de uma vez; a espresso com vaporizador faz cappuccino em casa, mas pede mais preparo.\n\nComenta: ☕ coado ou 🥛 cappuccino?\n\n👉 https://qualevar.com.br/?utm_source=facebook&utm_medium=social&utm_campaign=cafeteira-filtro-ou-espresso",
+  "pinterest": {
+   "titulo": "Coado ou espresso?",
+   "descricao": "Time do café coado ou do espresso? ☕ A de filtro faz várias xícaras de uma vez; a espresso com vaporizador faz cappuccino em casa, mas pede mais preparo. Comenta: ☕ coado ou 🥛 cappuccino?",
+   "link": "https://qualevar.com.br/?utm_source=pinterest&utm_medium=social&utm_campaign=cafeteira-filtro-ou-espresso"
+  },
+  "youtube": {
+   "titulo": "Coado ou espresso? #shorts",
+   "descricao": "Time do café coado ou do espresso? ☕ A de filtro faz várias xícaras de uma vez; a espresso com vaporizador faz cappuccino em casa, mas pede mais preparo.\n\nComenta: ☕ coado ou 🥛 cappuccino?\n\nCompare no Qual Levar: https://qualevar.com.br/?utm_source=youtube&utm_medium=social&utm_campaign=cafeteira-filtro-ou-espresso\n\n#qualevar #dicasdecompra #comprainteligente #comparativo #tecnologia #casa"
+  }
+ },
+ "status": {
+  "instagram": "pendente",
+  "facebook": "pendente",
+  "pinterest": "pendente"
+ },
+ "publicacoes": {},
+ "retirada": "2026-12-10"
+}

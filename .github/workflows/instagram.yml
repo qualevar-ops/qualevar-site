@@ -1,0 +1,39 @@
+name: instagram
+# Instagram: gera o lote definido em src/marketing/instagram.json (posts, Reels narrados, capas de destaque e prévia do feed)
+# e grava em content/social/instagram (servido em qualevar.com.br/social/instagram/, fora do índice de busca).
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["src/marketing/instagram.json", "scripts/social/insta.mjs"]
+permissions: {contents: write}
+concurrency: {group: instagram, cancel-in-progress: true}
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - name: Navegador, ffmpeg e voz
+        run: |
+          npm i --no-save --no-package-lock playwright@1
+          npx playwright install --with-deps chromium
+          sudo apt-get install -y -qq ffmpeg > /dev/null
+          python3 -m pip install -q --break-system-packages piper-tts
+          mkdir -p .cache/voz
+          for f in pt_BR-faber-medium.onnx pt_BR-faber-medium.onnx.json; do curl -sSL -o .cache/voz/$f "https://huggingface.co/rhasspy/piper-voices/resolve/main/pt/pt_BR/faber/medium/$f"; done
+      - name: Gerar
+        run: |
+          node scripts/social/insta.mjs --saida content/social/instagram --voz .cache/voz/pt_BR-faber-medium.onnx
+          node scripts/social/agendar.mjs
+      - name: Gravar
+        run: |
+          find content/social/instagram -name .voz -type d -prune -exec rm -rf {} +
+          git config user.name qualevar-bot
+          git config user.email qualevar-bot@users.noreply.github.com
+          git add content/social
+          git diff --cached --quiet && echo "sem mudanças" && exit 0
+          git commit -q -m "Instagram: lote gerado [CF-Pages-Skip]"
+          git pull -q --rebase -X theirs origin main && git push -q origin HEAD:main

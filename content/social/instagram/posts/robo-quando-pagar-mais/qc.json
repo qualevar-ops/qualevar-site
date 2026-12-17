@@ -1,0 +1,39 @@
+{
+ "gerado_em": "2026-12-15T10:15:46.009Z",
+ "slides": {
+  "1": {
+   "erros": [
+    "fora da área segura: \"Fotos: anúncios Kabum · características \"",
+    "fonte de 19 px: \"Fotos: anúncios Kabum · características \"",
+    "contraste 2.4:1: \"Fotos: anúncios Kabum · características \""
+   ],
+   "avisos": [
+    "fonte de 24 px: \"1/3\"",
+    "fonte de 24 px: \"Básico\"",
+    "fonte de 26 px: \"Limpeza autônoma, sem app\"",
+    "fonte de 26 px: \"sem app\"",
+    "fonte de 24 px: \"Superior\"",
+    "fonte de 26 px: \"Mapeamento a laser, base autolimpante\"",
+    "fonte de 26 px: \"Mapeamento a laser\""
+   ],
+   "corrigido": false,
+   "tentativas": 1
+  },
+  "2": {
+   "erros": [],
+   "avisos": [
+    "fonte de 24 px: \"2/3\""
+   ],
+   "corrigido": false,
+   "tentativas": 0
+  },
+  "3": {
+   "erros": [],
+   "avisos": [
+    "fonte de 24 px: \"3/3\""
+   ],
+   "corrigido": false,
+   "tentativas": 0
+  }
+ }
+}

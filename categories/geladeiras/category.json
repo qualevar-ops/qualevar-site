@@ -1,0 +1,274 @@
+{
+  "id": "geladeiras",
+  "nome": "Geladeiras e frigobares",
+  "nome_singular": "geladeira",
+  "descricao": "Geladeiras de uma porta, duplex, combinadas e frigobares, com o consumo mensal declarado ao Inmetro. Modelos com etiqueta atual e anterior são comparados separadamente, porque os ensaios são diferentes.",
+  "atributos": [
+    {
+      "id": "marca",
+      "label": "Marca",
+      "tipo": "texto",
+      "obrigatorio": true,
+      "origem": "registro"
+    },
+    {
+      "id": "modelo_ui",
+      "label": "Modelo",
+      "tipo": "texto",
+      "obrigatorio": true,
+      "origem": "registro"
+    },
+    {
+      "id": "tipo",
+      "label": "Tipo",
+      "tipo": "texto",
+      "obrigatorio": true,
+      "origem": "oficial"
+    },
+    {
+      "id": "degelo",
+      "label": "Degelo",
+      "tipo": "texto",
+      "obrigatorio_para_recomendar": true,
+      "origem": "oficial"
+    },
+    {
+      "id": "volume_l",
+      "label": "Capacidade total",
+      "tipo": "numero",
+      "unidade": "litros",
+      "obrigatorio": true,
+      "min": 30,
+      "max": 1000,
+      "origem": "oficial"
+    },
+    {
+      "id": "kwh_mes",
+      "label": "Consumo (Inmetro)",
+      "tipo": "numero",
+      "unidade": "kWh/mês",
+      "obrigatorio": true,
+      "min": 5,
+      "max": 150,
+      "melhor": "menor",
+      "origem": "oficial"
+    },
+    {
+      "id": "etiqueta",
+      "label": "Metodologia da etiqueta",
+      "tipo": "texto",
+      "obrigatorio": true,
+      "origem": "oficial"
+    },
+    {
+      "id": "tensao",
+      "label": "Tensão",
+      "tipo": "enum",
+      "opcoes": [
+        "127",
+        "220",
+        "Bivolt"
+      ],
+      "obrigatorio_para_recomendar": true,
+      "origem": "registro"
+    },
+    {
+      "id": "classe",
+      "label": "Classe Inmetro",
+      "tipo": "texto",
+      "origem": "oficial"
+    },
+    {
+      "id": "retencao_h",
+      "label": "Mantém o frio sem energia por",
+      "tipo": "numero",
+      "unidade": "horas",
+      "min": 1,
+      "max": 72,
+      "melhor": "maior",
+      "origem": "oficial"
+    },
+    {
+      "id": "congelamento_kg",
+      "label": "Capacidade de congelamento",
+      "tipo": "numero",
+      "unidade": "kg em 24 h",
+      "min": 0.5,
+      "max": 60,
+      "origem": "oficial"
+    },
+    {
+      "id": "freezer_estrelas",
+      "label": "Classificação do freezer",
+      "tipo": "numero",
+      "unidade": "estrelas",
+      "min": 1,
+      "max": 4,
+      "origem": "oficial"
+    },
+    {
+      "id": "inverter",
+      "label": "Compressor inverter",
+      "tipo": "texto",
+      "origem": "declarado"
+    },
+    {
+      "id": "fluido",
+      "label": "Gás refrigerante",
+      "tipo": "texto",
+      "origem": "oficial"
+    }
+  ],
+  "validacoes": [],
+  "variantes": {
+    "chave": [
+      "marca",
+      "tipo",
+      "volume_l",
+      "kwh_mes",
+      "etiqueta",
+      "tensao"
+    ],
+    "exige_campos": [
+      "tensao"
+    ],
+    "prefixo_modelo_min": 5
+  },
+  "perfil": {
+    "icone": "geladeira",
+    "titulo": "{tipo} {marca} {volume_l} L {degelo}",
+    "grupo": {
+      "campos": [
+        "tipo",
+        "etiqueta"
+      ],
+      "faixa": {
+        "campo": "volume_l",
+        "limites": [
+          250,
+          350,
+          450,
+          600
+        ],
+        "rotulos": [
+          "até 250 L",
+          "251 a 350 L",
+          "351 a 450 L",
+          "451 a 600 L",
+          "acima de 600 L"
+        ]
+      }
+    },
+    "metrica": {
+      "campo": "kwh_mes",
+      "ordem": "asc",
+      "rotulo": "Consumo",
+      "unidade": "kWh/mês",
+      "explicacao": "consumo mensal de energia declarado ao Inmetro"
+    },
+    "desempate": [
+      [
+        "volume_l",
+        "desc"
+      ]
+    ],
+    "consumo_kwh_ano": {
+      "campo": "kwh_mes",
+      "fator": 12
+    },
+    "resumo": [
+      "tipo",
+      "volume_l",
+      "degelo",
+      "tensao"
+    ],
+    "perguntas": [
+      {
+        "id": "tipo",
+        "label": "Que tipo de geladeira?",
+        "campo": "tipo",
+        "opcoes": [
+          "Geladeira duplex ou combinada",
+          "Geladeira de uma porta",
+          "Frigobar"
+        ]
+      },
+      {
+        "id": "vol",
+        "label": "Que tamanho?",
+        "campo": "volume_l",
+        "faixas": [
+          [
+            0,
+            250,
+            "até 250 L"
+          ],
+          [
+            250,
+            350,
+            "251 a 350 L"
+          ],
+          [
+            350,
+            450,
+            "351 a 450 L"
+          ],
+          [
+            450,
+            600,
+            "451 a 600 L"
+          ],
+          [
+            600,
+            9999,
+            "acima de 600 L"
+          ]
+        ]
+      },
+      {
+        "id": "degelo",
+        "label": "Degelo",
+        "campo": "degelo",
+        "opcoes": [
+          "Frost Free",
+          "Manual"
+        ]
+      },
+      {
+        "id": "tensao",
+        "label": "Tensão da tomada",
+        "campo": "tensao",
+        "opcoes": [
+          "127",
+          "220",
+          "Bivolt"
+        ]
+      }
+    ],
+    "termo_loja": "geladeira {marca} {volume_l} litros {modelo}",
+    "separar_por": "etiqueta"
+  },
+  "fontes": [
+    {
+      "id": "",
+      "nome": "Inmetro PBE",
+      "url": "",
+      "versao": "",
+      "data_referencia": "",
+      "coletado_em": "",
+      "metodo": "a definir"
+    }
+  ],
+  "afiliados": [
+    "amazon",
+    "mercadolivre",
+    "magalu"
+  ],
+  "quality_gate": {
+    "min_produtos_recomendaveis": 40,
+    "min_marcas": 8,
+    "exige_verificacao_deterministica": true,
+    "max_idade_fonte_dias": 120,
+    "max_inconsistencias_pct": 12
+  }
+}

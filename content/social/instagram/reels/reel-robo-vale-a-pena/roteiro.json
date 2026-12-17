@@ -1,0 +1,28 @@
+{
+ "id": "reel-robo-vale-a-pena",
+ "gancho": "Robô aspirador: *vale pagar mais?*",
+ "duracao_s": 15.7,
+ "narrado": true,
+ "cenas": [
+  {
+   "ean": "7908222423818",
+   "texto": "Robô aspirador: *vale pagar mais?*",
+   "fala": "Robô aspirador: quando vale pagar mais?"
+  },
+  {
+   "ean": "7908222423818",
+   "texto": "Básico: *limpa sem mapa*",
+   "fala": "O básico limpa sozinho, mas sem mapa da casa."
+  },
+  {
+   "ean": "7908222428295",
+   "texto": "Superior: *mapeia a laser*",
+   "fala": "Com mapeamento a laser, ele sabe onde já limpou e não se perde."
+  },
+  {
+   "foto": "compra-celular",
+   "texto": "Muitos cômodos? *Vale.*",
+   "fala": "Casa com muitos cômodos? Vale a diferença. Compare no Qual Levar."
+  }
+ ]
+}

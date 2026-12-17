@@ -1,0 +1,29 @@
+name: dados
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Converter dados abertos do PBE ja baixados
+        run: |
+          if [ -f data/raw/pbe/condicionadores_de_ar.csv ]; then python3 scripts/ingest_pbe.py ar-condicionado data/raw/pbe/condicionadores_de_ar.csv; else echo "sem arquivo bruto; mantendo dados atuais"; fi
+      - name: Validar e aplicar criterios de qualidade
+        run: npm run build && npm test && python3 -m pip install -q pytest && python3 -m pytest -q tests
+      - name: Gravar em ramo de revisao
+        run: |
+          git config user.name qualevar-bot
+          git config user.email qualevar-bot@users.noreply.github.com
+          git checkout -B dados/atualizacao
+          git add -A categories ops
+          git commit -m "dados: conversao das fontes oficiais [CF-Pages-Skip]" || echo "sem mudancas"
+          git push -f origin dados/atualizacao

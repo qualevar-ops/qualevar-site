@@ -1,0 +1,29 @@
+{
+ "gerado_em": "2026-12-15T10:15:50.178Z",
+ "slides": {
+  "1": {
+   "erros": [
+    "fora da área segura: \"Fotos: anúncios Arno · características d\"",
+    "fonte de 19 px: \"Fotos: anúncios Arno · características d\"",
+    "contraste 2.4:1: \"Fotos: anúncios Arno · características d\""
+   ],
+   "avisos": [
+    "fonte de 24 px: \"1/2\"",
+    "fonte de 24 px: \"Filtro\"",
+    "fonte de 26 px: \"Jarra de 1,25 L, corta-gotas\"",
+    "fonte de 24 px: \"Espresso\"",
+    "fonte de 26 px: \"Com vaporizador de leite\""
+   ],
+   "corrigido": false,
+   "tentativas": 1
+  },
+  "2": {
+   "erros": [],
+   "avisos": [
+    "fonte de 24 px: \"2/2\""
+   ],
+   "corrigido": false,
+   "tentativas": 0
+  }
+ }
+}

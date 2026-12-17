@@ -1,0 +1,46 @@
+{
+ "gerado_em": "2026-12-15T10:15:43.243Z",
+ "slides": {
+  "1": {
+   "erros": [
+    "fora da área segura: \"Fotos: anúncios Arno · características d\"",
+    "fonte de 19 px: \"Fotos: anúncios Arno · características d\"",
+    "contraste 2.4:1: \"Fotos: anúncios Arno · características d\""
+   ],
+   "avisos": [
+    "fonte de 24 px: \"1/3\"",
+    "fonte de 24 px: \"1\"",
+    "fonte de 26 px: \"Dois cestos: 5,2 L + 3,1 L\"",
+    "fonte de 24 px: \"2\"",
+    "fonte de 26 px: \"Um cesto de 7,5 L, painel digital\""
+   ],
+   "corrigido": false,
+   "tentativas": 1
+  },
+  "2": {
+   "erros": [
+    "contraste 1.0:1: \"Dual\"",
+    "contraste 1.0:1: \"Grande\"",
+    "contraste 1.0:1: \"Qual Levar\""
+   ],
+   "avisos": [
+    "fonte de 24 px: \"Dois cestos\"",
+    "fonte de 24 px: \"Cesto único\"",
+    "fonte de 24 px: \"2/3\"",
+    "fonte de 24 px: \"Melhor para\"",
+    "fonte de 24 px: \"Atenção\"",
+    "fonte de 24 px: \"Pergunte-se\""
+   ],
+   "corrigido": false,
+   "tentativas": 0
+  },
+  "3": {
+   "erros": [],
+   "avisos": [
+    "fonte de 24 px: \"3/3\""
+   ],
+   "corrigido": false,
+   "tentativas": 0
+  }
+ }
+}

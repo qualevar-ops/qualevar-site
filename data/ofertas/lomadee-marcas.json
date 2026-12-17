@@ -1,0 +1,870 @@
+{
+"0527fd20-994b-4839-b255-341c59d25127": {
+"nome": "Sawary",
+"site": "www.sawaryjeans.com",
+"segmento": "Calças",
+"comissao": 4.8,
+"restricao": null
+},
+"10f46c74-c870-4a7a-a486-59d0ebd14f7c": {
+"nome": "Pneu Store",
+"site": "www.pneustore.com.br",
+"segmento": "pneu",
+"comissao": 0.8,
+"restricao": null
+},
+"0ca58119-99f6-4c8d-adb4-6f0769983109": {
+"nome": "MegaMamute",
+"site": "www.megamamute.com.br",
+"segmento": "Eletrônicos",
+"comissao": 1,
+"restricao": null
+},
+"0eac9aa6-184f-4166-a25e-1b71f716ce22": {
+"nome": "FATOR 5",
+"site": "www.fator5.com.br",
+"segmento": "others",
+"comissao": 8,
+"restricao": null
+},
+"07365f74-02b7-481f-bb71-98a4929240b6": {
+"nome": "Soulier",
+"site": "www.soulier.com.br",
+"segmento": "Moda geral ",
+"comissao": 3.2,
+"restricao": null
+},
+"1b17c510-96e6-40ed-987b-a1469115aafa": {
+"nome": "PneuBest",
+"site": "www.pneubest.com.br",
+"segmento": "others",
+"comissao": 0.6,
+"restricao": null
+},
+"1b8e4084-b123-404e-9565-b546424cf839": {
+"nome": "Vivavinho",
+"site": "https://www.vivavinho.com.br",
+"segmento": "Bebidas ",
+"comissao": 2.2,
+"restricao": null
+},
+"1c404485-261e-4ccc-8f35-e895f9029521": {
+"nome": "Metaloart",
+"site": "www.metaloart.com.br",
+"segmento": "others",
+"comissao": 2,
+"restricao": null
+},
+"1ba96890-8d3b-45d6-8e55-247bf62f6b4e": {
+"nome": "Pneunet",
+"site": "www.pneunet.com.br",
+"segmento": "retail",
+"comissao": 2.8,
+"restricao": null
+},
+"038925ab-7cd8-462d-9c27-1266f14ee3b2": {
+"nome": "Casa do Fitness",
+"site": "casadofitness.com.br",
+"segmento": "retail",
+"comissao": 2,
+"restricao": null
+},
+"13b8eae6-6d99-4167-be7a-12c50c5e946e": {
+"nome": "Defitness",
+"site": "defitness.com.br",
+"segmento": "retail",
+"comissao": 2,
+"restricao": null
+},
+"06a294e8-956f-46ce-bb56-8f0fb6c09233": {
+"nome": "Lojas REDE",
+"site": "https://www.lojasrede.com.br",
+"segmento": "retail",
+"comissao": 2.8,
+"restricao": null
+},
+"0be8654f-50a4-4b87-9a2f-21d6d1d32d6c": {
+"nome": "Concórdia Informática ",
+"site": "https://www.concordia.inf.com",
+"segmento": "technology",
+"comissao": 1.2,
+"restricao": null
+},
+"06d4e00d-d3c2-4e01-9874-5a457b5361e6": {
+"nome": "Atlas",
+"site": "www.atlaseletro.com.br",
+"segmento": "fogão ",
+"comissao": 1.6,
+"restricao": null
+},
+"091e0eb2-8a5d-4d23-a7a6-0ad51639c1d1": {
+"nome": "Dako",
+"site": "https://www.dako.com.br",
+"segmento": "fogão ",
+"comissao": 1.6,
+"restricao": null
+},
+"0f15db57-cb67-47d7-9a8b-666bdc62e7b6": {
+"nome": "PCYES",
+"site": "https://www.pcyes.com.br",
+"segmento": "technology",
+"comissao": 1,
+"restricao": null
+},
+"169cbcdb-6f8c-412a-b903-5e5f7d4e1ca1": {
+"nome": "Iodice",
+"site": "www.iodice.com.br",
+"segmento": "fashion",
+"comissao": 4,
+"restricao": null
+},
+"10e15c60-c43b-439c-9d53-373bb4388756": {
+"nome": "Lojão dos Esportes",
+"site": "https://www.lojaodosesportes.com.br",
+"segmento": "retail",
+"comissao": 2.8,
+"restricao": null
+},
+"08240553-644a-4b31-b7e6-d07f3b895c3b": {
+"nome": "Sofá na Caixa",
+"site": "sofanacaixa.com.br",
+"segmento": "others",
+"comissao": 5,
+"restricao": null
+},
+"124df9f6-2449-4bf5-ae80-dfc1fac6d46a": {
+"nome": "Shopee",
+"site": null,
+"segmento": "retail",
+"comissao": 0.6,
+"restricao": null
+},
+"32f49cb0-40e1-42b7-8b18-d6fffc0e8233": {
+"nome": "Livrarias Curitiba",
+"site": "https://www.livrariascuritiba.com.br",
+"segmento": "entertainment",
+"comissao": 3.44,
+"restricao": null
+},
+"2e9c32ff-43f2-46d8-8b08-339114067bcd": {
+"nome": "Freeway",
+"site": "www.lojafreeway.com.br",
+"segmento": "fashion",
+"comissao": 2.8,
+"restricao": null
+},
+"2b82adcc-b901-4f2b-86c7-9c6287a0b272": {
+"nome": "YSY Acessórios",
+"site": "www.ysyacessorios.com.br",
+"segmento": "fashion",
+"comissao": 2,
+"restricao": null
+},
+"33118c59-a426-4e13-b4b4-55269d3ee516": {
+"nome": "Kappesberg",
+"site": "https://kappesberg.com",
+"segmento": "móveis e casa ",
+"comissao": 2.8,
+"restricao": null
+},
+"3100c5e5-214a-4ea7-a8fe-87663b5a2830": {
+"nome": "Cristais Cá d'Oro",
+"site": "https://www.cristaiscadoro.com",
+"segmento": "Vasos decorativos",
+"comissao": 5.6,
+"restricao": "Organization approval is required to generate links."
+},
+"2db74df3-f709-489e-819b-9212e698bd81": {
+"nome": "Lenovo",
+"site": "www.lenovo.com",
+"segmento": "technology",
+"comissao": 1.6,
+"restricao": null
+},
+"37c909e6-2708-49a2-af42-c52782e98346": {
+"nome": "Continental Brasil",
+"site": "www.continentalbrasil.com.br",
+"segmento": "Eletrodomésticos",
+"comissao": 0.6,
+"restricao": null
+},
+"1e871d07-56ef-4e82-8081-ac759a10e424": {
+"nome": "Walita",
+"site": "www.walita.com.br",
+"segmento": "retail",
+"comissao": null,
+"restricao": null
+},
+"392fe765-2ba9-47b5-8b41-d2540d6c24b2": {
+"nome": "Anhanguera Ferramentas",
+"site": null,
+"segmento": "retail",
+"comissao": 1.6,
+"restricao": null
+},
+"1eb0fb06-b892-473b-89bd-dd4d68fc11f6": {
+"nome": "Autoamerica Store",
+"site": "www.autoamericastore.com.br",
+"segmento": "retail",
+"comissao": null,
+"restricao": null
+},
+"304e46ab-9e6f-462d-87e7-9afad02997aa": {
+"nome": "BioVittare Farmácia de Manipulação",
+"site": "https://www.biovittare.com.br",
+"segmento": "1- Saúde, 2- Desempenho Físico, 3- Perda de Peso, 4- Bem-estar, 5- Beleza",
+"comissao": 6,
+"restricao": null
+},
+"2c0005fa-a3d6-4062-b0a7-ab9490101e27": {
+"nome": "FUNKO",
+"site": "www.funko.com.br",
+"segmento": "Colecionáveis",
+"comissao": 3.6,
+"restricao": null
+},
+"37c43619-9b1b-429f-9c86-e3ca2be3148e": {
+"nome": "Coza",
+"site": "https://www.coza.com.br",
+"segmento": "Lixeiras; Jogos de panelas, Faqueiros, Panelas, Panelas de pressão, Facas. ",
+"comissao": 4,
+"restricao": null
+},
+"2e12febc-de9f-4d9f-924c-741f13e41cb7": {
+"nome": "Amakha Paris",
+"site": "https://www.amakhaparis.com.br",
+"segmento": "Perfumaria",
+"comissao": 8.04,
+"restricao": null
+},
+"24e709ab-e640-445b-864a-41223d9eab2e": {
+"nome": "Brinox",
+"site": "https://www.brinox.com.br",
+"segmento": "Lixeiras; Potes herméticos; Organização de geladeira; Organização de pia; Caixas e cestas organizadoras. ",
+"comissao": 4,
+"restricao": null
+},
+"20b5cefc-3f15-4d49-a046-ef56904ed270": {
+"nome": "AmoKarité",
+"site": "https://www.amokarite.com.br",
+"segmento": "others",
+"comissao": 7.44,
+"restricao": null
+},
+"37eb2500-9232-4491-9ab1-e1880025f7e3": {
+"nome": "Revest Acabamentos",
+"site": "https://www.revestacabamentos.com.br",
+"segmento": "retail",
+"comissao": 2.8,
+"restricao": null
+},
+"20ead81f-493b-45a7-8ab6-5f523d4df803": {
+"nome": "Morena Rosa",
+"site": "www.morenarosa.com.br",
+"segmento": "fashion",
+"comissao": 4,
+"restricao": null
+},
+"3480e31a-4b36-4f4f-a4fc-66509654f2c9": {
+"nome": "Multimóveis",
+"site": "https://www.multimoveis.com",
+"segmento": "industry",
+"comissao": 2,
+"restricao": null
+},
+"3552ad95-3da1-4ffd-b579-7887a5031780": {
+"nome": "ECO FLAME GARDEN",
+"site": "ecoflamegarden.com.br",
+"segmento": "others",
+"comissao": 5,
+"restricao": null
+},
+"6d69265c-6b83-4ff4-916f-95a75057947d": {
+"nome": "PromoFarma",
+"site": "www.promofarma.com.br",
+"segmento": "remédios e cosméticos",
+"comissao": 3.6,
+"restricao": null
+},
+"4395b3b8-8d26-4bd3-ab4f-554e39a40ac1": {
+"nome": "Mundo Vem",
+"site": "https://www.mundovem.com.br",
+"segmento": "retail",
+"comissao": 4.8,
+"restricao": null
+},
+"3aaea984-5d79-4b08-ad0c-d87fbe0f6631": {
+"nome": "Dona Coelha",
+"site": "https://www.donacoelha.com/",
+"segmento": "sugadores",
+"comissao": 2.8,
+"restricao": null
+},
+"55595ca4-52f3-4dd4-9447-a0a081c034bd": {
+"nome": "Óticas Foto Paulo",
+"site": "www.oticasfotopaulo.com.br",
+"segmento": "fashion",
+"comissao": 4.8,
+"restricao": null
+},
+"5c3bec7a-fe41-40bb-9a16-684289117b36": {
+"nome": "Mérito Comercial",
+"site": "www.meritocomercial.com.br",
+"segmento": "Bombas de água, Pressurizadores de água, Construção civil, Piscinas",
+"comissao": 2.4,
+"restricao": null
+},
+"47bd349b-102f-408e-957c-dd0f5a5a82fe": {
+"nome": "Super Pro Atacado",
+"site": "www.superproatacado.com.br",
+"segmento": "--",
+"comissao": 1.4,
+"restricao": null
+},
+"5c9d64b4-a490-41d0-9106-26598526f600": {
+"nome": "Shein",
+"site": "br.shein.com",
+"segmento": "fashion",
+"comissao": 0.4,
+"restricao": null
+},
+"4307f0ec-7738-4e28-8bfb-67ab518f2aa9": {
+"nome": "Esbelt",
+"site": "www.esbelt.com.br",
+"segmento": "Moda geral ",
+"comissao": 4.8,
+"restricao": null
+},
+"6877a08a-be27-4b5d-844e-db4689a58256": {
+"nome": "UP Kids",
+"site": "https://www.upkids.com.br",
+"segmento": "roupas infantis",
+"comissao": 4.8,
+"restricao": null
+},
+"79084ddb-bc21-40a1-955e-e19716e16493": {
+"nome": "NutriBullet",
+"site": "www.nutribulletbrasil.com.br",
+"segmento": "Eletrodomésticos",
+"comissao": 2,
+"restricao": null
+},
+"4df457ad-c0ca-469d-8608-7bb9620392fa": {
+"nome": "Angeloni",
+"site": "https://www.angeloni.com.br/eletro",
+"segmento": "Eletrodom, Moda Casa, Smart TV, Eletroportáteis",
+"comissao": 3.6,
+"restricao": "Organization approval is required to generate links."
+},
+"7ca3d59d-fd91-4759-82f4-cc4f4ce65d42": {
+"nome": "TeraByte",
+"site": "www.terabyteshop.com.br",
+"segmento": "Hardware, Notebokk, Monitores PC Gamer",
+"comissao": 0.8,
+"restricao": null
+},
+"6b5363cb-94b8-42ee-8938-b71a1234eb08": {
+"nome": "Camisaria Colombo",
+"site": "www.camisariacolombo.com.br",
+"segmento": "Camisas (sociais, polo, camisetas), ternos, blazers,  paletós, calças sociais, bermudas, jaquetas, malhas, sobretudos e pijamas",
+"comissao": 3.2,
+"restricao": null
+},
+"40167aca-ebfe-4ffd-bc01-e6778fb7aeed": {
+"nome": "Hunter Fan",
+"site": "https://www.hunterfan.com.br",
+"segmento": "casa e decoração",
+"comissao": 0.8,
+"restricao": null
+},
+"4a2f41d4-099d-4c8d-a003-5a37bef52ac8": {
+"nome": "Hipervarejo",
+"site": "https://www.hipervarejo.com",
+"segmento": "others",
+"comissao": 2,
+"restricao": null
+},
+"50576b61-e281-4518-b03f-ddbe75c5bc68": {
+"nome": "Lauri Esporte",
+"site": "https://www.lauriesporte.com.br",
+"segmento": "fashion",
+"comissao": 1.6,
+"restricao": null
+},
+"3b075380-4af3-492b-a335-1369c3c27e4f": {
+"nome": "Make Norte",
+"site": "www.makenorte.com.br",
+"segmento": "retail",
+"comissao": 2.8,
+"restricao": null
+},
+"53d73adc-5131-4adc-98d2-181706347a09": {
+"nome": "eles.®",
+"site": null,
+"segmento": "health",
+"comissao": 8,
+"restricao": null
+},
+"784b9d36-c373-4bf3-86d4-b1ca859e1ebe": {
+"nome": "Vittal Calçados",
+"site": "https://wwwlojavittal.com.br",
+"segmento": "fashion",
+"comissao": null,
+"restricao": "This channel is not allowed by the organization."
+},
+"6fe8dae4-a946-4c32-8142-18de9ac8b608": {
+"nome": "Vinícola Jolimont",
+"site": "https://vinhosjolimont.com.br",
+"segmento": "food",
+"comissao": 4,
+"restricao": null
+},
+"99e48d06-96e6-433c-a392-ca29582dbe2e": {
+"nome": "WebBar",
+"site": "www.webbar.com.br",
+"segmento": "Bebidas alcoólicas e utensílios de bar",
+"comissao": 4,
+"restricao": null
+},
+"95bc78d7-7b96-4be7-a148-de59dd0209da": {
+"nome": "Serallê Calçados",
+"site": "www.seralle.com.br",
+"segmento": "calçados",
+"comissao": 4,
+"restricao": null
+},
+"95ee234e-1176-4de0-8849-e01f66709f2e": {
+"nome": "Komo Wellness",
+"site": null,
+"segmento": "health",
+"comissao": 8,
+"restricao": null
+},
+"7fc90997-0db2-46e2-8a73-882d1cf5affc": {
+"nome": "Clovis Calçados",
+"site": "www.clovis.com.br",
+"segmento": "Moda geral ",
+"comissao": 4,
+"restricao": null
+},
+"9c5602b5-365f-4a43-b7d6-fb69643e55b0": {
+"nome": "iRobot",
+"site": "www.irobotloja.com.br",
+"segmento": "Eletrodomésticos",
+"comissao": 0.8,
+"restricao": null
+},
+"99d04b75-a41a-4c87-a016-543c7e3634f3": {
+"nome": "Shopinfo",
+"site": "www.shopinfo.com.br",
+"segmento": "Pc gamer, Acessórios gamer e Hardware",
+"comissao": 0.6,
+"restricao": null
+},
+"7f241a92-3f89-4346-86ab-babace37ef8a": {
+"nome": "Ferramentas Kennedy",
+"site": "https://www.ferramentaskennedy.com.br",
+"segmento": "casa e construção ",
+"comissao": 1.4,
+"restricao": null
+},
+"9efd44a3-ec80-488e-afe3-86b2394d5f93": {
+"nome": "WSS Brasil",
+"site": "www.websurfshop.com.br",
+"segmento": "corta vento",
+"comissao": 4.8,
+"restricao": null
+},
+"98afcf91-599a-47fc-9e6d-b1d77396c85a": {
+"nome": "Aéropostale Brasil",
+"site": "https://www.aeropostale.com.br",
+"segmento": "Moda",
+"comissao": 4,
+"restricao": null
+},
+"83f1f988-d5ca-489a-938d-1bcd2824f448": {
+"nome": "Cirurgica Sinete",
+"site": "https://www.sinetecirurgica.com.br",
+"segmento": "curativos",
+"comissao": 5.8,
+"restricao": null
+},
+"a0124a6a-c622-4b7d-a560-bc75a515b542": {
+"nome": "Kidy Calçados",
+"site": "https://www.kidy.com.br",
+"segmento": "fashion",
+"comissao": 6.8,
+"restricao": null
+},
+"a463682f-09a7-420a-9858-1e9681591513": {
+"nome": "Dyson",
+"site": "www.dysonoficial.com.br",
+"segmento": "technology",
+"comissao": 0.8,
+"restricao": null
+},
+"a7e37619-acd3-4617-9475-5ffaeaad404b": {
+"nome": "Desconto Aqui",
+"site": "https://www.descontoaqui.com.br",
+"segmento": "entertainment",
+"comissao": 2.4,
+"restricao": null
+},
+"9ad41f3f-431f-44e9-bf4c-ead611331557": {
+"nome": "Up4you",
+"site": "up4you.com.br",
+"segmento": "malas e mochilas",
+"comissao": 3.2,
+"restricao": null
+},
+"9aad28fe-dddf-4b4e-81c7-cdfaf5f00ee7": {
+"nome": "Ortope",
+"site": "https://www.ortope.com.br",
+"segmento": "fashion",
+"comissao": 4,
+"restricao": null
+},
+"a6bb78df-7055-4184-bd84-51a4cb831bf6": {
+"nome": "Maria Valentina",
+"site": "www.mariavalentina.com.br",
+"segmento": "fashion",
+"comissao": 4,
+"restricao": null
+},
+"a13dab7d-c16d-4de9-a70a-8181cd7c6e49": {
+"nome": "Colorstone",
+"site": "www.colorstone.com.br",
+"segmento": "retail",
+"comissao": 4,
+"restricao": null
+},
+"9f517538-341c-4561-8d23-d5d8f1ab9f93": {
+"nome": "Chiaverini Firenze Brasil",
+"site": "https://www.chiaverinifirenze.com.br/",
+"segmento": "retail",
+"comissao": 4,
+"restricao": null
+},
+"9ece9607-ed88-4c25-80e5-1d079f2b444c": {
+"nome": "BALAROTI",
+"site": "https://www.balaroti.com.br",
+"segmento": "retail",
+"comissao": 4,
+"restricao": null
+},
+"9b4047d8-7011-4264-8144-d43fd0fb1f77": {
+"nome": "LITTLE DUCK",
+"site": "littleduck.com.br",
+"segmento": "others",
+"comissao": 5,
+"restricao": null
+},
+"ca85cb50-d5f9-4b8b-8c08-70e2dbc9ca75": {
+"nome": "China in Box",
+"site": "www.chinainbox.com.br",
+"segmento": "Yakisoba, Bowls e promoções",
+"comissao": 8,
+"restricao": null
+},
+"bbe8757f-7781-436c-a63d-aa86495a6a81": {
+"nome": "Rovitex",
+"site": "loja.rovitex.com.br",
+"segmento": "roupas femininas",
+"comissao": 4,
+"restricao": null
+},
+"bc1e8bb8-4a4d-4b7e-b276-2e4834d0b87a": {
+"nome": "UVLine",
+"site": null,
+"segmento": "fashion",
+"comissao": 4,
+"restricao": null
+},
+"ae6c268a-3b83-4d4a-9e51-6dc4bf6408e5": {
+"nome": "Itatiaia",
+"site": null,
+"segmento": "retail",
+"comissao": 1.6,
+"restricao": null
+},
+"ac21d19c-3590-4a86-a9df-16bf6151e570": {
+"nome": "Noble Nature",
+"site": "www.noblenature.com.br",
+"segmento": "retail",
+"comissao": 4,
+"restricao": null
+},
+"c364d4e3-56e2-4da9-a6ea-195716da559a": {
+"nome": "Malwee",
+"site": "https://www.malwee.com.br",
+"segmento": "Roupas femininas, masculinas e infantis",
+"comissao": 3.2,
+"restricao": null
+},
+"b08af64e-f7bd-434c-b0ac-6baec265f9fc": {
+"nome": "BabyStock",
+"site": "www.babystock.com.br",
+"segmento": "Carrinho de Bebê, Berço, Cadeira de Carro, Bebê Conforto",
+"comissao": 2,
+"restricao": null
+},
+"b89e4834-6f7c-4ac8-9972-5d579488432c": {
+"nome": "DeÔnibus",
+"site": "www.deonibus.com",
+"segmento": "tourism",
+"comissao": 3.2,
+"restricao": null
+},
+"c43edf8e-c151-474a-83e8-d52ec3e13a24": {
+"nome": "FOM",
+"site": "https://www.fom.com.br",
+"segmento": "retail",
+"comissao": 4,
+"restricao": null
+},
+"b9964938-0c46-4b54-8069-2176b382a260": {
+"nome": "Disney",
+"site": "https://www.primevideo.com",
+"segmento": "Streaming",
+"comissao": 6,
+"restricao": null
+},
+"c9c0e78c-648a-4e8d-897a-3e9492e301b0": {
+"nome": "Skeptic",
+"site": "www.skeptic.cm.br",
+"segmento": "fashion",
+"comissao": 3.2,
+"restricao": null
+},
+"bb109aaa-cf69-45ba-8d0f-c3feb6fe8997": {
+"nome": "Gazin",
+"site": "www.gazin.com.br",
+"segmento": "Móveis, Eletrodomésticos",
+"comissao": 2.8,
+"restricao": null
+},
+"c0520326-00a8-4064-b4fe-ba1b8cd3bfe7": {
+"nome": "Homedock",
+"site": "www.homedock.com.br",
+"segmento": "retail",
+"comissao": 1.2,
+"restricao": null
+},
+"c7fda3cb-c9e5-4a06-822d-5d687cc56802": {
+"nome": "Zupper",
+"site": "https://www.zupper.com.br",
+"segmento": "tourism",
+"comissao": 1.6,
+"restricao": null
+},
+"b010c05b-3478-47c3-a6c9-69ef72cd2508": {
+"nome": "Nobelpack",
+"site": "https://www.nobelpack.com.br",
+"segmento": "others",
+"comissao": 4,
+"restricao": null
+},
+"b3b09fbb-9f83-4151-91e1-bbb854615f12": {
+"nome": "Sem Parar",
+"site": null,
+"segmento": "services",
+"comissao": 16,
+"restricao": null
+},
+"b3d8f33b-dfc0-4091-a8e3-5b1f335114e0": {
+"nome": "Casa das Alianças",
+"site": "https://www.casadasaliancas.com.br",
+"segmento": "retail",
+"comissao": 2.8,
+"restricao": null
+},
+"b3b89c24-5f24-4987-95e5-dca5ad3fa57d": {
+"nome": "Speedmax",
+"site": null,
+"segmento": "others",
+"comissao": 1.2,
+"restricao": null
+},
+"c0e3dfb9-f402-4267-940d-ae2c4f06b421": {
+"nome": "Zinco",
+"site": "www.zinco.com.br",
+"segmento": "fashion",
+"comissao": 4,
+"restricao": null
+},
+"bbecdd07-33c6-4390-996b-e93e7455d731": {
+"nome": "POMANDER",
+"site": "www.pomander.com.br",
+"segmento": "health",
+"comissao": 4,
+"restricao": "This channel is not allowed by the organization."
+},
+"cea83ab5-dadb-43d0-ae6a-23843a813fda": {
+"nome": "Mais Mu",
+"site": "https://www.lojamaismu.com.br",
+"segmento": "food",
+"comissao": 3.6,
+"restricao": null
+},
+"d9e55e63-80f1-4918-b057-cb511a82ee0b": {
+"nome": "Remessa Online",
+"site": "www.remessaonline.com.br",
+"segmento": "Câmbio PF e PJ",
+"comissao": 20,
+"restricao": null
+},
+"eb6d987f-29a4-41ef-a47f-ae133e736df0": {
+"nome": "Tiktok",
+"site": "www.tiktok.com.br",
+"segmento": "entertainment",
+"comissao": 1.4,
+"restricao": null
+},
+"d4f00f2f-a064-4a3e-87a0-83c7589ee65d": {
+"nome": "Moto BR",
+"site": null,
+"segmento": "outros ",
+"comissao": 2,
+"restricao": null
+},
+"e03cdaaf-233d-4019-9171-0e12be587de0": {
+"nome": "Vapza Alimentos",
+"site": "https://vapza.com.br",
+"segmento": "food",
+"comissao": 4,
+"restricao": null
+},
+"cb4ebfb0-1586-446d-a86b-b894d92d4dea": {
+"nome": "Mobly",
+"site": "www.mobly.com.br",
+"segmento": "móveis e casa ",
+"comissao": 3.2,
+"restricao": null
+},
+"d9a040f8-bb54-40d2-804b-150f007305d0": {
+"nome": "Toymania",
+"site": "www.toymania.com.br",
+"segmento": "Brinquedos ",
+"comissao": 3.6,
+"restricao": null
+},
+"e783798e-b219-48d6-9855-a7ad62d1d2c6": {
+"nome": "Simple Organic",
+"site": null,
+"segmento": "Skin care",
+"comissao": 4,
+"restricao": null
+},
+"df3a5d1f-150c-4ce8-9b98-cf85dad06b6d": {
+"nome": "Honor",
+"site": "www.honor.com.br",
+"segmento": "Smartphone e acessórios ",
+"comissao": 1.4,
+"restricao": "This channel is not allowed by the organization."
+},
+"e1d43df5-8c98-4f7a-9f75-e507ecbd649c": {
+"nome": "Dl Comercio E Industria De Produtos Eletronicos Lt",
+"site": "https://www.mibrasil.com.br",
+"segmento": "technology",
+"comissao": 1.4,
+"restricao": null
+},
+"e198615b-4c17-4180-b06f-43376f162714": {
+"nome": "Amoedo",
+"site": null,
+"segmento": "Casa e Construção",
+"comissao": 2.8,
+"restricao": null
+},
+"d676d9b8-e52f-4ea1-bf2f-d98cd563418e": {
+"nome": "Editora Foco",
+"site": "https://www.editorafoco.com.br",
+"segmento": "livros ",
+"comissao": 4.8,
+"restricao": null
+},
+"ce68e7de-f212-44e3-bec6-16f5bec419ef": {
+"nome": "MiniPreço",
+"site": "https://www.minipreco.com.br",
+"segmento": "retail",
+"comissao": 2.8,
+"restricao": null
+},
+"e36f5bbb-3e5f-42e2-be4c-6c32dac101c2": {
+"nome": "Friopeças",
+"site": "https://www.friopecas.com.br",
+"segmento": "Ar Condicionado, Eletrodomésticos",
+"comissao": 0.48,
+"restricao": null
+},
+"e556ed73-0e02-421e-9393-860b040bfbb7": {
+"nome": "Prime Video",
+"site": "www.primevideo.com",
+"segmento": "serviços ",
+"comissao": null,
+"restricao": null
+},
+"cda2b486-0ba6-4be9-8944-5d5096735e03": {
+"nome": "Buddha SPA",
+"site": null,
+"segmento": "others",
+"comissao": 4,
+"restricao": null
+},
+"e2c06410-a5e3-47c1-bcb2-d5f65f355c4f": {
+"nome": "Relax Saboaria",
+"site": "https://www.relax.com.br",
+"segmento": "health",
+"comissao": 4.8,
+"restricao": null
+},
+"de93faa0-5a21-46b6-a1eb-ff6ef1c23779": {
+"nome": "Candide",
+"site": "https://www.candide.com.br",
+"segmento": "retail",
+"comissao": 3.6,
+"restricao": null
+},
+"ecd9089c-0147-41aa-b974-bdfbf220a3d4": {
+"nome": "Catran",
+"site": "https://www.catran.com.br",
+"segmento": "retail",
+"comissao": 4.8,
+"restricao": null
+},
+"e5f81b99-b74b-488f-9fd8-ef44e2c7aa87": {
+"nome": "Webfones",
+"site": "https://www.webfones.com.br",
+"segmento": "Celular",
+"comissao": 2,
+"restricao": "Organization approval is required to generate links."
+},
+"eea9e7f4-4b3a-4ef1-ab69-c2f550b6bc84": {
+"nome": "Cicatrissim",
+"site": "www.cicatrissim.com.br",
+"segmento": "creme para estria",
+"comissao": 10,
+"restricao": null
+},
+"efd916a7-faa3-417b-8581-d3afe03e849c": {
+"nome": "Líquido",
+"site": "https://liquidostore.com.br",
+"segmento": "Moda Praia, Moda Fitness",
+"comissao": 4,
+"restricao": null
+},
+"f31e32be-c116-4739-85a3-43f85681b237": {
+"nome": "Móveis Carraro",
+"site": "loja.carraro.com.br",
+"segmento": "Sala de jantar, cozinhas, guarda roupas, complementos ",
+"comissao": 4,
+"restricao": null
+},
+"f901efab-f85c-4546-bacc-375795b8c52d": {
+"nome": "Descomplica",
+"site": "https://www.descomplica.com.br",
+"segmento": "education",
+"comissao": null,
+"restricao": null
+}
+}

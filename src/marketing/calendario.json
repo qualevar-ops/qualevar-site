@@ -1,0 +1,1520 @@
+{
+ "versao": 2,
+ "inicio": "2026-12-07",
+ "regras": [
+  "Posicionamento: o Qual Levar ajuda a decidir o que comprar. Prioridade para recomendações por uso, comparações entre modelos, marcas e tecnologias; eficiência é diferencial, não tema principal.",
+  "Todo texto vem dos guias, comparativos e fichas publicados no site ou de cálculos sobre os dados oficiais do catálogo; nada de testes, notas ou preços inventados.",
+  "Slides de dados (ranking, estatistica) são calculados na hora da geração a partir dos dados publicados em qualevar.com.br; sem dados suficientes, a peça não é gerada.",
+  "Preço e oferta só aparecem com oferta verificada pelo feed do afiliado e data da coleta.",
+  "Todo link leva o parâmetro utm_source da rede e utm_campaign igual ao slug, para medir cliques nas lojas por conteúdo."
+ ],
+ "pecas": [
+  {
+   "dia": 1,
+   "slug": "5-erros-ao-comprar-tv",
+   "cat": "televisores",
+   "video": true,
+   "link": "/televisores/",
+   "slides": [
+    {
+     "tipo": "capa",
+     "kicker": "Antes de comprar",
+     "titulo": "5 erros que fazem você *pagar caro* numa TV",
+     "sub": "E como evitar cada um"
+    },
+    {
+     "tipo": "texto",
+     "n": 1,
+     "titulo": "Escolher o tamanho no olho",
+     "corpo": "Meça a distância do sofá. Multiplique os metros por 24 para um tamanho confortável e por 33 para experiência de cinema."
+    },
+    {
+     "tipo": "texto",
+     "n": 2,
+     "titulo": "Acreditar em “120 Hz efetivos”",
+     "corpo": "“Motion Rate” e “Hz efetivos” costumam indicar uma tela de 60 Hz com processamento. Procure “taxa de atualização nativa” na ficha."
+    },
+    {
+     "tipo": "texto",
+     "n": 3,
+     "titulo": "Pagar por 8K",
+     "corpo": "Quase não há conteúdo em 8K, e da distância do sofá a diferença para o 4K é difícil de ver. O dinheiro rende mais em contraste e brilho."
+    },
+    {
+     "tipo": "texto",
+     "n": 4,
+     "titulo": "Achar que resolução é qualidade",
+     "corpo": "Uma TV 4K barata pode ter imagem pior que uma Full HD boa. Contraste, brilho e cores pesam mais que o número de pixels."
+    },
+    {
+     "tipo": "texto",
+     "n": 5,
+     "titulo": "Ignorar o consumo",
+     "corpo": "A etiqueta do Inmetro traz o consumo em kWh/mês. Entre TVs do mesmo tamanho, a diferença aparece na conta todo mês."
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Compare TVs pelo que importa",
+     "corpo": "Tamanho, tecnologia de tela e consumo oficial lado a lado."
+    }
+   ],
+   "legenda": "Antes de escolher a próxima TV, confira se você não está caindo em um destes erros. Tamanho certo, Hz nativos e consumo oficial fazem mais diferença do que o número na caixa.",
+   "hashtags": [
+    "smarttv",
+    "televisao",
+    "dicasdecompra",
+    "tv4k"
+   ]
+  },
+  {
+   "slug": "tvs-55-por-perfil",
+   "cat": "televisores",
+   "video": false,
+   "link": "/televisores/55-polegadas/",
+   "slides": [
+    {
+     "tipo": "capa",
+     "kicker": "Escolhas do Qual Levar",
+     "titulo": "TV de 55\": *a melhor para cada uso*",
+     "sub": "Filmes, sala clara ou videogame"
+    },
+    {
+     "tipo": "selecao",
+     "cat": "televisores",
+     "selecao": "oled",
+     "titulo": "Filmes no escuro · OLED 55\"",
+     "n": 3,
+     "filtro": {
+      "polegadas": 55
+     },
+     "detalhes": [
+      "tela",
+      "taxa_nativa_hz"
+     ]
+    },
+    {
+     "tipo": "selecao",
+     "cat": "televisores",
+     "selecao": "mini-led",
+     "titulo": "Sala clara · Mini LED 55\"",
+     "n": 3,
+     "filtro": {
+      "polegadas": 55
+     },
+     "detalhes": [
+      "tela",
+      "taxa_nativa_hz"
+     ]
+    },
+    {
+     "tipo": "selecao",
+     "cat": "televisores",
+     "selecao": "para-videogame",
+     "titulo": "Videogame · 55 polegadas",
+     "n": 3,
+     "filtro": {
+      "polegadas": 55
+     },
+     "detalhes": [
+      "tela",
+      "taxa_nativa_hz"
+     ]
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Veja todas as TVs de 55\"",
+     "corpo": "Compare lado a lado e veja onde comprar."
+    }
+   ],
+   "legenda": "Três jeitos de usar uma TV de 55 polegadas e os modelos que mais combinam com cada um, pela ordem de critérios do site.",
+   "hashtags": [
+    "smarttv",
+    "tv55",
+    "oled",
+    "miniled"
+   ],
+   "dia": 2
+  },
+  {
+   "dia": 3,
+   "slug": "oled-ou-mini-led",
+   "cat": "televisores",
+   "video": true,
+   "link": "/guias/oled-qled-mini-led-ou-led/",
+   "slides": [
+    {
+     "tipo": "capa",
+     "kicker": "Comparativo",
+     "titulo": "OLED ou Mini LED: *qual vale mais* para você?",
+     "sub": "Depende de uma coisa: a luz da sua sala"
+    },
+    {
+     "tipo": "vs",
+     "titulo": "As diferenças que você enxerga",
+     "colunas": [
+      "OLED",
+      "Mini LED"
+     ],
+     "linhas": [
+      [
+       "Preto",
+       "Perfeito: cada ponto apaga sozinho",
+       "Muito bom, com zonas de luz"
+      ],
+      [
+       "Brilho",
+       "Em geral, menor",
+       "Muito alto"
+      ],
+      [
+       "Melhor sala",
+       "Escura, para filmes",
+       "Clara, esporte de dia"
+      ],
+      [
+       "Cuidado",
+       "Imagem fixa por horas, todo dia",
+       "Leve halo em volta de objetos claros"
+      ]
+     ]
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Escolha rápida",
+     "itens": [
+      {
+       "t": "Filmes e séries no escuro: OLED"
+      },
+      {
+       "t": "Sala clara e uso geral: Mini LED ou QLED"
+      },
+      {
+       "t": "Orçamento apertado: LED com painel VA"
+      },
+      {
+       "t": "Videogame: 120 Hz nativos e HDMI 2.1, em qualquer tecnologia"
+      }
+     ]
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Guia completo das tecnologias de tela",
+     "corpo": "LED, QLED, Mini LED e OLED explicados sem jargão."
+    }
+   ],
+   "legenda": "OLED tem o preto perfeito; Mini LED brilha muito mais. A escolha certa depende da sua sala e do que você mais assiste.",
+   "hashtags": [
+    "oled",
+    "miniled",
+    "smarttv",
+    "tecnologia"
+   ]
+  },
+  {
+   "dia": 4,
+   "slug": "geladeira-para-familia-de-4",
+   "cat": "geladeiras",
+   "video": false,
+   "link": "/guias/tamanho-de-geladeira/",
+   "slides": [
+    {
+     "tipo": "capa",
+     "kicker": "Guia rápido",
+     "titulo": "Qual geladeira comprar para *uma família de 4*?",
+     "sub": "Litros, portas e o que olhar na etiqueta"
+    },
+    {
+     "tipo": "dado",
+     "numero": "300 a 450 L",
+     "rotulo": "para 3 ou 4 pessoas",
+     "corpo": "Regra prática de mercado, não norma técnica. Quem faz compras grandes ou cozinha muito pode subir uma faixa."
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Uma porta, duplex ou inverse?",
+     "itens": [
+      {
+       "t": "Uma porta: mais barata, congelador pequeno"
+      },
+      {
+       "t": "Duplex: freezer separado em cima, mais espaço para congelados"
+      },
+      {
+       "t": "Inverse: geladeira na altura dos olhos, freezer embaixo"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "titulo": "Frost free vale a pena?",
+     "corpo": "Para a maioria, sim: não forma gelo e dispensa descongelar. O consumo de cada modelo está na etiqueta, então dá para escolher um frost free eficiente."
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Encontre a geladeira certa",
+     "corpo": "Modelos agrupados por tipo e tamanho, com consumo oficial."
+    }
+   ],
+   "legenda": "Para 3 ou 4 pessoas, a faixa de 300 a 450 litros costuma atender. Depois, escolha o formato e compare o consumo entre modelos do mesmo tamanho.",
+   "hashtags": [
+    "geladeira",
+    "cozinha",
+    "casanova",
+    "dicasdecompra"
+   ]
+  },
+  {
+   "dia": 5,
+   "slug": "samsung-ou-lg-tv",
+   "cat": "televisores",
+   "video": true,
+   "link": "/comparativos/samsung-ou-lg-tv/",
+   "slides": [
+    {
+     "tipo": "capa",
+     "kicker": "Comparativo",
+     "titulo": "Samsung ou LG: *o que realmente* muda?",
+     "sub": "Sem torcida, só as diferenças práticas"
+    },
+    {
+     "tipo": "vs",
+     "titulo": "Diferenças práticas",
+     "colunas": [
+      "Samsung",
+      "LG"
+     ],
+     "linhas": [
+      [
+       "Sistema",
+       "Tizen",
+       "webOS"
+      ],
+      [
+       "HDR em que aposta",
+       "HDR10+",
+       "Dolby Vision"
+      ],
+      [
+       "Linha de entrada ao topo",
+       "Sim",
+       "Sim"
+      ]
+     ]
+    },
+    {
+     "tipo": "texto",
+     "titulo": "A ordem certa da escolha",
+     "corpo": "Primeiro o tamanho para a sua sala. Depois a tecnologia de tela. A marca vem por último, para desempatar sistema e recursos."
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Comparativo completo Samsung × LG",
+     "corpo": "Com números do nosso catálogo: tecnologias, 120 Hz e consumo em 55\"."
+    }
+   ],
+   "legenda": "As duas marcas têm boas opções da entrada ao topo. As diferenças mais práticas estão no sistema e no formato de HDR. Escolha primeiro tamanho e tecnologia.",
+   "hashtags": [
+    "samsung",
+    "lg",
+    "smarttv",
+    "comparativo"
+   ]
+  },
+  {
+   "slug": "ar-para-quarto",
+   "cat": "ar-condicionado",
+   "video": false,
+   "link": "/ar-condicionado/selecao/quarto-ate-12m2/",
+   "slides": [
+    {
+     "tipo": "capa",
+     "kicker": "Escolhas do Qual Levar",
+     "titulo": "Ar-condicionado para quarto: *os que mais combinam*",
+     "sub": "Para ambientes de até 12 m²"
+    },
+    {
+     "tipo": "selecao",
+     "cat": "ar-condicionado",
+     "selecao": "quarto-ate-12m2",
+     "titulo": "Quarto de até 12 m² · inverter",
+     "n": 3,
+     "detalhes": [
+      "btu",
+      "funcao"
+     ]
+    },
+    {
+     "tipo": "texto",
+     "titulo": "Instalação conta muito",
+     "corpo": "Tubulação longa, vazamento de gás ou unidade externa mal posicionada derrubam o desempenho. Confira as regras de garantia do fabricante."
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Compare os modelos para quarto",
+     "corpo": "Capacidade, consumo e onde comprar."
+    }
+   ],
+   "legenda": "Os modelos que mais combinam com um quarto de até 12 m², pela seleção do Qual Levar.",
+   "hashtags": [
+    "arcondicionado",
+    "quarto",
+    "verao",
+    "inverter"
+   ],
+   "dia": 6
+  },
+  {
+   "slug": "como-escolher-tv-em-3-passos",
+   "cat": "televisores",
+   "video": true,
+   "link": "/televisores/",
+   "slides": [
+    {
+     "tipo": "capa",
+     "kicker": "Guia rápido",
+     "titulo": "Como escolher TV *em 3 passos*",
+     "sub": "Na ordem certa"
+    },
+    {
+     "tipo": "texto",
+     "n": 1,
+     "titulo": "Tamanho pela distância",
+     "corpo": "Metros até o sofá × 24 = confortável; × 33 = cinema. A 2,5 m, de cerca de 60 a 82 polegadas."
+    },
+    {
+     "tipo": "texto",
+     "n": 2,
+     "titulo": "Tecnologia pela sua sala",
+     "corpo": "Sala clara: QLED ou Mini LED. Filmes no escuro: OLED. Orçamento apertado: LED com painel VA."
+    },
+    {
+     "tipo": "texto",
+     "n": 3,
+     "titulo": "Recursos pelo seu uso",
+     "corpo": "Joga no PS5 ou Xbox? 120 Hz nativos e HDMI 2.1. Para streaming e TV aberta, 60 Hz atende."
+    },
+    {
+     "tipo": "cta",
+     "titulo": "O assistente faz isso por você",
+     "corpo": "Três perguntas e os modelos que combinam."
+    }
+   ],
+   "legenda": "Tamanho, tecnologia e recursos, nessa ordem. A marca vem por último.",
+   "hashtags": [
+    "smarttv",
+    "dicasdecompra",
+    "tv4k",
+    "casa"
+   ],
+   "dia": 7
+  },
+  {
+   "dia": 8,
+   "slug": "tv-120hz-vale-a-pena",
+   "cat": "televisores",
+   "video": false,
+   "link": "/guias/tv-120-hz-vale-a-pena/",
+   "slides": [
+    {
+     "tipo": "capa",
+     "kicker": "Vale a pena?",
+     "titulo": "TV de 120 Hz: *quem realmente* aproveita",
+     "sub": "E quando 60 Hz dá conta"
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Aproveita",
+     "itens": [
+      {
+       "ok": true,
+       "t": "Quem joga no PS5, Xbox Series X ou PC"
+      },
+      {
+       "ok": true,
+       "t": "Quem vê muito esporte"
+      },
+      {
+       "ok": false,
+       "t": "Novelas, notícias e streaming: ganho pequeno"
+      }
+     ]
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Se você joga, confira",
+     "itens": [
+      {
+       "t": "120 Hz nativos (não “efetivos”)"
+      },
+      {
+       "t": "HDMI 2.1 para 4K a 120 quadros"
+      },
+      {
+       "t": "VRR, contra cortes na imagem"
+      },
+      {
+       "t": "ALLM, o modo jogo automático"
+      }
+     ]
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Filtre TVs com 120 Hz nativos",
+     "corpo": "Segundo a ficha técnica dos fabricantes."
+    }
+   ],
+   "legenda": "120 Hz faz diferença em jogos e esporte. Para o resto, 60 Hz atende bem. Cuidado com os “Hz efetivos” nas caixas.",
+   "hashtags": [
+    "ps5",
+    "xboxseriesx",
+    "smarttv",
+    "gamer"
+   ]
+  },
+  {
+   "dia": 9,
+   "slug": "lavadora-familia-de-4",
+   "cat": "lavadoras",
+   "video": true,
+   "link": "/guias/capacidade-de-lavadora/",
+   "slides": [
+    {
+     "tipo": "capa",
+     "kicker": "Não compre antes de ver",
+     "titulo": "Lavadora para 4 pessoas: *quantos quilos*?",
+     "sub": "O erro mais comum é comprar pequena"
+    },
+    {
+     "tipo": "dado",
+     "numero": "11 a 14 kg",
+     "rotulo": "para 3 ou 4 pessoas",
+     "corpo": "Regra prática de mercado. Se lava edredom em casa, prefira 12 kg ou mais e confira no manual se o modelo aceita."
+    },
+    {
+     "tipo": "texto",
+     "titulo": "O que os quilos significam",
+     "corpo": "É o peso máximo de roupa seca por lavagem. Uma carga de uma família de quatro, com toalhas e lençóis, passa fácil de 8 kg."
+    },
+    {
+     "tipo": "texto",
+     "titulo": "Maior gasta mais?",
+     "corpo": "Por ciclo, sim. Mas, se evita lavagens extras, compensa. Para comparar, use litros de água por quilo de roupa."
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Compare lavadoras",
+     "corpo": "Água por quilo, energia e eficiência de lavagem medidas pelo Inmetro."
+    }
+   ],
+   "legenda": "Para uma família de quatro, 11 a 14 kg costuma ser o ponto certo. Pequena demais obriga a lavar mais vezes.",
+   "hashtags": [
+    "lavadora",
+    "maquinadelavar",
+    "casa",
+    "dicasdecompra"
+   ]
+  },
+  {
+   "dia": 10,
+   "slug": "tamanho-ideal-da-tv",
+   "cat": "televisores",
+   "video": true,
+   "link": "/guias/tamanho-ideal-da-tv/",
+   "slides": [
+    {
+     "tipo": "capa",
+     "kicker": "Faça a conta",
+     "titulo": "Qual o *tamanho ideal* da TV para o seu sofá?",
+     "sub": "Uma multiplicação resolve"
+    },
+    {
+     "tipo": "dado",
+     "numero": "× 24 a × 33",
+     "rotulo": "polegadas por metro de distância",
+     "corpo": "× 24 para um tamanho confortável, × 33 para experiência de cinema. A 2,5 m: de cerca de 60 a 82 polegadas."
+    },
+    {
+     "tipo": "texto",
+     "titulo": "De onde vem a conta",
+     "corpo": "A tela deve ocupar de 30° a 40° do seu campo de visão. Convertendo para telas 16:9, dá cerca de 24 a 33 polegadas por metro."
+    },
+    {
+     "tipo": "texto",
+     "titulo": "Na dúvida entre dois tamanhos",
+     "corpo": "Com orçamento limitado, um tamanho abaixo com imagem melhor costuma agradar mais."
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Calcule no site",
+     "corpo": "Informe a distância e veja os tamanhos que combinam."
+    }
+   ],
+   "legenda": "Distância em metros × 24 = tamanho confortável. × 33 = cinema. Salve para a hora da compra.",
+   "hashtags": [
+    "smarttv",
+    "salaDeEstar",
+    "decoracao",
+    "dicasdecompra"
+   ]
+  },
+  {
+   "dia": 11,
+   "slug": "geladeira-inverter-ou-convencional",
+   "cat": "geladeiras",
+   "video": false,
+   "link": "/guias/geladeira-inverter-ou-convencional/",
+   "slides": [
+    {
+     "tipo": "capa",
+     "kicker": "Comparativo",
+     "titulo": "Geladeira inverter *sempre* gasta menos?",
+     "sub": "Nem sempre. Veja o que comparar"
+    },
+    {
+     "tipo": "vs",
+     "titulo": "Como cada uma funciona",
+     "colunas": [
+      "Convencional",
+      "Inverter"
+     ],
+     "linhas": [
+      [
+       "Compressor",
+       "Liga e desliga",
+       "Varia a rotação"
+      ],
+      [
+       "Ruído",
+       "Maior",
+       "Em geral, menor"
+      ],
+      [
+       "Temperatura",
+       "Oscila mais",
+       "Mais estável"
+      ],
+      [
+       "Conserto",
+       "Mais simples",
+       "Placa pode custar mais"
+      ]
+     ]
+    },
+    {
+     "tipo": "texto",
+     "titulo": "O que decide a conta",
+     "corpo": "O consumo medido pelo Inmetro já inclui o efeito do compressor. Uma convencional eficiente pode gastar menos que uma inverter maior. Compare os kWh/mês."
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Compare o consumo real",
+     "corpo": "Geladeiras agrupadas por tipo, tamanho e etiqueta."
+    }
+   ],
+   "legenda": "Inverter costuma ser mais silenciosa e estável, mas quem decide a conta de luz é o consumo em kWh/mês da etiqueta.",
+   "hashtags": [
+    "geladeira",
+    "inverter",
+    "economiadeenergia",
+    "cozinha"
+   ]
+  },
+  {
+   "dia": 12,
+   "slug": "4k-full-hd-ou-8k",
+   "cat": "televisores",
+   "video": true,
+   "link": "/guias/4k-full-hd-ou-8k/",
+   "slides": [
+    {
+     "tipo": "capa",
+     "kicker": "Guia rápido",
+     "titulo": "4K, Full HD ou 8K: *onde está* o dinheiro bem gasto",
+     "sub": "Resolução não é qualidade de imagem"
+    },
+    {
+     "tipo": "vs",
+     "titulo": "Pixels na tela",
+     "colunas": [
+      "Full HD",
+      "4K"
+     ],
+     "linhas": [
+      [
+       "Pixels",
+       "≈ 2 milhões",
+       "≈ 8 milhões"
+      ],
+      [
+       "Quando escolher",
+       "TVs pequenas",
+       "43\" ou mais"
+      ]
+     ]
+    },
+    {
+     "tipo": "texto",
+     "titulo": "E o 8K?",
+     "corpo": "Cerca de 33 milhões de pixels, mas quase não há conteúdo e, da distância do sofá, a diferença para o 4K é difícil de ver."
+    },
+    {
+     "tipo": "texto",
+     "titulo": "O que pesa mais",
+     "corpo": "Contraste, brilho e cores. Uma TV 4K barata pode ter imagem pior que uma Full HD boa."
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Veja as TVs por tamanho",
+     "corpo": "Com resolução e tecnologia de tela de cada modelo."
+    }
+   ],
+   "legenda": "4K para telas de 43\" ou mais; Full HD só em TVs pequenas; 8K ainda não compensa.",
+   "hashtags": [
+    "tv4k",
+    "smarttv",
+    "8k",
+    "tecnologia"
+   ]
+  },
+  {
+   "dia": 13,
+   "slug": "ar-condicionado-inverter",
+   "cat": "ar-condicionado",
+   "video": false,
+   "link": "/guias/ar-condicionado-inverter/",
+   "slides": [
+    {
+     "tipo": "capa",
+     "kicker": "Vale a pena?",
+     "titulo": "Ar inverter: *quando compensa* pagar mais",
+     "sub": "E o índice que mede a eficiência"
+    },
+    {
+     "tipo": "texto",
+     "titulo": "Como funciona",
+     "corpo": "O compressor trabalha forte para gelar e depois reduz para manter a temperatura. O convencional liga e desliga o tempo todo."
+    },
+    {
+     "tipo": "texto",
+     "titulo": "IDRS: quanto maior, melhor",
+     "corpo": "É o índice da etiqueta atual do Inmetro: quanto frio o aparelho entrega por unidade de energia ao longo de uma estação."
+    },
+    {
+     "tipo": "texto",
+     "titulo": "Instalação conta muito",
+     "corpo": "Tubulação longa, vazamento de gás ou unidade externa mal posicionada derrubam o desempenho. Confira as regras de garantia."
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Compare consumo e IDRS",
+     "corpo": "Ar-condicionados agrupados por capacidade e função."
+    }
+   ],
+   "legenda": "Para quem usa várias horas por dia, o inverter é a escolha certa. Compare pelo IDRS e pelo consumo anual.",
+   "hashtags": [
+    "arcondicionado",
+    "inverter",
+    "verao",
+    "contadeluz"
+   ]
+  },
+  {
+   "dia": 14,
+   "slug": "quando-vale-pagar-mais",
+   "cat": null,
+   "video": true,
+   "link": "/guias/quando-vale-pagar-mais/",
+   "slides": [
+    {
+     "tipo": "capa",
+     "kicker": "Antes de pagar mais",
+     "titulo": "Quando vale a pena *pagar mais* por um produto?",
+     "sub": "4 perguntas para fazer"
+    },
+    {
+     "tipo": "texto",
+     "n": 1,
+     "titulo": "Resolve um problema seu?",
+     "corpo": "120 Hz para quem joga, frost free para quem odeia descongelar. Se o recurso não muda sua rotina, não pague por ele."
+    },
+    {
+     "tipo": "texto",
+     "n": 2,
+     "titulo": "A diferença se paga?",
+     "corpo": "Em geladeiras e ar-condicionado, a eficiência pode devolver parte do preço na conta de luz."
+    },
+    {
+     "tipo": "texto",
+     "n": 3,
+     "titulo": "O que você perde economizando?",
+     "corpo": "Capacidade pequena demais obriga a usar mais vezes. Errar no tamanho costuma sair mais caro."
+    },
+    {
+     "tipo": "texto",
+     "n": 4,
+     "titulo": "Tem assistência perto?",
+     "corpo": "Para produtos caros e de uso longo, assistência técnica na sua cidade pesa tanto quanto o preço."
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Decida com dados",
+     "corpo": "Recomendações por perfil de uso, sem patrocínio no ranking."
+    }
+   ],
+   "legenda": "Pagar mais só faz sentido quando resolve algo do seu dia a dia, se paga em economia ou evita uma troca antes do tempo.",
+   "hashtags": [
+    "financaspessoais",
+    "dicasdecompra",
+    "economia",
+    "consumoconsciente"
+   ]
+  },
+  {
+   "slug": "geladeiras-familia-escolhas",
+   "cat": "geladeiras",
+   "video": false,
+   "link": "/geladeiras/selecao/familia-4-pessoas/",
+   "slides": [
+    {
+     "tipo": "capa",
+     "kicker": "Escolhas do Qual Levar",
+     "titulo": "Geladeira para família de 4: *as que mais combinam*",
+     "sub": "Capacidade certa e bom consumo"
+    },
+    {
+     "tipo": "selecao",
+     "cat": "geladeiras",
+     "selecao": "familia-4-pessoas",
+     "titulo": "Família de 4 pessoas",
+     "n": 3,
+     "detalhes": [
+      "volume_l",
+      "degelo"
+     ]
+    },
+    {
+     "tipo": "texto",
+     "titulo": "Antes de fechar",
+     "corpo": "Meça o espaço e a passagem da porta. Duplex ou inverse se você congela bastante."
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Compare as geladeiras da seleção",
+     "corpo": "Lado a lado, com onde comprar."
+    }
+   ],
+   "legenda": "As geladeiras que mais combinam com uma família de quatro pessoas, pela seleção do Qual Levar.",
+   "hashtags": [
+    "geladeira",
+    "cozinha",
+    "casanova",
+    "familia"
+   ],
+   "dia": 15
+  },
+  {
+   "dia": 16,
+   "slug": "superior-frontal-ou-lava-e-seca",
+   "cat": "lavadoras",
+   "video": true,
+   "link": "/guias/abertura-superior-frontal-ou-lava-e-seca/",
+   "slides": [
+    {
+     "tipo": "capa",
+     "kicker": "Comparativo",
+     "titulo": "Superior, frontal ou *lava e seca*?",
+     "sub": "Cada uma resolve um problema diferente"
+    },
+    {
+     "tipo": "vs",
+     "titulo": "Superior × frontal",
+     "colunas": [
+      "Superior",
+      "Frontal"
+     ],
+     "linhas": [
+      [
+       "Preço",
+       "Geralmente menor",
+       "Maior"
+      ],
+      [
+       "Ciclo",
+       "Mais curto",
+       "Mais longo"
+      ],
+      [
+       "Água",
+       "Costuma usar mais por kg",
+       "Costuma usar menos"
+      ],
+      [
+       "Tecidos",
+       "—",
+       "Costuma tratar melhor"
+      ]
+     ]
+    },
+    {
+     "tipo": "texto",
+     "titulo": "Lava e seca",
+     "corpo": "Faz tudo numa máquina só, mas a capacidade de secagem costuma ser menor e secar gasta muita energia. Vale para quem não tem onde estender."
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Compare lavadoras por tipo",
+     "corpo": "Com água por quilo e eficiência de lavagem medidas pelo Inmetro."
+    }
+   ],
+   "legenda": "Superior é mais barata e rápida; frontal economiza água e cuida melhor da roupa; lava e seca é para quem não tem varal.",
+   "hashtags": [
+    "lavadora",
+    "lavaeseca",
+    "areadeservico",
+    "casa"
+   ]
+  },
+  {
+   "dia": 17,
+   "slug": "baratos-que-saem-caros",
+   "cat": null,
+   "video": true,
+   "link": "/como-funciona/",
+   "slides": [
+    {
+     "tipo": "capa",
+     "kicker": "Cuidado",
+     "titulo": "Produtos baratos que *podem sair caros*",
+     "sub": "O preço da etiqueta não é o custo total"
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Onde o barato pesa depois",
+     "itens": [
+      {
+       "ok": false,
+       "t": "Ar e geladeira ineficientes: a conta de luz cobra todo mês"
+      },
+      {
+       "ok": false,
+       "t": "Lavadora pequena demais: mais ciclos, mais água e energia"
+      },
+      {
+       "ok": false,
+       "t": "TV pequena demais para a sala: frustração"
+      },
+      {
+       "ok": false,
+       "t": "Sem assistência na cidade: conserto difícil"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "titulo": "Como evitar",
+     "corpo": "Compare o consumo oficial entre modelos do mesmo tamanho e escolha a capacidade pelo seu uso real, não pelo menor preço."
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Veja o custo de energia por ano",
+     "corpo": "Nas páginas de produto, com a sua tarifa."
+    }
+   ],
+   "legenda": "Um eletrodoméstico ineficiente ou pequeno demais cobra a diferença ao longo dos anos. Olhe o custo total, não só o preço.",
+   "hashtags": [
+    "economia",
+    "contadeluz",
+    "dicasdecompra",
+    "financaspessoais"
+   ]
+  },
+  {
+   "dia": 18,
+   "slug": "micro-ondas-tamanho-ideal",
+   "cat": "micro-ondas",
+   "video": false,
+   "link": "/guias/tamanho-de-micro-ondas/",
+   "slides": [
+    {
+     "tipo": "capa",
+     "kicker": "Guia rápido",
+     "titulo": "Micro-ondas: *quantos litros* você precisa?",
+     "sub": "E a medida que quase ninguém confere"
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Litros por uso",
+     "itens": [
+      {
+       "t": "1 ou 2 pessoas, só esquentar: 18 a 25 L"
+      },
+      {
+       "t": "Família: 25 a 32 L"
+      },
+      {
+       "t": "Travessas grandes: 30 L ou mais"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "titulo": "Confira no anúncio",
+     "corpo": "Medidas externas, folga para ventilação e o diâmetro do prato giratório. Essas informações não estão no registro do Inmetro."
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Compare micro-ondas",
+     "corpo": "Eficiência medida pelo Inmetro: quanto da energia vira aquecimento."
+    }
+   ],
+   "legenda": "Cerca de 20 L para quem só esquenta comida; 25 a 32 L para famílias. E confira sempre o diâmetro do prato.",
+   "hashtags": [
+    "microondas",
+    "cozinha",
+    "casanova",
+    "dicasdecompra"
+   ]
+  },
+  {
+   "slug": "tvs-para-videogame",
+   "cat": "televisores",
+   "video": false,
+   "link": "/televisores/selecao/para-videogame/",
+   "slides": [
+    {
+     "tipo": "capa",
+     "kicker": "Para gamers",
+     "titulo": "TVs prontas para *PS5 e Xbox*",
+     "sub": "120 Hz nativos, HDMI 2.1 e VRR"
+    },
+    {
+     "tipo": "selecao",
+     "cat": "televisores",
+     "selecao": "para-videogame",
+     "titulo": "Prontas para videogame · 55\"",
+     "n": 3,
+     "filtro": {
+      "polegadas": 55
+     },
+     "detalhes": [
+      "tela",
+      "taxa_nativa_hz"
+     ]
+    },
+    {
+     "tipo": "selecao",
+     "cat": "televisores",
+     "selecao": "para-videogame",
+     "titulo": "Prontas para videogame · 65\"",
+     "n": 3,
+     "filtro": {
+      "polegadas": 65
+     },
+     "detalhes": [
+      "tela",
+      "taxa_nativa_hz"
+     ]
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Veja todas as TVs para jogos",
+     "corpo": "Recursos segundo a ficha do fabricante."
+    }
+   ],
+   "legenda": "Modelos com 120 Hz nativos, HDMI 2.1 e VRR segundo a ficha do fabricante, em 55 e 65 polegadas.",
+   "hashtags": [
+    "ps5",
+    "xbox",
+    "gamer",
+    "smarttv"
+   ],
+   "dia": 19
+  },
+  {
+   "dia": 20,
+   "slug": "geladeira-falta-de-energia",
+   "cat": "geladeiras",
+   "video": true,
+   "link": "/geladeiras/",
+   "slides": [
+    {
+     "tipo": "capa",
+     "kicker": "Pouca gente sabe",
+     "titulo": "A luz caiu: *quantas horas* sua geladeira aguenta?",
+     "sub": "O Inmetro mede isso"
+    },
+    {
+     "tipo": "texto",
+     "titulo": "Retenção de temperatura",
+     "corpo": "O Inmetro mede por quantas horas a geladeira segura a temperatura desligada. Se a luz cai com frequência onde você mora, prefira mais horas."
+    },
+    {
+     "tipo": "texto",
+     "titulo": "Estrelas do freezer",
+     "corpo": "Três estrelas: −18 °C ou menos, bom para guardar congelados por meses. Quatro estrelas: também congela alimentos frescos rapidamente."
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Veja a retenção de cada modelo",
+     "corpo": "Nas fichas das geladeiras, com dados oficiais."
+    }
+   ],
+   "legenda": "Em regiões com quedas de energia frequentes, as horas de retenção de temperatura medidas pelo Inmetro fazem diferença.",
+   "hashtags": [
+    "geladeira",
+    "faltadeenergia",
+    "cozinha",
+    "dicas"
+   ]
+  },
+  {
+   "slug": "tv-65-cinema-em-casa",
+   "cat": "televisores",
+   "video": true,
+   "link": "/televisores/selecao/oled/",
+   "slides": [
+    {
+     "tipo": "capa",
+     "kicker": "Cinema em casa",
+     "titulo": "TV de 65\" para filmes: *as OLED que mais combinam*",
+     "sub": "Preto perfeito na sala escura"
+    },
+    {
+     "tipo": "selecao",
+     "cat": "televisores",
+     "selecao": "oled",
+     "titulo": "OLED · 65 polegadas",
+     "n": 3,
+     "filtro": {
+      "polegadas": 65
+     },
+     "detalhes": [
+      "tela",
+      "taxa_nativa_hz"
+     ]
+    },
+    {
+     "tipo": "texto",
+     "titulo": "Por que OLED para filmes",
+     "corpo": "Cada pixel produz a própria luz e apaga por completo: preto perfeito e ótimo ângulo de visão."
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Compare as OLED de 65\"",
+     "corpo": "E veja onde comprar."
+    }
+   ],
+   "legenda": "Para filmes e séries na sala escura, as OLED de 65 polegadas que mais combinam, pela seleção do site.",
+   "hashtags": [
+    "oled",
+    "cinemaemcasa",
+    "smarttv",
+    "tv65"
+   ],
+   "dia": 21
+  },
+  {
+   "slug": "lavadoras-familia-escolhas",
+   "cat": "lavadoras",
+   "video": false,
+   "link": "/lavadoras/selecao/familia-4-pessoas/",
+   "slides": [
+    {
+     "tipo": "capa",
+     "kicker": "Escolhas do Qual Levar",
+     "titulo": "Lavadora para família de 4: *as que mais combinam*",
+     "sub": "De 11 a 14 kg"
+    },
+    {
+     "tipo": "selecao",
+     "cat": "lavadoras",
+     "selecao": "familia-4-pessoas",
+     "titulo": "Família de 4 pessoas",
+     "n": 3,
+     "detalhes": [
+      "capacidade_kg",
+      "tipo"
+     ]
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Compare as lavadoras da seleção",
+     "corpo": "Lado a lado, com onde comprar."
+    }
+   ],
+   "legenda": "As lavadoras que mais combinam com uma família de quatro, pela seleção do Qual Levar.",
+   "hashtags": [
+    "lavadora",
+    "areadeservico",
+    "casa",
+    "familia"
+   ],
+   "dia": 22
+  },
+  {
+   "dia": 23,
+   "slug": "tv-para-jogar-ps5",
+   "cat": "televisores",
+   "video": true,
+   "link": "/guias/tv-120-hz-vale-a-pena/",
+   "slides": [
+    {
+     "tipo": "capa",
+     "kicker": "Para gamers",
+     "titulo": "TV para PS5 e Xbox: *4 itens* na ficha técnica",
+     "sub": "O resto é marketing"
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Confira na ficha",
+     "itens": [
+      {
+       "ok": true,
+       "t": "120 Hz nativos"
+      },
+      {
+       "ok": true,
+       "t": "HDMI 2.1"
+      },
+      {
+       "ok": true,
+       "t": "VRR"
+      },
+      {
+       "ok": true,
+       "t": "ALLM (modo jogo automático)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "titulo": "Desconfie de",
+     "corpo": "“Motion Rate 120”, “120 Hz efetivos” ou “Clear Motion”: costumam indicar tela de 60 Hz com processamento."
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Filtre TVs para jogos",
+     "corpo": "Recursos segundo a ficha do fabricante."
+    }
+   ],
+   "legenda": "Para jogar a 120 quadros no PS5 ou Xbox Series X, a TV precisa de 120 Hz nativos e HDMI 2.1. VRR e ALLM completam.",
+   "hashtags": [
+    "ps5",
+    "xbox",
+    "gamer",
+    "smarttv"
+   ]
+  },
+  {
+   "slug": "ar-quente-e-frio",
+   "cat": "ar-condicionado",
+   "video": true,
+   "link": "/ar-condicionado/selecao/quente-e-frio/",
+   "slides": [
+    {
+     "tipo": "capa",
+     "kicker": "Verão e inverno",
+     "titulo": "Ar *quente e frio*: vale a pena?",
+     "sub": "E os modelos que mais combinam"
+    },
+    {
+     "tipo": "texto",
+     "titulo": "Para quem vale",
+     "corpo": "Para quem usa o ar também no inverno. Um só aparelho resfria e aquece o ambiente."
+    },
+    {
+     "tipo": "selecao",
+     "cat": "ar-condicionado",
+     "selecao": "quente-e-frio",
+     "titulo": "Quente e frio",
+     "n": 3,
+     "detalhes": [
+      "btu"
+     ]
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Compare os modelos quente e frio",
+     "corpo": "Capacidade e onde comprar."
+    }
+   ],
+   "legenda": "Ar quente e frio serve o ano todo. Veja os modelos que mais combinam pela seleção do site.",
+   "hashtags": [
+    "arcondicionado",
+    "inverno",
+    "verao",
+    "casa"
+   ],
+   "dia": 24
+  },
+  {
+   "dia": 25,
+   "slug": "frost-free-vale-a-pena",
+   "cat": "geladeiras",
+   "video": false,
+   "link": "/guias/tamanho-de-geladeira/",
+   "slides": [
+    {
+     "tipo": "capa",
+     "kicker": "Vale a pena?",
+     "titulo": "Frost free *gasta mais*? Depende do modelo",
+     "sub": "A etiqueta responde"
+    },
+    {
+     "tipo": "texto",
+     "titulo": "O benefício",
+     "corpo": "Não forma gelo e dispensa descongelar. Para a maioria das famílias, compensa no dia a dia."
+    },
+    {
+     "tipo": "texto",
+     "titulo": "E o consumo?",
+     "corpo": "Cada modelo tem o consumo medido na etiqueta. Dá para escolher um frost free eficiente comparando kWh/mês no mesmo tamanho."
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Compare geladeiras frost free",
+     "corpo": "Agrupadas por tipo, tamanho e etiqueta."
+    }
+   ],
+   "legenda": "Frost free é mais cômodo. Para não pagar a mais na conta, compare o consumo entre modelos do mesmo tamanho.",
+   "hashtags": [
+    "geladeira",
+    "frostfree",
+    "cozinha",
+    "economiadeenergia"
+   ]
+  },
+  {
+   "dia": 26,
+   "slug": "metodo-qual-levar",
+   "cat": null,
+   "video": true,
+   "link": "/como-funciona/",
+   "slides": [
+    {
+     "tipo": "capa",
+     "kicker": "Transparência",
+     "titulo": "Como o Qual Levar *escolhe* o que recomendar",
+     "sub": "Comissão não entra na conta"
+    },
+    {
+     "tipo": "lista",
+     "titulo": "O que usamos",
+     "itens": [
+      {
+       "ok": true,
+       "t": "Dados oficiais do Inmetro"
+      },
+      {
+       "ok": true,
+       "t": "Fichas técnicas dos fabricantes, com a origem indicada"
+      },
+      {
+       "ok": true,
+       "t": "Seu perfil de uso"
+      }
+     ]
+    },
+    {
+     "tipo": "lista",
+     "titulo": "O que não usamos",
+     "itens": [
+      {
+       "ok": false,
+       "t": "Comissão das lojas"
+      },
+      {
+       "ok": false,
+       "t": "Testes ou notas inventados"
+      },
+      {
+       "ok": false,
+       "t": "Preços sem confirmação"
+      }
+     ]
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Veja a metodologia completa",
+     "corpo": "Critérios, pesos e fontes de cada categoria."
+    }
+   ],
+   "legenda": "Nossos rankings usam dados oficiais e fichas dos fabricantes. A comissão de cada loja não influencia a ordem.",
+   "hashtags": [
+    "transparencia",
+    "consumidor",
+    "dicasdecompra",
+    "comparativo"
+   ]
+  },
+  {
+   "slug": "lava-e-seca-modelos",
+   "cat": "lavadoras",
+   "video": false,
+   "link": "/lavadoras/selecao/lava-e-seca/",
+   "slides": [
+    {
+     "tipo": "capa",
+     "kicker": "Sem varal?",
+     "titulo": "Lava e seca: *os modelos que mais combinam*",
+     "sub": "Para quem não tem onde estender"
+    },
+    {
+     "tipo": "texto",
+     "titulo": "Antes de escolher",
+     "corpo": "A capacidade de secagem costuma ser menor que a de lavagem, e secar gasta energia e tempo."
+    },
+    {
+     "tipo": "selecao",
+     "cat": "lavadoras",
+     "selecao": "lava-e-seca",
+     "titulo": "Lava e seca",
+     "n": 3,
+     "detalhes": [
+      "capacidade_kg"
+     ]
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Compare as lava e seca",
+     "corpo": "Lado a lado, com onde comprar."
+    }
+   ],
+   "legenda": "Lava e seca resolve a vida de quem não tem varal. Veja os modelos que mais combinam.",
+   "hashtags": [
+    "lavaeseca",
+    "apartamento",
+    "casa",
+    "lavadora"
+   ],
+   "dia": 27
+  },
+  {
+   "dia": 28,
+   "slug": "qled-o-que-e",
+   "cat": "televisores",
+   "video": true,
+   "link": "/guias/oled-qled-mini-led-ou-led/",
+   "slides": [
+    {
+     "tipo": "capa",
+     "kicker": "Sem jargão",
+     "titulo": "QLED não é OLED: *entenda a diferença*",
+     "sub": "Os nomes confundem de propósito?"
+    },
+    {
+     "tipo": "texto",
+     "titulo": "QLED",
+     "corpo": "É uma TV LED com uma camada de pontos quânticos: cores mais saturadas e brilho mais alto. O contraste continua dependendo do painel."
+    },
+    {
+     "tipo": "texto",
+     "titulo": "OLED",
+     "corpo": "Não tem luz de fundo: cada pixel produz a própria luz e pode desligar por completo. Preto perfeito e ótimo ângulo de visão."
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Guia das tecnologias de tela",
+     "corpo": "E as TVs de cada tecnologia no catálogo."
+    }
+   ],
+   "legenda": "Uma letra de diferença, tecnologias bem diferentes. QLED é LED com cores melhores; OLED não tem luz de fundo.",
+   "hashtags": [
+    "qled",
+    "oled",
+    "smarttv",
+    "tecnologia"
+   ]
+  },
+  {
+   "slug": "micro-ondas-familia",
+   "cat": "micro-ondas",
+   "video": false,
+   "link": "/micro-ondas/selecao/familia/",
+   "slides": [
+    {
+     "tipo": "capa",
+     "kicker": "Escolhas do Qual Levar",
+     "titulo": "Micro-ondas para a família: *os que mais combinam*",
+     "sub": "De 25 a 32 litros"
+    },
+    {
+     "tipo": "selecao",
+     "cat": "micro-ondas",
+     "selecao": "familia",
+     "titulo": "Para a família",
+     "n": 3,
+     "detalhes": [
+      "volume_l"
+     ]
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Compare os micro-ondas",
+     "corpo": "Lado a lado, com onde comprar."
+    }
+   ],
+   "legenda": "Os micro-ondas que mais combinam com uma família, pela seleção do Qual Levar.",
+   "hashtags": [
+    "microondas",
+    "cozinha",
+    "casanova",
+    "familia"
+   ],
+   "dia": 29
+  },
+  {
+   "dia": 30,
+   "slug": "checklist-antes-de-comprar",
+   "cat": null,
+   "video": true,
+   "link": "/",
+   "slides": [
+    {
+     "tipo": "capa",
+     "kicker": "Salve este post",
+     "titulo": "Checklist *antes de comprar* um eletro",
+     "sub": "5 conferências rápidas"
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Confira",
+     "itens": [
+      {
+       "ok": true,
+       "t": "Tamanho ou capacidade pelo seu uso real"
+      },
+      {
+       "ok": true,
+       "t": "Consumo em kWh, não só a letra"
+      },
+      {
+       "ok": true,
+       "t": "Recursos que mudam sua rotina"
+      },
+      {
+       "ok": true,
+       "t": "Medidas do espaço e da instalação"
+      },
+      {
+       "ok": true,
+       "t": "Assistência técnica na sua cidade"
+      }
+     ]
+    },
+    {
+     "tipo": "cta",
+     "titulo": "O Qual Levar faz a comparação",
+     "corpo": "Responda 3 perguntas e veja os modelos que combinam com você."
+    }
+   ],
+   "legenda": "Cinco conferências que evitam a maioria dos arrependimentos de compra. Salve para a próxima.",
+   "hashtags": [
+    "dicasdecompra",
+    "casanova",
+    "eletrodomesticos",
+    "economia"
+   ]
+  }
+ ]
+}

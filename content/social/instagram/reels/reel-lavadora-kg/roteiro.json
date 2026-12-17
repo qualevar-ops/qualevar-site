@@ -1,0 +1,38 @@
+{
+ "id": "reel-lavadora-kg",
+ "gancho": "Os kg da lavadora *não são o que parece*",
+ "duracao_s": 15.6,
+ "narrado": true,
+ "cenas": [
+  {
+   "foto": "lavadora-frontal",
+   "texto": "Os kg da lavadora *não são o que parece*",
+   "fala": "Os quilos da lavadora não são o que parece.",
+   "seg": 2.6
+  },
+  {
+   "foto": "lavadora-frontal",
+   "texto": "Capacidade = *roupa seca*",
+   "fala": "A capacidade se refere a roupa seca.",
+   "seg": 2.2
+  },
+  {
+   "foto": "compra-celular",
+   "texto": "Edredom ocupa *muito volume*",
+   "fala": "Edredom e cobertor ocupam muito volume.",
+   "seg": 2.4
+  },
+  {
+   "foto": "lavadora-frontal",
+   "texto": "Lava peças grandes? *Suba a capacidade*",
+   "fala": "Se lava peças grandes em casa, suba a capacidade.",
+   "seg": 2.6
+  },
+  {
+   "foto": "compra-celular",
+   "texto": "Compare por kg no *Qual Levar*",
+   "fala": "Compare por capacidade no Qual Levar.",
+   "seg": 2.4
+  }
+ ]
+}

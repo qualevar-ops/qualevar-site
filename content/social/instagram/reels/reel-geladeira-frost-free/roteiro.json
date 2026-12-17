@@ -1,0 +1,28 @@
+{
+ "id": "reel-geladeira-frost-free",
+ "gancho": "Frost Free *ou degelo manual?*",
+ "duracao_s": 14.4,
+ "narrado": true,
+ "cenas": [
+  {
+   "foto": "cozinha-geladeira-inox",
+   "texto": "Frost Free *ou degelo manual?*",
+   "fala": "Frost Free ou degelo manual?"
+  },
+  {
+   "foto": "geladeira-inox",
+   "texto": "Frost Free: *sem gelo nas paredes*",
+   "fala": "A Frost Free não forma gelo nas paredes. Você não precisa descongelar."
+  },
+  {
+   "foto": "cozinha-geladeira-amarela",
+   "texto": "Manual: *descongelar de tempos em tempos*",
+   "fala": "No degelo manual, é preciso desligar e descongelar de tempos em tempos."
+  },
+  {
+   "foto": "compra-celular",
+   "texto": "Escolha no *Qual Levar*",
+   "fala": "Escolha a sua no Qual Levar."
+  }
+ ]
+}

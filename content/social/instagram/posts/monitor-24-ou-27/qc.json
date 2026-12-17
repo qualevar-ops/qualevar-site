@@ -1,0 +1,28 @@
+{
+ "gerado_em": "2026-12-15T10:15:50.711Z",
+ "slides": {
+  "1": {
+   "erros": [
+    "fora da área segura: \"Fotos: anúncios Kabum · características \"",
+    "fonte de 19 px: \"Fotos: anúncios Kabum · características \"",
+    "contraste 2.4:1: \"Fotos: anúncios Kabum · características \""
+   ],
+   "avisos": [
+    "fonte de 24 px: \"1/2\"",
+    "fonte de 24 px: \"24\"\"",
+    "fonte de 26 px: \"Full HD · 180 Hz\"",
+    "fonte de 24 px: \"27\"\""
+   ],
+   "corrigido": false,
+   "tentativas": 1
+  },
+  "2": {
+   "erros": [],
+   "avisos": [
+    "fonte de 24 px: \"2/2\""
+   ],
+   "corrigido": false,
+   "tentativas": 0
+  }
+ }
+}

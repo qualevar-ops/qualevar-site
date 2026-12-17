@@ -1,0 +1,35 @@
+{
+ "linha": 3,
+ "slug": "reel-geladeira-frost-free",
+ "data": "2026-12-27",
+ "hora": "19:00",
+ "serie": "Recursos que você talvez não precise",
+ "fixar": false,
+ "titulo": "Frost Free ou degelo manual?",
+ "base": "instagram/reels/reel-geladeira-frost-free",
+ "arquivos": [
+  "reel.mp4",
+  "capa.jpg"
+ ],
+ "pin": null,
+ "capa": "capa.jpg",
+ "legendas": {
+  "instagram": "Cansou de descongelar a geladeira? 🧊\n\n🔗 Link na bio\n\n#qualevar #dicasdecompra #comprainteligente #comparativo #tecnologia #casa",
+  "facebook": "Cansou de descongelar a geladeira? 🧊\n\n👉 https://qualevar.com.br/geladeiras/escolher/?utm_source=facebook&utm_medium=social&utm_campaign=reel-geladeira-frost-free",
+  "pinterest": {
+   "titulo": "Frost Free ou degelo manual?",
+   "descricao": "Cansou de descongelar a geladeira? 🧊",
+   "link": "https://qualevar.com.br/geladeiras/escolher/?utm_source=pinterest&utm_medium=social&utm_campaign=reel-geladeira-frost-free"
+  },
+  "youtube": {
+   "titulo": "Frost Free ou degelo manual? #shorts",
+   "descricao": "Cansou de descongelar a geladeira? 🧊\n\nCompare no Qual Levar: https://qualevar.com.br/geladeiras/escolher/?utm_source=youtube&utm_medium=social&utm_campaign=reel-geladeira-frost-free\n\n#qualevar #dicasdecompra #comprainteligente #comparativo #tecnologia #casa"
+  }
+ },
+ "status": {
+  "instagram": "pendente",
+  "facebook": "pendente",
+  "youtube": "pendente"
+ },
+ "publicacoes": {}
+}

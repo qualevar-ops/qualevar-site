@@ -1,0 +1,20 @@
+name: bootstrap
+on:
+  push:
+    paths: ["qualevar-bootstrap.tar.gz"]
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Importar o codigo do Qual Levar
+        run: |
+          tar xzf qualevar-bootstrap.tar.gz
+          git rm -q qualevar-bootstrap.tar.gz
+          git config user.name qualevar-bot
+          git config user.email qualevar-bot@users.noreply.github.com
+          git add -A
+          git commit -m "Importa o codigo do Qual Levar"
+          git push

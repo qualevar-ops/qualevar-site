@@ -1,0 +1,36 @@
+name: icecat-ean
+on:
+  workflow_dispatch:
+    inputs:
+      limite:
+        description: "Máximo de EANs consultados nesta execução"
+        default: "900"
+  schedule:
+    - cron: "17 7 * * 1,4"
+permissions:
+  contents: write
+concurrency:
+  group: icecat-ean
+  cancel-in-progress: false
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fichas e fotos oficiais pelo EAN das ofertas
+        env:
+          ICECAT_USER: ${{ secrets.ICECAT_USER }}
+          ICECAT_PASS: ${{ secrets.ICECAT_PASS }}
+        run: python3 scripts/icecat_ean.py --limite "${{ inputs.limite || '900' }}"
+      - name: Gravar
+        run: |
+          git config user.name qualevar-bot
+          git config user.email qualevar-bot@users.noreply.github.com
+          git add -A data/icecat-ean data/produtos ops/icecat-ean.md
+          git commit -m "icecat-ean: fichas e fotos oficiais pelo EAN das ofertas [CF-Pages-Skip]" || echo "sem mudancas"
+          git pull --rebase -X theirs origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

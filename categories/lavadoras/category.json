@@ -1,0 +1,259 @@
+{
+  "id": "lavadoras",
+  "nome": "Lavadoras e lava e seca",
+  "nome_singular": "lavadora",
+  "descricao": "Tanquinhos, lavadoras automáticas e lava e seca, com consumo de água, energia e desempenho de lavagem medidos pelo Inmetro.",
+  "atributos": [
+    {
+      "id": "marca",
+      "label": "Marca",
+      "tipo": "texto",
+      "obrigatorio": true,
+      "origem": "registro"
+    },
+    {
+      "id": "modelo_ui",
+      "label": "Modelo",
+      "tipo": "texto",
+      "obrigatorio": true,
+      "origem": "registro"
+    },
+    {
+      "id": "tipo",
+      "label": "Tipo",
+      "tipo": "texto",
+      "obrigatorio": true,
+      "origem": "oficial"
+    },
+    {
+      "id": "capacidade_kg",
+      "label": "Capacidade",
+      "tipo": "numero",
+      "unidade": "kg",
+      "obrigatorio": true,
+      "min": 3,
+      "max": 30,
+      "origem": "oficial"
+    },
+    {
+      "id": "agua_l",
+      "label": "Água por ciclo",
+      "tipo": "numero",
+      "unidade": "litros",
+      "obrigatorio": true,
+      "min": 10,
+      "max": 400,
+      "origem": "oficial"
+    },
+    {
+      "id": "agua_kg",
+      "label": "Água por kg de roupa",
+      "tipo": "numero",
+      "unidade": "L/kg",
+      "obrigatorio": true,
+      "min": 2,
+      "max": 40,
+      "melhor": "menor",
+      "origem": "calculado"
+    },
+    {
+      "id": "kwh_ciclo",
+      "label": "Energia por ciclo (água fria)",
+      "tipo": "numero",
+      "unidade": "kWh",
+      "obrigatorio": true,
+      "min": 0.01,
+      "max": 5,
+      "origem": "oficial"
+    },
+    {
+      "id": "lavagem",
+      "label": "Eficiência de lavagem (ensaio Inmetro)",
+      "tipo": "numero",
+      "obrigatorio_para_recomendar": true,
+      "min": 0.3,
+      "max": 1.5,
+      "melhor": "maior",
+      "origem": "oficial",
+      "casas": 2
+    },
+    {
+      "id": "rpm",
+      "label": "Centrifugação",
+      "tipo": "numero",
+      "unidade": "rpm",
+      "origem": "oficial"
+    },
+    {
+      "id": "tempo_min",
+      "label": "Tempo do ciclo",
+      "tipo": "numero",
+      "unidade": "min",
+      "origem": "oficial"
+    },
+    {
+      "id": "tensao",
+      "label": "Tensão",
+      "tipo": "enum",
+      "opcoes": [
+        "127",
+        "220",
+        "Bivolt"
+      ],
+      "obrigatorio_para_recomendar": true,
+      "origem": "registro"
+    },
+    {
+      "id": "umidade_pct",
+      "label": "Umidade que fica na roupa após centrifugar",
+      "tipo": "numero",
+      "unidade": "%",
+      "min": 20,
+      "max": 100,
+      "melhor": "menor",
+      "origem": "oficial"
+    },
+    {
+      "id": "classe",
+      "label": "Classe Inmetro",
+      "tipo": "texto",
+      "origem": "oficial"
+    }
+  ],
+  "validacoes": [],
+  "variantes": {
+    "chave": [
+      "marca",
+      "tipo",
+      "capacidade_kg",
+      "agua_l",
+      "kwh_ciclo",
+      "tensao"
+    ],
+    "exige_campos": [
+      "tensao"
+    ],
+    "prefixo_modelo_min": 5
+  },
+  "perfil": {
+    "icone": "lavadora",
+    "titulo": "Lavadora {marca} {capacidade_kg} kg ({tipo})",
+    "grupo": {
+      "campos": [
+        "tipo"
+      ],
+      "faixa": {
+        "campo": "capacidade_kg",
+        "limites": [
+          9,
+          12,
+          15
+        ],
+        "rotulos": [
+          "até 9 kg",
+          "10 a 12 kg",
+          "13 a 15 kg",
+          "16 kg ou mais"
+        ]
+      }
+    },
+    "metrica": {
+      "campo": "agua_kg",
+      "ordem": "asc",
+      "rotulo": "Água",
+      "unidade": "L por kg",
+      "explicacao": "litros de água por quilo de roupa em um ciclo, medidos pelo Inmetro"
+    },
+    "desempate": [
+      [
+        "lavagem",
+        "desc"
+      ],
+      [
+        "kwh_ciclo",
+        "asc"
+      ]
+    ],
+    "consumo_kwh_ano": null,
+    "resumo": [
+      "tipo",
+      "capacidade_kg",
+      "agua_l",
+      "tensao"
+    ],
+    "perguntas": [
+      {
+        "id": "tipo",
+        "label": "Que tipo?",
+        "campo": "tipo",
+        "opcoes": [
+          "Automática de abertura superior",
+          "Automática de abertura frontal",
+          "Lava e seca",
+          "Semiautomática (tanquinho)"
+        ]
+      },
+      {
+        "id": "cap",
+        "label": "Que capacidade?",
+        "campo": "capacidade_kg",
+        "faixas": [
+          [
+            0,
+            9,
+            "até 9 kg"
+          ],
+          [
+            9,
+            12,
+            "10 a 12 kg"
+          ],
+          [
+            12,
+            15,
+            "13 a 15 kg"
+          ],
+          [
+            15,
+            99,
+            "16 kg ou mais"
+          ]
+        ]
+      },
+      {
+        "id": "tensao",
+        "label": "Tensão da tomada",
+        "campo": "tensao",
+        "opcoes": [
+          "127",
+          "220",
+          "Bivolt"
+        ]
+      }
+    ],
+    "termo_loja": "lavadora {marca} {capacidade_kg} kg {modelo}"
+  },
+  "fontes": [
+    {
+      "id": "",
+      "nome": "Inmetro PBE",
+      "url": "",
+      "versao": "",
+      "data_referencia": "",
+      "coletado_em": "",
+      "metodo": "a definir"
+    }
+  ],
+  "afiliados": [
+    "amazon",
+    "mercadolivre",
+    "magalu"
+  ],
+  "quality_gate": {
+    "min_produtos_recomendaveis": 40,
+    "min_marcas": 8,
+    "exige_verificacao_deterministica": true,
+    "max_idade_fonte_dias": 120,
+    "max_inconsistencias_pct": 12
+  }
+}

@@ -1,0 +1,28 @@
+{
+ "id": "reel-tv-siglas",
+ "gancho": "Essas siglas *não são degraus*",
+ "duracao_s": 17.8,
+ "narrado": true,
+ "cenas": [
+  {
+   "foto": "sala-tv-moderna",
+   "texto": "Essas siglas *não são degraus*",
+   "fala": "LED, QLED, Mini LED e OLED não são degraus de uma escada."
+  },
+  {
+   "foto": "sala-tv-clara",
+   "texto": "Luz de fundo *ou camada de cor*",
+   "fala": "Algumas falam da luz de fundo, outras de uma camada de cor. O OLED é outra tecnologia."
+  },
+  {
+   "foto": "sala-tv-minimal",
+   "texto": "O resultado *depende do modelo*",
+   "fala": "A tecnologia não garante o resultado. Depende de como cada modelo foi feito."
+  },
+  {
+   "foto": "compra-celular",
+   "texto": "Entenda no *Qual Levar*",
+   "fala": "Entenda cada sigla no Qual Levar."
+  }
+ ]
+}

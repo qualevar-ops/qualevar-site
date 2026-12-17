@@ -1,0 +1,31 @@
+name: referencias-site
+# Pacote de referências visuais do site para o CMO: capturas (celular e computador), identidade em uso, marca e
+# invariantes de SEO. Publicado em https://qualevar.com.br/social/referencias-site/ (noindex) e no repositório.
+on:
+  workflow_dispatch:
+permissions: {contents: write}
+jobs:
+  referencias:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - run: npm i --no-save playwright && npx playwright install --with-deps chromium
+      - run: node scripts/site/referencias.mjs content/social/referencias-site
+      - name: Marca e pacote
+        run: |
+          D=content/social/referencias-site
+          mkdir -p $D/marca && cp -r site/assets/marca/. $D/marca/ && cp ops/marca.md $D/marca.md
+          rm -f $D/pacote-referencias-site.zip
+          (cd $D && zip -qr pacote-referencias-site.zip LEIA_ME.md capturas marca marca.md identidade-em-uso.json seo-invariantes.json)
+          ls -la $D
+      - name: Gravar
+        run: |
+          git config user.name qualevar-bot
+          git config user.email qualevar-bot@users.noreply.github.com
+          git add content/social/referencias-site
+          git diff --cached --quiet && echo "sem mudanças" && exit 0
+          git commit -q -m "Site: pacote de referências visuais para o CMO [CF-Pages-Skip]"
+          git pull -q --rebase -X theirs origin main && git push -q origin HEAD:main

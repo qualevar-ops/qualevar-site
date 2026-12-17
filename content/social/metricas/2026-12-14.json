@@ -1,0 +1,170 @@
+{
+ "data": "2026-12-14",
+ "periodo": {
+  "desde": "2026-12-07",
+  "ate": "2026-12-14"
+ },
+ "perfil": {
+  "usuario": "qualevar",
+  "seguidores": 4,
+  "seguindo": 16,
+  "publicacoes": 10
+ },
+ "semana": {
+  "alcance": null,
+  "visualizacoes": null,
+  "contas_engajadas": null,
+  "interacoes": null,
+  "visitas_perfil": null,
+  "cliques_site": null,
+  "seguir_deixar": null,
+  "alcance_seguidores": null,
+  "alcance_nao_seguidores": null
+ },
+ "publicacoes": [
+  {
+   "id": "17952356817069453",
+   "tipo": "REELS",
+   "link": "https://www.instagram.com/reel/Dg5-qSfyzL0/",
+   "data": "2026-12-13T22:44:04+0000",
+   "legenda": "Quantos BTUs? A conta tem quatro ingredientes. ❄️ Comenta a área do seu quarto!",
+   "curtidas": 0,
+   "comentarios": 0,
+   "alcance": null,
+   "visualizacoes": null,
+   "salvamentos": null,
+   "compartilhamentos": null,
+   "interacoes": null
+  },
+  {
+   "id": "18116788604336848",
+   "tipo": "FEED",
+   "link": "https://www.instagram.com/p/Dg5O2bpDPYW/",
+   "data": "2026-12-13T15:45:59+0000",
+   "legenda": "Só frio ou quente e frio? ❄️🔥 Se o seu inverno pede aquecedor, essa diferença pode valer ",
+   "curtidas": 1,
+   "comentarios": 0,
+   "alcance": null,
+   "visualizacoes": null,
+   "salvamentos": null,
+   "compartilhamentos": null,
+   "interacoes": null
+  },
+  {
+   "id": "18081058580753336",
+   "tipo": "REELS",
+   "link": "https://www.instagram.com/reel/Dg3ZiUQOZx0/",
+   "data": "2026-12-12T22:41:10+0000",
+   "legenda": "3 erros ao escolher TV. Qual você já cometeu? 😬",
+   "curtidas": 1,
+   "comentarios": 0,
+   "alcance": null,
+   "visualizacoes": null,
+   "salvamentos": null,
+   "compartilhamentos": null,
+   "interacoes": null
+  },
+  {
+   "id": "18149672992585034",
+   "tipo": "FEED",
+   "link": "https://www.instagram.com/p/Dg0IS18Dbus/",
+   "data": "2026-12-11T16:12:28+0000",
+   "legenda": "Três erros que fazem muita gente se arrepender da TV nova. 📺 Salve para consultar na hora",
+   "curtidas": 0,
+   "comentarios": 0,
+   "alcance": null,
+   "visualizacoes": null,
+   "salvamentos": null,
+   "compartilhamentos": null,
+   "interacoes": null
+  },
+  {
+   "id": "17962650945018400",
+   "tipo": "FEED",
+   "link": "https://www.instagram.com/p/DgyRsNUFbll/",
+   "data": "2026-12-10T22:56:07+0000",
+   "legenda": "Quantos BTUs o seu cômodo precisa? ❄️ Ar fraco não vence o calor e ar grande demais custa ",
+   "curtidas": 0,
+   "comentarios": 0,
+   "alcance": null,
+   "visualizacoes": null,
+   "salvamentos": null,
+   "compartilhamentos": null,
+   "interacoes": null
+  },
+  {
+   "id": "17958598869294780",
+   "tipo": "FEED",
+   "link": "https://www.instagram.com/p/Dgu_upRIanI/",
+   "data": "2026-12-09T16:21:26+0000",
+   "legenda": "Qual você levaria: dois cestos (5,2 L + 3,1 L) ou um cesto grande de 7,5 L? 🍟",
+   "curtidas": 1,
+   "comentarios": 0,
+   "alcance": null,
+   "visualizacoes": null,
+   "salvamentos": null,
+   "compartilhamentos": null,
+   "interacoes": null
+  },
+  {
+   "id": "18136525717839546",
+   "tipo": "REELS",
+   "link": "https://www.instagram.com/reel/DgtGPVfhXKa/",
+   "data": "2026-12-08T22:40:11+0000",
+   "legenda": "OLED ou Mini LED? Depende da luz da sua sala. Salve e mande para quem vai trocar de TV. 📺",
+   "curtidas": 0,
+   "comentarios": 0,
+   "alcance": null,
+   "visualizacoes": null,
+   "salvamentos": null,
+   "compartilhamentos": null,
+   "interacoes": null
+  },
+  {
+   "id": "18104268296688450",
+   "tipo": "FEED",
+   "link": "https://www.instagram.com/p/Dgqu-ztFzK8/",
+   "data": "2026-12-08T00:38:07+0000",
+   "legenda": "Passo a passo para comparar no Qual Levar: escolha a categoria, filtre pelo que importa e ",
+   "curtidas": 2,
+   "comentarios": 0,
+   "alcance": null,
+   "visualizacoes": null,
+   "salvamentos": null,
+   "compartilhamentos": null,
+   "interacoes": null
+  },
+  {
+   "id": "17889840429504370",
+   "tipo": "FEED",
+   "link": "https://www.instagram.com/p/Dgqu7nFlwOC/",
+   "data": "2026-12-08T00:37:41+0000",
+   "legenda": "Escolher bem não é escolher o mais caro nem o que tem mais recursos. É escolher o que serv",
+   "curtidas": 2,
+   "comentarios": 0,
+   "alcance": null,
+   "visualizacoes": null,
+   "salvamentos": null,
+   "compartilhamentos": null,
+   "interacoes": null
+  },
+  {
+   "id": "18098169296187663",
+   "tipo": "FEED",
+   "link": "https://www.instagram.com/p/Dgqu4Fnl___/",
+   "data": "2026-12-08T00:37:13+0000",
+   "legenda": "Muita opção, muita sigla, pouca clareza. O Qual Levar existe para isso: você conta como va",
+   "curtidas": 2,
+   "comentarios": 0,
+   "alcance": null,
+   "visualizacoes": null,
+   "salvamentos": null,
+   "compartilhamentos": null,
+   "interacoes": null
+  }
+ ],
+ "erros": [
+  "(#10) Application does not have permission for this action",
+  "(#10) Application does not have permission for this action"
+ ]
+}

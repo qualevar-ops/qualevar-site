@@ -1,0 +1,38 @@
+{
+ "id": "reel-ar-inverter",
+ "gancho": "Inverter economiza *sempre?*",
+ "duracao_s": 18.5,
+ "narrado": true,
+ "cenas": [
+  {
+   "foto": "ar-parede",
+   "texto": "Inverter economiza *sempre?*",
+   "fala": "Ar-condicionado inverter economiza sempre?",
+   "seg": 2.4
+  },
+  {
+   "foto": "ar-fachada",
+   "texto": "Comum: *liga e desliga*",
+   "fala": "O modelo comum liga e desliga o compressor o tempo todo.",
+   "seg": 2.6
+  },
+  {
+   "foto": "ar-parede",
+   "texto": "Inverter: *ajusta a velocidade*",
+   "fala": "O inverter ajusta a velocidade e mantém a temperatura.",
+   "seg": 2.6
+  },
+  {
+   "foto": "ar-fachada",
+   "texto": "Usa muitas horas? *Aí compensa mais*",
+   "fala": "A diferença aparece mais para quem usa muitas horas por dia.",
+   "seg": 2.8
+  },
+  {
+   "foto": "compra-celular",
+   "texto": "Antes de tudo: *BTUs certos*",
+   "fala": "E antes de tudo, acerte os BTUs. Compare no Qual Levar.",
+   "seg": 2.6
+  }
+ ]
+}

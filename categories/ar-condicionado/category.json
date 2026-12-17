@@ -1,0 +1,366 @@
+{
+  "id": "ar-condicionado",
+  "nome": "Ar-condicionado",
+  "nome_singular": "ar-condicionado",
+  "onda": 1,
+  "descricao": "Split hi-wall inverter. Capacidade certa para o ambiente e consumo oficial de energia de cada modelo.",
+  "atributos": [
+    {
+      "id": "marca",
+      "label": "Marca",
+      "tipo": "texto",
+      "obrigatorio": true,
+      "origem": "registro"
+    },
+    {
+      "id": "modelo_ui",
+      "label": "Modelo (unidade interna)",
+      "tipo": "texto",
+      "obrigatorio": true,
+      "origem": "registro"
+    },
+    {
+      "id": "modelo_ue",
+      "label": "Modelo (unidade externa)",
+      "tipo": "texto",
+      "obrigatorio": true,
+      "origem": "registro"
+    },
+    {
+      "id": "btu",
+      "label": "Capacidade",
+      "unidade": "BTU/h",
+      "tipo": "numero",
+      "obrigatorio": true,
+      "min": 7000,
+      "max": 60000,
+      "origem": "oficial"
+    },
+    {
+      "id": "funcao",
+      "label": "Função",
+      "tipo": "enum",
+      "opcoes": [
+        "Frio",
+        "Quente/Frio"
+      ],
+      "obrigatorio_para_recomendar": true,
+      "origem": "oficial"
+    },
+    {
+      "id": "tensao",
+      "label": "Tensão",
+      "unidade": "V",
+      "tipo": "enum",
+      "opcoes": [
+        "127",
+        "220"
+      ],
+      "obrigatorio_para_recomendar": true,
+      "origem": "registro"
+    },
+    {
+      "id": "fluido",
+      "label": "Fluido refrigerante",
+      "tipo": "texto",
+      "origem": "oficial"
+    },
+    {
+      "id": "idrs",
+      "label": "Eficiência (IDRS)",
+      "tipo": "numero",
+      "obrigatorio": true,
+      "min": 3,
+      "max": 10,
+      "melhor": "maior",
+      "origem": "oficial"
+    },
+    {
+      "id": "kwh_ano",
+      "label": "Consumo anual (Inmetro)",
+      "unidade": "kWh/ano",
+      "tipo": "numero",
+      "obrigatorio": true,
+      "min": 50,
+      "max": 5000,
+      "melhor": "menor",
+      "origem": "oficial"
+    },
+    {
+      "id": "cap35_pct",
+      "label": "Capacidade mantida a 35 °C",
+      "tipo": "numero",
+      "unidade": "% da nominal",
+      "min": 50,
+      "max": 130,
+      "melhor": "maior",
+      "origem": "oficial"
+    },
+    {
+      "id": "classe",
+      "label": "Classe Inmetro",
+      "tipo": "enum",
+      "opcoes": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "obrigatorio": true,
+      "origem": "oficial"
+    },
+    {
+      "id": "ruido_int_db",
+      "label": "Ruído da unidade interna (mínimo)",
+      "tipo": "numero",
+      "unidade": "dB(A)",
+      "melhor": "menor",
+      "origem": "fabricante"
+    }
+  ],
+  "validacoes": [
+    {
+      "id": "cap_w_coerente",
+      "descricao": "Capacidade nominal em W deveria corresponder a BTU/h × 0,29307 (±1%); divergência indica erro de digitação no campo em W da fonte, que não é exibido",
+      "tipo": "razao",
+      "campo_a": "cap_w",
+      "campo_b": "btu",
+      "fator": 0.29307,
+      "tolerancia": 0.01,
+      "nivel": "aviso"
+    },
+    {
+      "id": "capacidade_medida",
+      "descricao": "Capacidade medida a 35 °C em carga total abaixo de 90% da capacidade declarada",
+      "tipo": "razao_minima",
+      "campo_a": "cap35_w",
+      "campo_b": "btu",
+      "fator": 0.29307,
+      "minimo": 0.9,
+      "ignora_abaixo": 0.5
+    },
+    {
+      "id": "consumo_coerente",
+      "descricao": "Consumo anual × IDRS ÷ capacidade deve ficar a até 10% da mediana da categoria (na metodologia do Inmetro essa razão é praticamente constante)",
+      "tipo": "mediana_relativa",
+      "numerador": [
+        "kwh_ano",
+        "idrs"
+      ],
+      "denominadores": [
+        {
+          "campo": "cap35_w",
+          "fator": 1
+        },
+        {
+          "campo": "btu",
+          "fator": 0.29307
+        }
+      ],
+      "tolerancia": 0.1
+    }
+  ],
+  "variantes": {
+    "chave": [
+      "marca",
+      "btu",
+      "funcao",
+      "tensao",
+      "idrs",
+      "kwh_ano"
+    ],
+    "exige_campos": [
+      "funcao",
+      "tensao"
+    ],
+    "prefixo_modelo_min": 6,
+    "agrupar_sufixo": 2
+  },
+  "perguntas": [
+    {
+      "id": "area",
+      "texto": "Qual a área do ambiente?",
+      "tipo": "numero",
+      "unidade": "m²",
+      "min": 4,
+      "max": 80,
+      "padrao": 12
+    },
+    {
+      "id": "sol",
+      "texto": "O ambiente recebe sol direto?",
+      "tipo": "sim_nao",
+      "padrao": false
+    },
+    {
+      "id": "pessoas",
+      "texto": "Quantas pessoas costumam ficar no ambiente?",
+      "tipo": "numero",
+      "min": 1,
+      "max": 20,
+      "padrao": 2
+    },
+    {
+      "id": "aparelhos",
+      "texto": "Quantos aparelhos que esquentam ficam ligados (TV, computador, videogame)?",
+      "tipo": "numero",
+      "min": 0,
+      "max": 20,
+      "padrao": 1
+    },
+    {
+      "id": "funcao",
+      "texto": "Precisa aquecer no inverno?",
+      "tipo": "opcao",
+      "opcoes": [
+        {
+          "v": "Frio",
+          "t": "Não, só resfriar"
+        },
+        {
+          "v": "Quente/Frio",
+          "t": "Sim, quero aquecer também"
+        },
+        {
+          "v": "",
+          "t": "Tanto faz"
+        }
+      ],
+      "padrao": ""
+    },
+    {
+      "id": "tensao",
+      "texto": "Qual a tensão da tomada?",
+      "tipo": "opcao",
+      "opcoes": [
+        {
+          "v": "220",
+          "t": "220 V"
+        },
+        {
+          "v": "127",
+          "t": "127 V"
+        },
+        {
+          "v": "",
+          "t": "Não sei"
+        }
+      ],
+      "padrao": ""
+    }
+  ],
+  "regra_capacidade": {
+    "fonte": {
+      "nome": "Canaltech, citando gerente de produto da Samsung",
+      "url": "https://canaltech.com.br/eletro/como-calcular-btu-do-ar-condicionado/",
+      "consulta": "2026-12-01"
+    },
+    "btu_por_m2": 600,
+    "btu_por_m2_sol": 800,
+    "btu_por_pessoa_ou_aparelho": 600,
+    "aviso": "Regra prática de mercado. Ambientes grandes, com pé-direito alto ou muito vidro pedem cálculo de um profissional."
+  },
+  "comparacao": [
+    {
+      "atributo": "kwh_ano",
+      "melhor": "menor",
+      "explicacao": "gasta {dif}% menos energia por ano"
+    },
+    {
+      "atributo": "idrs",
+      "melhor": "maior",
+      "explicacao": "é mais eficiente (IDRS {a} contra {b})"
+    }
+  ],
+  "fontes": [
+    {
+      "id": "inmetro-pbe-ac",
+      "nome": "Inmetro — Tabela PBE de condicionadores de ar (índices IDRS)",
+      "url": "https://www.gov.br/inmetro/pt-br/assuntos/avaliacao-da-conformidade/programa-brasileiro-de-etiquetagem/tabelas-de-eficiencia-energetica/condicionadores-de-ar/condicionadores-de-ar-indices-novos-idrs.pdf",
+      "versao": "22/12/2023 v.2",
+      "data_referencia": "2023-12-22",
+      "coletado_em": "2026-12-01",
+      "metodo": "leitura assistida (prévia)",
+      "metodo_producao": "download e extração determinística do PDF (pdfplumber) em rotina agendada",
+      "cobertura_conhecida": "Marcas de A a H do PDF; LG, Samsung, Midea e outras ainda não extraídas"
+    }
+  ],
+  "afiliados": [
+    "amazon",
+    "mercadolivre",
+    "magalu"
+  ],
+  "ferramentas": [
+    "calculadora-btu",
+    "custo-de-uso"
+  ],
+  "quality_gate": {
+    "min_produtos_recomendaveis": 40,
+    "min_marcas": 8,
+    "exige_verificacao_deterministica": true,
+    "max_idade_fonte_dias": 120,
+    "max_inconsistencias_pct": 12,
+    "nota_inconsistencias": "Com extração determinística, as inconsistências medidas vêm da própria fonte oficial (erros de digitação no cadastro). Esses modelos ficam fora das recomendações e o limite mede se a fonte é confiável o bastante para a categoria ir ao ar."
+  },
+  "perfil": {
+    "icone": "ar",
+    "titulo": "Ar-condicionado Split Inverter {marca} {btu} BTU/h {funcao}",
+    "grupo": {
+      "campos": [
+        "btu",
+        "funcao"
+      ]
+    },
+    "metrica": {
+      "campo": "kwh_ano",
+      "ordem": "asc",
+      "rotulo": "Consumo",
+      "unidade": "kWh/ano",
+      "explicacao": "consumo anual de energia declarado ao Inmetro"
+    },
+    "desempate": [
+      [
+        "idrs",
+        "desc"
+      ]
+    ],
+    "consumo_kwh_ano": {
+      "campo": "kwh_ano",
+      "fator": 1
+    },
+    "resumo": [
+      "btu",
+      "funcao",
+      "tensao"
+    ],
+    "perguntas": [
+      {
+        "id": "btu",
+        "label": "Capacidade",
+        "campo": "btu",
+        "opcoes_numericas": true
+      },
+      {
+        "id": "funcao",
+        "label": "Função",
+        "campo": "funcao",
+        "opcoes": [
+          "Frio",
+          "Quente/Frio"
+        ]
+      },
+      {
+        "id": "tensao",
+        "label": "Tensão da tomada",
+        "campo": "tensao",
+        "opcoes": [
+          "127",
+          "220"
+        ]
+      }
+    ],
+    "termo_loja": "ar condicionado {marca} {btu} btus {modelo}"
+  }
+}

@@ -1,0 +1,46 @@
+name: ofertas
+# Preços, disponibilidade, fotos e links de afiliado das lojas parceiras (feeds da Awin), 3 vezes ao dia.
+# A chave fica só no segredo AWIN_FEED_KEY do repositório; sem ela, o job não faz nada.
+on:
+  schedule:
+    - cron: "41 9,15,21 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: ofertas
+jobs:
+  ofertas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Baixar feeds e atualizar ofertas
+        env:
+          AWIN_FEED_KEY: ${{ secrets.AWIN_FEED_KEY }}
+          LOMADEE_API_KEY: ${{ secrets.LOMADEE_API_KEY }}
+          LOMADEE_PUBLICAR: "1"  # liberado em 10/12/2026 depois de conferir 5 preços na loja e filtrar peças
+        run: |
+          python3 scripts/ofertas_awin.py
+          python3 scripts/lomadee.py || echo "lomadee: falha, mantendo as demais ofertas"
+          python3 scripts/catalogo_ofertas.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Build e relatório comercial
+        run: |
+          npm run build > /tmp/build.log 2>&1 || (tail -40 /tmp/build.log; echo 'build falhou')
+          node scripts/relatorio-comercial.mjs || echo 'relatório falhou'
+      - name: Gravar
+        run: |
+          git config user.name qualevar-bot
+          git config user.email qualevar-bot@users.noreply.github.com
+          git add data/ofertas data/produtos 2>/dev/null || true
+          git add ops/lomadee-perfil.md 2>/dev/null || true
+          git add ops/comercial.md ops/alerta-comercial.txt data/ofertas/comercial-historico.csv data/ofertas/comercial-precos.json data/ofertas/lomadee-descartes.json 2>/dev/null || true
+          git commit -m "Ofertas das lojas parceiras atualizadas [CF-Pages-Skip]" || echo "sem mudanças"
+          # main recebe muitos commits durante a coleta (4 min): integra antes de enviar, com novas tentativas
+          for i in 1 2 3 4 5; do git pull --rebase --autostash -X theirs origin main && git push && break; echo "push recusado, tentativa $i"; sleep $((i*7)); done
+      - name: Alertas comerciais
+        run: if [ -s ops/alerta-comercial.txt ]; then cat ops/alerta-comercial.txt; exit 1; fi

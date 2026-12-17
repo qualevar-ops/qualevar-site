@@ -1,0 +1,35 @@
+{
+ "linha": 3,
+ "slug": "reel-120hz",
+ "data": "2026-12-17",
+ "hora": "19:00",
+ "serie": "Recursos que você talvez não precise",
+ "fixar": false,
+ "titulo": "Você precisa de 120 Hz?",
+ "base": "instagram/reels/reel-120hz",
+ "arquivos": [
+  "reel.mp4",
+  "capa.jpg"
+ ],
+ "pin": null,
+ "capa": "capa.jpg",
+ "legendas": {
+  "instagram": "Você precisa mesmo de uma TV de 120 Hz? 🎮⚽\n\n🔗 Link na bio\n\n#qualevar #dicasdecompra #comprainteligente #comparativo #tecnologia #casa",
+  "facebook": "Você precisa mesmo de uma TV de 120 Hz? 🎮⚽\n\n👉 https://qualevar.com.br/?utm_source=facebook&utm_medium=social&utm_campaign=reel-120hz",
+  "pinterest": {
+   "titulo": "Você precisa de 120 Hz?",
+   "descricao": "Você precisa mesmo de uma TV de 120 Hz? 🎮⚽",
+   "link": "https://qualevar.com.br/?utm_source=pinterest&utm_medium=social&utm_campaign=reel-120hz"
+  },
+  "youtube": {
+   "titulo": "Você precisa de 120 Hz? #shorts",
+   "descricao": "Você precisa mesmo de uma TV de 120 Hz? 🎮⚽\n\nCompare no Qual Levar: https://qualevar.com.br/?utm_source=youtube&utm_medium=social&utm_campaign=reel-120hz\n\n#qualevar #dicasdecompra #comprainteligente #comparativo #tecnologia #casa"
+  }
+ },
+ "status": {
+  "instagram": "pendente",
+  "facebook": "pendente",
+  "youtube": "pendente"
+ },
+ "publicacoes": {}
+}

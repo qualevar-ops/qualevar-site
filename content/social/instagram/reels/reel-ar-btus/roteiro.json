@@ -1,0 +1,28 @@
+{
+ "id": "reel-ar-btus",
+ "gancho": "Quantos *BTUs?*",
+ "duracao_s": 16.6,
+ "narrado": true,
+ "cenas": [
+  {
+   "foto": "ar-fachada",
+   "texto": "Quantos *BTUs?*",
+   "fala": "Quantos BTUs o seu cômodo precisa?"
+  },
+  {
+   "foto": "ar-fachada",
+   "texto": "Área, sol, pessoas *e aparelhos*",
+   "fala": "A conta leva a área, o sol, as pessoas e os aparelhos que esquentam o ambiente."
+  },
+  {
+   "foto": "ar-fachada",
+   "texto": "Mais BTU *não é melhor*",
+   "fala": "Mais capacidade não é melhor. O ideal é a capacidade comercial logo acima da estimativa."
+  },
+  {
+   "foto": "compra-celular",
+   "texto": "Calcule no *Qual Levar*",
+   "fala": "Calcule em um minuto no Qual Levar."
+  }
+ ]
+}

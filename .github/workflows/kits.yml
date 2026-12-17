@@ -1,0 +1,58 @@
+name: kits
+# Kits de marketing do CMO (content/social/kits/<id>/): valida e agenda quando chegam ou são aprovados,
+# publica uma peça por horário aprovado (12h e 19h de Brasília) e coleta métricas por publicação.
+# Nada é publicado sem content/social/kits/<id>/APROVADO.md nem com ops/pausa-kits.md presente. No push, só kits
+# prioritários (PRIORITARIO.md) já aprovados podem publicar na hora; os demais esperam os horários.
+on:
+  push:
+    branches: [main]
+    # Pushes feitos pelo próprio workflow (GITHUB_TOKEN) não disparam de novo, então não há laço.
+    paths: ['content/social/kits/**', 'scripts/social/kit.mjs', 'scripts/social/sincronizar_midia.mjs']
+  schedule:
+    - cron: '52 14 * * *'
+    - cron: '52 21 * * *'
+    # horários exatos do calendário (12h, 14h e 16h de Brasília), usados só quando há peça com data/hora fixa
+    - cron: '7,37 15,17,19,22 * * *'   # 12h07/12h37, 14h07/14h37, 16h07/16h37, 19h07/19h37 BRT: segunda chance se o GitHub atrasar ou descartar o horário (comum na virada da hora); a peça só sai uma vez
+  workflow_dispatch:
+    inputs:
+      simular: {description: 'só simular a publicação', type: boolean, default: false}
+permissions: {contents: write}
+concurrency: {group: kits, cancel-in-progress: false}
+jobs:
+  kits:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - name: Validar e agendar (gera as versões de envio e o manifesto de hashes)
+        run: node scripts/social/kit.mjs agendar
+      - name: Sincronizar mídia pública (qualevar-midia, independente do site)
+        continue-on-error: true
+        env:
+          MIDIA_TOKEN: ${{ secrets.MIDIA_TOKEN }}
+        run: node scripts/social/sincronizar_midia.mjs
+      - name: Publicar e medir (confere SHA-256 de cada arquivo público antes de publicar)
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: |
+          if [ "${{ github.event_name }}" = "push" ]; then node scripts/social/kit.mjs publicar --prioritarios
+          elif [ "${{ inputs.simular }}" = "true" ]; then node scripts/social/kit.mjs tudo --simular
+          else node scripts/social/kit.mjs tudo; fi
+      - name: Simulações de aprovação (grade 3:4, recortes e celular)
+        if: github.event_name != 'schedule'
+        continue-on-error: true
+        run: |
+          python3 -c "import PIL" 2>/dev/null || pip install -q --break-system-packages pillow
+          for k in content/social/kits/*/kit.json; do python3 scripts/social/simular_kit.py "$(dirname "$k")"; done
+      - name: Gravar
+        run: |
+          git config user.name qualevar-bot
+          git config user.email qualevar-bot@users.noreply.github.com
+          git add content/social
+          git diff --cached --quiet && echo "sem mudanças" && exit 0
+          git commit -q -m "Kits: validação, agenda, publicações e métricas [CF-Pages-Skip]"
+          git pull -q --rebase -X theirs origin main && git push -q origin HEAD:main

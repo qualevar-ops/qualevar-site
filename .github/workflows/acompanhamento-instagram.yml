@@ -1,0 +1,32 @@
+name: acompanhamento-instagram
+# Coleta diária (somente leitura) das métricas da conta e de cada publicação do Instagram, ranking automático dos
+# conteúdos e, às segundas, o relatório semanal de marketing para o CMO (content/social/relatorios/).
+on:
+  schedule:
+    - cron: '23 10 * * *'   # 07h23 de Brasília
+  workflow_dispatch:
+    inputs:
+      relatorio: {description: 'gerar o relatório semanal agora', type: boolean, default: false}
+permissions: {contents: write}
+concurrency: {group: acompanhamento-instagram, cancel-in-progress: false}
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - name: Coletar, ranquear e relatar
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: node scripts/social/acompanhamento.mjs ${{ inputs.relatorio && '--relatorio' || '' }}
+      - name: Gravar
+        run: |
+          git config user.name qualevar-bot
+          git config user.email qualevar-bot@users.noreply.github.com
+          git add content/social/acompanhamento content/social/relatorios
+          git diff --cached --quiet && echo "sem mudanças" && exit 0
+          git commit -q -m "Instagram: acompanhamento diário [CF-Pages-Skip]"
+          git pull -q --rebase -X theirs origin main && git push -q origin HEAD:main

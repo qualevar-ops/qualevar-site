@@ -1,0 +1,2812 @@
+{
+ "categoria": "televisores",
+ "coletado_em": "2026-12-03",
+ "fontes": [
+  {
+   "marca": "Samsung",
+   "nome": "Samsung Brasil — fichas técnicas oficiais (samsung.com/br)",
+   "site": "https://www.samsung.com/br/tvs/"
+  },
+  {
+   "marca": "LG",
+   "nome": "LG Brasil — fichas técnicas oficiais (lg.com/br)",
+   "site": "https://www.lg.com/br/tvs-e-soundbars/"
+  }
+ ],
+ "metodo": "Leitura da ficha técnica pública de um modelo de referência por série, a partir dos mapas do site de cada fabricante. Os campos valem para todos os tamanhos da série. Só registramos o que a ficha afirma; campo ausente fica vazio (não vira “não tem”).",
+ "series": [
+  {
+   "marca": "Samsung",
+   "serie": "F6000F",
+   "padrao": "^UN\\d{2,3}F6000F",
+   "modelo_ref": "UN43F6000FGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=UN43F6000FGXZD",
+   "campos": {
+    "tecnologia_fab": "LED",
+    "resolucao_fab": "Full HD",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 60,
+    "hdmi_qtd": 2,
+    "hdr10p": "Sim",
+    "som_w": 20
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "H5000F",
+   "padrao": "^UN\\d{2,3}H5000F",
+   "modelo_ref": "UN32H5000FGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=UN32H5000FGXZD",
+   "campos": {
+    "tecnologia_fab": "LED",
+    "resolucao_fab": "HD",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 60,
+    "hdmi_qtd": 2,
+    "hdr10p": "Sim",
+    "som_w": 10
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "R85HA",
+   "padrao": "^MRN\\d{2,3}R85HA",
+   "modelo_ref": "MRN55R85HAGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=MRN55R85HAGXZD",
+   "campos": {
+    "tecnologia_fab": "Micro RGB",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 144,
+    "hdmi_qtd": 4,
+    "hdmi_120": "Sim",
+    "vrr": "Sim",
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "dolby_atmos": "Sim",
+    "som_w": 30
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "R95HA",
+   "padrao": "^MRN\\d{2,3}R95HA",
+   "modelo_ref": "MRN85R95HAGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=MRN85R95HAGXZD",
+   "campos": {
+    "tecnologia_fab": "Micro RGB",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 165,
+    "hdmi_qtd": 4,
+    "hdmi_120": "Sim",
+    "vrr": "Sim",
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "dolby_atmos": "Sim",
+    "som_w": 70
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "M75HA",
+   "padrao": "^UN\\d{2,3}M75HA",
+   "modelo_ref": "UN50M75HAGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=UN50M75HAGXZD",
+   "campos": {
+    "tecnologia_fab": "Mini LED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 60,
+    "hdmi_qtd": 3,
+    "vrr": "Sim",
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "som_w": 20
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "M90H",
+   "padrao": "^UN\\d{2,3}M90H",
+   "modelo_ref": "UN100M90HGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=UN100M90HGXZD",
+   "campos": {
+    "tecnologia_fab": "Mini LED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 144,
+    "hdmi_qtd": 3,
+    "hdmi_120": "Sim",
+    "vrr": "Sim",
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "som_w": 20
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "S85FA",
+   "padrao": "^QN\\d{2,3}S85FA",
+   "modelo_ref": "QN55S85FAGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=QN55S85FAGXZD",
+   "campos": {
+    "tecnologia_fab": "OLED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 120,
+    "hdmi_qtd": 4,
+    "hdmi_120": "Sim",
+    "vrr": "Sim",
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "dolby_atmos": "Sim",
+    "som_w": 20
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "S90CA",
+   "padrao": "^QN\\d{2,3}S90CA",
+   "modelo_ref": "QN55S90CAGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=QN55S90CAGXZD",
+   "campos": {
+    "tecnologia_fab": "OLED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 120,
+    "taxa_max_hz": 144,
+    "hdmi_qtd": 4,
+    "hdmi_120": "Sim",
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "dolby_atmos": "Sim",
+    "som_w": 40
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "S90DA",
+   "padrao": "^QN\\d{2,3}S90DA",
+   "modelo_ref": "QN55S90DAGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=QN55S90DAGXZD",
+   "campos": {
+    "tecnologia_fab": "OLED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 120,
+    "taxa_max_hz": 144,
+    "hdmi_qtd": 4,
+    "hdmi_120": "Sim",
+    "allm": "Sim",
+    "dolby_atmos": "Sim",
+    "som_w": 40
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "S90FA",
+   "padrao": "^QN\\d{2,3}S90FA",
+   "modelo_ref": "QN55S90FAGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=QN55S90FAGXZD",
+   "campos": {
+    "tecnologia_fab": "OLED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 120,
+    "taxa_max_hz": 144,
+    "hdmi_qtd": 4,
+    "hdmi_120": "Sim",
+    "vrr": "Sim",
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "dolby_atmos": "Sim",
+    "som_w": 40
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "S90HA",
+   "padrao": "^QN\\d{2,3}S90HA",
+   "modelo_ref": "QN77S90HAGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=QN77S90HAGXZD",
+   "campos": {
+    "tecnologia_fab": "OLED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 165,
+    "hdmi_qtd": 4,
+    "hdmi_120": "Sim",
+    "vrr": "Sim",
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "dolby_atmos": "Sim",
+    "som_w": 40
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "S95DA",
+   "padrao": "^QN\\d{2,3}S95DA",
+   "modelo_ref": "QN65S95DAGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=QN65S95DAGXZD",
+   "campos": {
+    "tecnologia_fab": "OLED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 120,
+    "taxa_max_hz": 144,
+    "hdmi_qtd": 4,
+    "hdmi_120": "Sim",
+    "allm": "Sim",
+    "dolby_atmos": "Sim",
+    "som_w": 70
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "S95FA",
+   "padrao": "^QN\\d{2,3}S95FA",
+   "modelo_ref": "QN65S95FAGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=QN65S95FAGXZD",
+   "campos": {
+    "tecnologia_fab": "OLED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 120,
+    "taxa_max_hz": 165,
+    "hdmi_qtd": 4,
+    "hdmi_120": "Sim",
+    "vrr": "Sim",
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "dolby_atmos": "Sim",
+    "som_w": 70
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "S95HA",
+   "padrao": "^QN\\d{2,3}S95HA",
+   "modelo_ref": "QN65S95HAGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=QN65S95HAGXZD",
+   "campos": {
+    "tecnologia_fab": "OLED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 165,
+    "hdmi_qtd": 4,
+    "hdmi_120": "Sim",
+    "vrr": "Sim",
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "dolby_atmos": "Sim",
+    "som_w": 70
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "Q5FAA",
+   "padrao": "^QN\\d{2,3}Q5FAA",
+   "modelo_ref": "QN43Q5FAAGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=QN43Q5FAAGXZD",
+   "campos": {
+    "tecnologia_fab": "QLED",
+    "resolucao_fab": "Full HD",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 60,
+    "hdmi_qtd": 2,
+    "hdr10p": "Sim",
+    "som_w": 20
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "Q60BA",
+   "padrao": "^QN\\d{2,3}Q60BA",
+   "modelo_ref": "QN50Q60BAGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=QN50Q60BAGXZD",
+   "campos": {
+    "tecnologia_fab": "QLED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 60,
+    "hdmi_qtd": 3,
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "som_w": 20
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "Q65BA",
+   "padrao": "^QN\\d{2,3}Q65BA",
+   "modelo_ref": "QN50Q65BAGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=QN50Q65BAGXZD",
+   "campos": {
+    "tecnologia_fab": "QLED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 60,
+    "hdmi_qtd": 3,
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "som_w": 20
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "Q60CA",
+   "padrao": "^QN\\d{2,3}Q60CA",
+   "modelo_ref": "QN50Q60CAGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=QN50Q60CAGXZD",
+   "campos": {
+    "tecnologia_fab": "QLED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 60,
+    "hdmi_qtd": 3,
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "som_w": 20
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "Q65CA",
+   "padrao": "^QN\\d{2,3}Q65CA",
+   "modelo_ref": "QN55Q65CAGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=QN55Q65CAGXZD",
+   "campos": {
+    "tecnologia_fab": "QLED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 60,
+    "hdmi_qtd": 3,
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "som_w": 20
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "Q60DA",
+   "padrao": "^QN\\d{2,3}Q60DA",
+   "modelo_ref": "QN50Q60DAGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=QN50Q60DAGXZD",
+   "campos": {
+    "tecnologia_fab": "QLED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 60,
+    "hdmi_qtd": 3,
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "som_w": 20
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "Q65DA",
+   "padrao": "^QN\\d{2,3}Q65DA",
+   "modelo_ref": "QN55Q65DAGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=QN55Q65DAGXZD",
+   "campos": {
+    "tecnologia_fab": "QLED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 60,
+    "hdmi_qtd": 3,
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "som_w": 20
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "Q6FNA",
+   "padrao": "^QN\\d{2,3}Q6FNA",
+   "modelo_ref": "QN65Q6FNAGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=QN65Q6FNAGXZD",
+   "campos": {
+    "tecnologia_fab": "QLED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "hdmi_qtd": 4,
+    "hdr10p": "Sim",
+    "som_w": 40
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "Q70AA",
+   "padrao": "^QN\\d{2,3}Q70AA",
+   "modelo_ref": "QN85Q70AAGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=QN85Q70AAGXZD",
+   "campos": {
+    "tecnologia_fab": "QLED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "hdmi_qtd": 4,
+    "som_w": 20
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "Q70CA",
+   "padrao": "^QN\\d{2,3}Q70CA",
+   "modelo_ref": "QN55Q70CAGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=QN55Q70CAGXZD",
+   "campos": {
+    "tecnologia_fab": "QLED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 120,
+    "hdmi_qtd": 4,
+    "hdmi_120": "Sim",
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "som_w": 20
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "Q70DA",
+   "padrao": "^QN\\d{2,3}Q70DA",
+   "modelo_ref": "QN55Q70DAGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=QN55Q70DAGXZD",
+   "campos": {
+    "tecnologia_fab": "QLED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 120,
+    "hdmi_qtd": 4,
+    "hdmi_120": "Sim",
+    "vrr": "Sim",
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "som_w": 20
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "Q7FAA",
+   "padrao": "^QN\\d{2,3}Q7FAA",
+   "modelo_ref": "QN50Q7FAAGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=QN50Q7FAAGXZD",
+   "campos": {
+    "tecnologia_fab": "QLED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 60,
+    "hdmi_qtd": 3,
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "som_w": 20
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "Q80AA",
+   "padrao": "^QN\\d{2,3}Q80AA",
+   "modelo_ref": "QN65Q80AAGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=QN65Q80AAGXZD",
+   "campos": {
+    "tecnologia_fab": "QLED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "hdmi_qtd": 4,
+    "som_w": 60
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "Q80BA",
+   "padrao": "^QN\\d{2,3}Q80BA",
+   "modelo_ref": "QN65Q80BAGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=QN65Q80BAGXZD",
+   "campos": {
+    "tecnologia_fab": "QLED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 120,
+    "hdmi_qtd": 4,
+    "hdmi_120": "Sim",
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "dolby_atmos": "Sim",
+    "som_w": 60
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "Q80CA",
+   "padrao": "^QN\\d{2,3}Q80CA",
+   "modelo_ref": "QN55Q80CAGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=QN55Q80CAGXZD",
+   "campos": {
+    "tecnologia_fab": "QLED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 120,
+    "hdmi_qtd": 4,
+    "hdmi_120": "Sim",
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "dolby_atmos": "Sim",
+    "som_w": 40
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "Q80CM",
+   "padrao": "^QN\\d{2,3}Q80CM",
+   "modelo_ref": "QN98Q80CMGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=QN98Q80CMGXZD",
+   "campos": {
+    "tecnologia_fab": "QLED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 120,
+    "hdmi_qtd": 4,
+    "hdmi_120": "Sim",
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "dolby_atmos": "Sim",
+    "som_w": 40
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "QN85FA",
+   "padrao": "^QN\\d{2,3}QN85FA",
+   "modelo_ref": "QN55QN85FAGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=QN55QN85FAGXZD",
+   "campos": {
+    "tecnologia_fab": "Mini LED (Neo QLED)",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 120,
+    "taxa_max_hz": 144,
+    "hdmi_qtd": 4,
+    "hdmi_120": "Sim",
+    "vrr": "Sim",
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "dolby_atmos": "Sim",
+    "som_w": 40
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "Q8FAA",
+   "padrao": "^QN\\d{2,3}Q8FAA",
+   "modelo_ref": "QN55Q8FAAGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=QN55Q8FAAGXZD",
+   "campos": {
+    "tecnologia_fab": "QLED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 60,
+    "hdmi_qtd": 3,
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "som_w": 20
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "Q90TD",
+   "padrao": "^QN\\d{2,3}Q90TD",
+   "modelo_ref": "QN55Q90TDGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=QN55Q90TDGXZD",
+   "campos": {
+    "tecnologia_fab": "QLED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 120,
+    "hdmi_120": "Sim",
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "som_w": 50
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "QEF1A",
+   "padrao": "^QN\\d{2,3}QEF1A",
+   "modelo_ref": "QN43QEF1AGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=QN43QEF1AGXZD",
+   "campos": {
+    "tecnologia_fab": "QLED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 60,
+    "hdmi_qtd": 3,
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "som_w": 20
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "QN1EFA",
+   "padrao": "^QN\\d{2,3}QN1EFA",
+   "modelo_ref": "QN55QN1EFAGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=QN55QN1EFAGXZD",
+   "campos": {
+    "tecnologia_fab": "Mini LED (Neo QLED)",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 120,
+    "taxa_max_hz": 144,
+    "hdmi_qtd": 4,
+    "hdmi_120": "Sim",
+    "vrr": "Sim",
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "som_w": 20
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "QN700B",
+   "padrao": "^QN\\d{2,3}QN700B",
+   "modelo_ref": "QN55QN700BGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=QN55QN700BGXZD",
+   "campos": {
+    "tecnologia_fab": "Mini LED (Neo QLED)",
+    "resolucao_fab": "8K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 60,
+    "taxa_max_hz": 120,
+    "hdmi_qtd": 4,
+    "hdmi_120": "Sim",
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "dolby_atmos": "Sim",
+    "som_w": 60
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "QN70FA",
+   "padrao": "^QN\\d{2,3}QN70FA",
+   "modelo_ref": "QN55QN70FAGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=QN55QN70FAGXZD",
+   "campos": {
+    "tecnologia_fab": "Mini LED (Neo QLED)",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 120,
+    "taxa_max_hz": 144,
+    "hdmi_qtd": 4,
+    "hdmi_120": "Sim",
+    "vrr": "Sim",
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "som_w": 20
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "QN70HA",
+   "padrao": "^QN\\d{2,3}QN70HA",
+   "modelo_ref": "QN55QN70HAGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=QN55QN70HAGXZD",
+   "campos": {
+    "tecnologia_fab": "Mini LED (Neo QLED)",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 60,
+    "hdmi_qtd": 3,
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "som_w": 20
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "QN800B",
+   "padrao": "^QN\\d{2,3}QN800B",
+   "modelo_ref": "QN65QN800BGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=QN65QN800BGXZD",
+   "campos": {
+    "tecnologia_fab": "Mini LED (Neo QLED)",
+    "resolucao_fab": "8K",
+    "sistema_fab": "Tizen",
+    "hdmi_qtd": 4,
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "som_w": 70
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "QN800C",
+   "padrao": "^QN\\d{2,3}QN800C",
+   "modelo_ref": "QN65QN800CGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=QN65QN800CGXZD",
+   "campos": {
+    "tecnologia_fab": "Mini LED (Neo QLED)",
+    "resolucao_fab": "8K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 120,
+    "hdmi_qtd": 4,
+    "hdmi_120": "Sim",
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "dolby_atmos": "Sim",
+    "som_w": 70
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "QN800D",
+   "padrao": "^QN\\d{2,3}QN800D",
+   "modelo_ref": "QN65QN800DGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=QN65QN800DGXZD",
+   "campos": {
+    "tecnologia_fab": "Mini LED (Neo QLED)",
+    "resolucao_fab": "8K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 120,
+    "taxa_max_hz": 165,
+    "hdmi_qtd": 4,
+    "hdmi_120": "Sim",
+    "vrr": "Sim",
+    "allm": "Sim",
+    "dolby_atmos": "Sim",
+    "som_w": 70
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "QN80F",
+   "padrao": "^QN\\d{2,3}QN80F",
+   "modelo_ref": "QN100QN80FGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=QN100QN80FGXZD",
+   "campos": {
+    "tecnologia_fab": "Mini LED (Neo QLED)",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 120,
+    "taxa_max_hz": 144,
+    "hdmi_qtd": 4,
+    "hdmi_120": "Sim",
+    "vrr": "Sim",
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "dolby_atmos": "Sim",
+    "som_w": 30
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "QN85BA",
+   "padrao": "^QN\\d{2,3}QN85BA",
+   "modelo_ref": "QN55QN85BAGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=QN55QN85BAGXZD",
+   "campos": {
+    "tecnologia_fab": "Mini LED (Neo QLED)",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "hdmi_qtd": 4,
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "som_w": 60
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "QN85CA",
+   "padrao": "^QN\\d{2,3}QN85CA",
+   "modelo_ref": "QN55QN85CAGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=QN55QN85CAGXZD",
+   "campos": {
+    "tecnologia_fab": "Mini LED (Neo QLED)",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 120,
+    "hdmi_qtd": 4,
+    "hdmi_120": "Sim",
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "dolby_atmos": "Sim",
+    "som_w": 60
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "QN85DB",
+   "padrao": "^QN\\d{2,3}QN85DB",
+   "modelo_ref": "QN55QN85DBGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=QN55QN85DBGXZD",
+   "campos": {
+    "tecnologia_fab": "Mini LED (Neo QLED)",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 120,
+    "hdmi_qtd": 4,
+    "hdmi_120": "Sim",
+    "vrr": "Sim",
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "dolby_atmos": "Sim",
+    "som_w": 40
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "QN900C",
+   "padrao": "^QN\\d{2,3}QN900C",
+   "modelo_ref": "QN85QN900CGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=QN85QN900CGXZD",
+   "campos": {
+    "tecnologia_fab": "Mini LED (Neo QLED)",
+    "resolucao_fab": "8K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 120,
+    "hdmi_qtd": 4,
+    "hdmi_120": "Sim",
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "dolby_atmos": "Sim",
+    "som_w": 90
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "QN900D",
+   "padrao": "^QN\\d{2,3}QN900D",
+   "modelo_ref": "QN85QN900DGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=QN85QN900DGXZD",
+   "campos": {
+    "tecnologia_fab": "Mini LED (Neo QLED)",
+    "resolucao_fab": "8K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 120,
+    "taxa_max_hz": 240,
+    "hdmi_qtd": 4,
+    "vrr": "Sim",
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "dolby_atmos": "Sim",
+    "som_w": 90
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "QN900F",
+   "padrao": "^QN\\d{2,3}QN900F",
+   "modelo_ref": "QN65QN900FGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=QN65QN900FGXZD",
+   "campos": {
+    "tecnologia_fab": "Mini LED (Neo QLED)",
+    "resolucao_fab": "8K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 120,
+    "taxa_max_hz": 165,
+    "hdmi_qtd": 4,
+    "hdmi_120": "Sim",
+    "vrr": "Sim",
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "dolby_atmos": "Sim",
+    "som_w": 70
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "QN90AA",
+   "padrao": "^QN\\d{2,3}QN90AA",
+   "modelo_ref": "QN55QN90AAGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=QN55QN90AAGXZD",
+   "campos": {
+    "tecnologia_fab": "Mini LED (Neo QLED)",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "hdmi_qtd": 4,
+    "som_w": 60
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "QN90BA",
+   "padrao": "^QN\\d{2,3}QN90BA",
+   "modelo_ref": "QN43QN90BAGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=QN43QN90BAGXZD",
+   "campos": {
+    "tecnologia_fab": "Mini LED (Neo QLED)",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "taxa_max_hz": 144,
+    "hdmi_qtd": 4,
+    "hdmi_120": "Sim",
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "dolby_atmos": "Sim",
+    "som_w": 20
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "QN90CA",
+   "padrao": "^QN\\d{2,3}QN90CA",
+   "modelo_ref": "QN43QN90CAGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=QN43QN90CAGXZD",
+   "campos": {
+    "tecnologia_fab": "Mini LED (Neo QLED)",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 120,
+    "taxa_max_hz": 144,
+    "hdmi_qtd": 4,
+    "hdmi_120": "Sim",
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "dolby_atmos": "Sim",
+    "som_w": 20
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "QN90DA",
+   "padrao": "^QN\\d{2,3}QN90DA",
+   "modelo_ref": "QN43QN90DAGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=QN43QN90DAGXZD",
+   "campos": {
+    "tecnologia_fab": "Mini LED (Neo QLED)",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 120,
+    "taxa_max_hz": 144,
+    "hdmi_qtd": 4,
+    "hdmi_120": "Sim",
+    "vrr": "Sim",
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "dolby_atmos": "Sim"
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "QN90F",
+   "padrao": "^QN\\d{2,3}QN90F",
+   "modelo_ref": "QN115QN90FGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=QN115QN90FGXZD",
+   "campos": {
+    "tecnologia_fab": "Mini LED (Neo QLED)",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 120,
+    "taxa_max_hz": 144,
+    "hdmi_qtd": 4,
+    "hdmi_120": "Sim",
+    "vrr": "Sim",
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "dolby_atmos": "Sim",
+    "som_w": 60
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "QN90FA",
+   "padrao": "^QN\\d{2,3}QN90FA",
+   "modelo_ref": "QN43QN90FAGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=QN43QN90FAGXZD",
+   "campos": {
+    "tecnologia_fab": "Mini LED (Neo QLED)",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 120,
+    "taxa_max_hz": 165,
+    "hdmi_qtd": 4,
+    "hdmi_120": "Sim",
+    "vrr": "Sim",
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "dolby_atmos": "Sim",
+    "som_w": 20
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "QN990F",
+   "padrao": "^QN\\d{2,3}QN990F",
+   "modelo_ref": "QN85QN990FGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=QN85QN990FGXZD",
+   "campos": {
+    "tecnologia_fab": "Mini LED (Neo QLED)",
+    "resolucao_fab": "8K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 120,
+    "taxa_max_hz": 240,
+    "hdmi_qtd": 5,
+    "hdmi_120": "Sim",
+    "vrr": "Sim",
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "dolby_atmos": "Sim",
+    "som_w": 90
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "QNX1DA",
+   "padrao": "^QN\\d{2,3}QNX1DA",
+   "modelo_ref": "QN55QNX1DAGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=QN55QNX1DAGXZD",
+   "campos": {
+    "tecnologia_fab": "Mini LED (Neo QLED)",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 120,
+    "hdmi_qtd": 4,
+    "hdmi_120": "Sim",
+    "vrr": "Sim",
+    "allm": "Sim",
+    "dolby_atmos": "Sim",
+    "som_w": 40
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "AU7700",
+   "padrao": "^UN\\d{2,3}AU7700",
+   "modelo_ref": "UN43AU7700GXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=UN43AU7700GXZD",
+   "campos": {
+    "tecnologia_fab": "LED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "hdmi_qtd": 3,
+    "hdr10p": "Sim",
+    "som_w": 20
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "AU8000",
+   "padrao": "^UN\\d{2,3}AU8000",
+   "modelo_ref": "UN50AU8000GXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=UN50AU8000GXZD",
+   "campos": {
+    "tecnologia_fab": "LED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "hdmi_qtd": 3,
+    "hdr10p": "Sim",
+    "som_w": 20
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "BU8000",
+   "padrao": "^UN\\d{2,3}BU8000",
+   "modelo_ref": "UN43BU8000GXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=UN43BU8000GXZD",
+   "campos": {
+    "tecnologia_fab": "LED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 60,
+    "hdmi_qtd": 3,
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "som_w": 20
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "CU7700",
+   "padrao": "^UN\\d{2,3}CU7700",
+   "modelo_ref": "UN43CU7700GXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=UN43CU7700GXZD",
+   "campos": {
+    "tecnologia_fab": "LED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 60,
+    "hdmi_qtd": 3,
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "som_w": 20
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "CU8000",
+   "padrao": "^UN\\d{2,3}CU8000",
+   "modelo_ref": "UN43CU8000GXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=UN43CU8000GXZD",
+   "campos": {
+    "tecnologia_fab": "LED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 60,
+    "hdmi_qtd": 3,
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "som_w": 20
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "DU7700",
+   "padrao": "^UN\\d{2,3}DU7700",
+   "modelo_ref": "UN43DU7700GXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=UN43DU7700GXZD",
+   "campos": {
+    "tecnologia_fab": "LED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 60,
+    "hdmi_qtd": 3,
+    "vrr": "Sim",
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "som_w": 20
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "DU8000",
+   "padrao": "^UN\\d{2,3}DU8000",
+   "modelo_ref": "UN43DU8000GXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=UN43DU8000GXZD",
+   "campos": {
+    "tecnologia_fab": "LED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 60,
+    "hdmi_qtd": 3,
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "som_w": 20
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "DU9000",
+   "padrao": "^UN\\d{2,3}DU9000",
+   "modelo_ref": "UN98DU9000GXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=UN98DU9000GXZD",
+   "campos": {
+    "tecnologia_fab": "LED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 120,
+    "hdmi_qtd": 3,
+    "hdmi_120": "Sim",
+    "vrr": "Sim",
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "som_w": 20
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "U8100F",
+   "padrao": "^UN\\d{2,3}U8100F",
+   "modelo_ref": "UN43U8100FGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=UN43U8100FGXZD",
+   "campos": {
+    "tecnologia_fab": "LED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 60,
+    "hdmi_qtd": 3,
+    "vrr": "Sim",
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "som_w": 20
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "U8000H",
+   "padrao": "^UN\\d{2,3}U8000H",
+   "modelo_ref": "UN50U8000HGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=UN50U8000HGXZD",
+   "campos": {
+    "tecnologia_fab": "LED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 60,
+    "hdmi_qtd": 3,
+    "vrr": "Sim",
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "som_w": 20
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "U8500F",
+   "padrao": "^UN\\d{2,3}U8500F",
+   "modelo_ref": "UN58U8500FGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=UN58U8500FGXZD",
+   "campos": {
+    "tecnologia_fab": "LED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 60,
+    "hdmi_qtd": 3,
+    "vrr": "Sim",
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "som_w": 20
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "U8600F",
+   "padrao": "^UN\\d{2,3}U8600F",
+   "modelo_ref": "UN85U8600FGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=UN85U8600FGXZD",
+   "campos": {
+    "tecnologia_fab": "LED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 60,
+    "hdmi_qtd": 3,
+    "vrr": "Sim",
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "som_w": 20
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "Samsung",
+   "serie": "U9500H",
+   "padrao": "^UN\\d{2,3}U9500H",
+   "modelo_ref": "UN98U9500HGXZD",
+   "url": "https://www.samsung.com/br/search/?searchvalue=UN98U9500HGXZD",
+   "campos": {
+    "tecnologia_fab": "LED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "Tizen",
+    "taxa_nativa_hz": 144,
+    "hdmi_qtd": 3,
+    "hdmi_120": "Sim",
+    "vrr": "Sim",
+    "allm": "Sim",
+    "hdr10p": "Sim",
+    "som_w": 20
+   },
+   "coletado_em": "2026-12-03"
+  },
+  {
+   "marca": "LG",
+   "serie": "QNED85AS",
+   "padrao": "^\\d{2,3}QNED85AS",
+   "modelo_ref": "55QNED85ASG",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/qned/55qned85asg/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "Mini LED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "taxa_nativa_hz": 120,
+    "hdmi_qtd": 4,
+    "hdmi_120": "Sim",
+    "vrr": "Sim",
+    "allm": "Sim",
+    "dolby_vision": "Sim",
+    "dolby_atmos": "Sim",
+    "som_w": 20
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "LM620BPS",
+   "padrao": "^\\d{2,3}LM620BPS",
+   "modelo_ref": "32LM620BPSA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/smart-tvs/32lm620bpsa/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "LED",
+    "resolucao_fab": "HD",
+    "sistema_fab": "webOS"
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "LM625BPS",
+   "padrao": "^\\d{2,3}LM625BPS",
+   "modelo_ref": "32LM625BPSB",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/smart-tvs/32lm625bpsb/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "LED",
+    "resolucao_fab": "HD",
+    "sistema_fab": "webOS",
+    "hdmi_qtd": 3
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "LQ620BPS",
+   "padrao": "^\\d{2,3}LQ620BPS",
+   "modelo_ref": "32LQ620BPSB",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/smart-tvs/32lq620bpsb/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "LED",
+    "resolucao_fab": "HD",
+    "sistema_fab": "webOS",
+    "taxa_nativa_hz": 60,
+    "som_w": 10
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "LM6300PS",
+   "padrao": "^\\d{2,3}LM6300PS",
+   "modelo_ref": "43LM6300PSB",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/smart-tvs/43lm6300psb/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "LED",
+    "resolucao_fab": "Full HD",
+    "sistema_fab": "webOS"
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "LM631C0S",
+   "padrao": "^\\d{2,3}LM631C0S",
+   "modelo_ref": "43LM631C0SB",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/smart-tvs/43lm631c0sb/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "LED",
+    "resolucao_fab": "Full HD",
+    "sistema_fab": "webOS"
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "LR650BPS",
+   "padrao": "^\\d{2,3}LR650BPS",
+   "modelo_ref": "32LR650BPSA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/smart-tvs/32lr650bpsa/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "LED",
+    "resolucao_fab": "Full HD",
+    "sistema_fab": "webOS",
+    "taxa_nativa_hz": 60,
+    "hdmi_qtd": 2,
+    "som_w": 10
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "LR6700PS",
+   "padrao": "^\\d{2,3}LR6700PS",
+   "modelo_ref": "43LR6700PSA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/smart-tvs/43lr6700psa/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "LED",
+    "resolucao_fab": "Full HD",
+    "sistema_fab": "webOS",
+    "taxa_nativa_hz": 60,
+    "hdmi_qtd": 2,
+    "som_w": 20
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "LR600BPS",
+   "padrao": "^\\d{2,3}LR600BPS",
+   "modelo_ref": "32LR600BPSA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/smart-tvs/32lr600bpsa/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "LED",
+    "resolucao_fab": "HD",
+    "sistema_fab": "webOS",
+    "taxa_nativa_hz": 60,
+    "hdmi_qtd": 2,
+    "som_w": 10
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "UP7750PS",
+   "padrao": "^\\d{2,3}UP7750PS",
+   "modelo_ref": "55UP7750PSB",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/55up7750psb/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "LED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS"
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "UQ7950PS",
+   "padrao": "^\\d{2,3}UQ7950PS",
+   "modelo_ref": "55UQ7950PSB",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/55uq7950psb/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "LED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "taxa_nativa_hz": 60,
+    "allm": "Sim"
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "UR9050PS",
+   "padrao": "^\\d{2,3}UR9050PS",
+   "modelo_ref": "55UR9050PSJ",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/55ur9050psj/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "LED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "taxa_nativa_hz": 60,
+    "hdmi_qtd": 3,
+    "allm": "Sim",
+    "som_w": 20
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "UN7310PS",
+   "padrao": "^\\d{2,3}UN7310PS",
+   "modelo_ref": "60UN7310PSA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/60un7310psa/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "LED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS"
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "UQ8050PS",
+   "padrao": "^\\d{2,3}UQ8050PS",
+   "modelo_ref": "60UQ8050PSB",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/60uq8050psb/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "LED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "taxa_nativa_hz": 60,
+    "hdmi_qtd": 3,
+    "allm": "Sim",
+    "som_w": 20
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "UN7100PS",
+   "padrao": "^\\d{2,3}UN7100PS",
+   "modelo_ref": "65UN7100PSA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/65un7100psa/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "LED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS"
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "UN7310PS",
+   "padrao": "^\\d{2,3}UN7310PS",
+   "modelo_ref": "65UN7310PSC",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/65un7310psc/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "LED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS"
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "UP7550PS",
+   "padrao": "^\\d{2,3}UP7550PS",
+   "modelo_ref": "65UP7550PSF",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/65up7550psf/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "LED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS"
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "UR8750PS",
+   "padrao": "^\\d{2,3}UR8750PS",
+   "modelo_ref": "65UR8750PSA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/65ur8750psa/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "LED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS"
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "UQ7500PS",
+   "padrao": "^\\d{2,3}UQ7500PS",
+   "modelo_ref": "43UQ7500PSF",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/43uq7500psf/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "LED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "taxa_nativa_hz": 60,
+    "allm": "Sim"
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "UR7800PS",
+   "padrao": "^\\d{2,3}UR7800PS",
+   "modelo_ref": "43UR7800PSA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/43ur7800psa/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "LED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS"
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "UR7800PS",
+   "padrao": "^\\d{2,3}UR7800PS",
+   "modelo_ref": "43UR7800PSB",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/43ur7800psb/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "LED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS"
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "UN8000PS",
+   "padrao": "^\\d{2,3}UN8000PS",
+   "modelo_ref": "50UN8000PSD",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/50un8000psd/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "LED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS"
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "UN7300PS",
+   "padrao": "^\\d{2,3}UN7300PS",
+   "modelo_ref": "43UN7300PSC",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/43un7300psc/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "LED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS"
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "UM7520PS",
+   "padrao": "^\\d{2,3}UM7520PS",
+   "modelo_ref": "65UM7520PSB",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/65um7520psb/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "LED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS"
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "UP8050PS",
+   "padrao": "^\\d{2,3}UP8050PS",
+   "modelo_ref": "82UP8050PSB",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/82up8050psb/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "LED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "dolby_atmos": "Sim"
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "UM7510PS",
+   "padrao": "^\\d{2,3}UM7510PS",
+   "modelo_ref": "50UM7510PSB",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/50um7510psb/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "LED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS"
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "UT9050PS",
+   "padrao": "^\\d{2,3}UT9050PS",
+   "modelo_ref": "55UT9050PSA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/55ut9050psa/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "LED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "taxa_nativa_hz": 60,
+    "hdmi_qtd": 3,
+    "allm": "Sim",
+    "som_w": 20
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "UT8000PS",
+   "padrao": "^\\d{2,3}UT8000PS",
+   "modelo_ref": "43UT8000PSA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/43ut8000psa/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "LED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "taxa_nativa_hz": 60,
+    "hdmi_qtd": 3,
+    "allm": "Sim",
+    "som_w": 20
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "UA8550PS",
+   "padrao": "^\\d{2,3}UA8550PS",
+   "modelo_ref": "75UA8550PSA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/75ua8550psa/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "LED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "taxa_nativa_hz": 60,
+    "hdmi_qtd": 3,
+    "vrr": "Sim",
+    "allm": "Sim",
+    "som_w": 20
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "UA7500PS",
+   "padrao": "^\\d{2,3}UA7500PS",
+   "modelo_ref": "65UA7500PSA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/65ua7500psa/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "LED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "taxa_nativa_hz": 60,
+    "hdmi_qtd": 3,
+    "vrr": "Sim",
+    "allm": "Sim",
+    "som_w": 20
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "NANO80SP",
+   "padrao": "^\\d{2,3}NANO80SP",
+   "modelo_ref": "55NANO80SPA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/nanocell/55nano80spa/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "NanoCell",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS"
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "NANO80SQ",
+   "padrao": "^\\d{2,3}NANO80SQ",
+   "modelo_ref": "55NANO80SQA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/nanocell/55nano80sqa/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "NanoCell",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "taxa_nativa_hz": 60,
+    "allm": "Sim"
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "NANO75SP",
+   "padrao": "^\\d{2,3}NANO75SP",
+   "modelo_ref": "65NANO75SPA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/nanocell/65nano75spa/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "NanoCell",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "taxa_nativa_hz": 60,
+    "allm": "Sim"
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "NANO75SQ",
+   "padrao": "^\\d{2,3}NANO75SQ",
+   "modelo_ref": "65NANO75SQA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/nanocell/65nano75sqa/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "NanoCell",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "taxa_nativa_hz": 60,
+    "allm": "Sim"
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "NANO81SN",
+   "padrao": "^\\d{2,3}NANO81SN",
+   "modelo_ref": "65NANO81SNA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/nanocell/65nano81sna/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "NanoCell",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS"
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "NANO85SP",
+   "padrao": "^\\d{2,3}NANO85SP",
+   "modelo_ref": "65NANO85SPA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/nanocell/65nano85spa/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "NanoCell",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "dolby_atmos": "Sim"
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "NANO86SN",
+   "padrao": "^\\d{2,3}NANO86SN",
+   "modelo_ref": "65NANO86SNA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/nanocell/65nano86sna/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "NanoCell",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "dolby_atmos": "Sim"
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "NANO96SN",
+   "padrao": "^\\d{2,3}NANO96SN",
+   "modelo_ref": "65NANO96SNA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/nanocell/65nano96sna/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "NanoCell",
+    "resolucao_fab": "8K",
+    "sistema_fab": "webOS",
+    "dolby_atmos": "Sim"
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "NANO90SN",
+   "padrao": "^\\d{2,3}NANO90SN",
+   "modelo_ref": "75NANO90SNA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/nanocell/75nano90sna/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "NanoCell",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "dolby_atmos": "Sim"
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "NANO95SN",
+   "padrao": "^\\d{2,3}NANO95SN",
+   "modelo_ref": "75NANO95SNA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/nanocell/75nano95sna/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "NanoCell",
+    "resolucao_fab": "8K",
+    "sistema_fab": "webOS",
+    "dolby_atmos": "Sim"
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "NANO79SN",
+   "padrao": "^\\d{2,3}NANO79SN",
+   "modelo_ref": "50NANO79SND",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/nanocell/50nano79snd/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "NanoCell",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS"
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "NANO80TS",
+   "padrao": "^\\d{2,3}NANO80TS",
+   "modelo_ref": "65NANO80TSA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/nanocell/65nano80tsa/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "NanoCell",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "taxa_nativa_hz": 60,
+    "hdmi_qtd": 3,
+    "allm": "Sim",
+    "som_w": 20
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "NANO80AS",
+   "padrao": "^\\d{2,3}NANO80AS",
+   "modelo_ref": "86NANO80ASA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/nanocell/86nano80asa/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "NanoCell",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "taxa_nativa_hz": 60,
+    "hdmi_qtd": 3,
+    "vrr": "Sim",
+    "allm": "Sim",
+    "som_w": 20
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "NU850BPS",
+   "padrao": "^\\d{2,3}NU850BPS",
+   "modelo_ref": "55NU850BPSA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/nanocell/55nu850bpsa/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "NanoCell",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "taxa_nativa_hz": 60,
+    "hdmi_qtd": 3,
+    "vrr": "Sim",
+    "allm": "Sim",
+    "som_w": 20
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "NU855BPS",
+   "padrao": "^\\d{2,3}NU855BPS",
+   "modelo_ref": "75NU855BPSA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/nanocell/75nu855bpsa/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "NanoCell",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "taxa_nativa_hz": 60,
+    "hdmi_qtd": 3,
+    "vrr": "Sim",
+    "allm": "Sim",
+    "som_w": 20
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "QNED75SR",
+   "padrao": "^\\d{2,3}QNED75SR",
+   "modelo_ref": "55QNED75SRA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/qned/55qned75sra/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "QNED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "taxa_nativa_hz": 60,
+    "hdmi_qtd": 4,
+    "allm": "Sim",
+    "som_w": 20
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "QNED7SSQ",
+   "padrao": "^\\d{2,3}QNED7SSQ",
+   "modelo_ref": "55QNED7SSQA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/qned/55qned7ssqa/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "QNED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "taxa_nativa_hz": 60,
+    "allm": "Sim"
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "QNED80SQ",
+   "padrao": "^\\d{2,3}QNED80SQ",
+   "modelo_ref": "55QNED80SQA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/qned/55qned80sqa/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "QNED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "taxa_nativa_hz": 120,
+    "vrr": "Sim",
+    "allm": "Sim"
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "QNED85SR",
+   "padrao": "^\\d{2,3}QNED85SR",
+   "modelo_ref": "65QNED85SRA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/qned/65qned85sra/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "QNED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "hdmi_qtd": 4,
+    "hdmi_120": "Sim",
+    "vrr": "Sim",
+    "allm": "Sim",
+    "dolby_vision": "Sim"
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "QNED90SP",
+   "padrao": "^\\d{2,3}QNED90SP",
+   "modelo_ref": "65QNED90SPA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/qned/65qned90spa/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "Mini LED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "dolby_atmos": "Sim"
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "QNED90SQ",
+   "padrao": "^\\d{2,3}QNED90SQ",
+   "modelo_ref": "65QNED90SQA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/qned/65qned90sqa/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "Mini LED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "taxa_nativa_hz": 120,
+    "hdmi_qtd": 4,
+    "hdmi_120": "Sim",
+    "vrr": "Sim",
+    "allm": "Sim",
+    "dolby_vision": "Sim",
+    "dolby_atmos": "Sim",
+    "som_w": 40
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "QNED80SR",
+   "padrao": "^\\d{2,3}QNED80SR",
+   "modelo_ref": "75QNED80SRA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/qned/75qned80sra/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "QNED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "taxa_nativa_hz": 120,
+    "hdmi_qtd": 4,
+    "hdmi_120": "Sim",
+    "vrr": "Sim",
+    "allm": "Sim",
+    "som_w": 20
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "QNED85TS",
+   "padrao": "^\\d{2,3}QNED85TS",
+   "modelo_ref": "50QNED85TSA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/qned/50qned85tsa/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "QNED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "taxa_nativa_hz": 120,
+    "hdmi_qtd": 4,
+    "hdmi_120": "Sim",
+    "vrr": "Sim",
+    "allm": "Sim",
+    "som_w": 20
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "QNED80TS",
+   "padrao": "^\\d{2,3}QNED80TS",
+   "modelo_ref": "55QNED80TSA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/qned/55qned80tsa/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "QNED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "taxa_nativa_hz": 60,
+    "hdmi_qtd": 3,
+    "allm": "Sim",
+    "som_w": 20
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "QNED90TS",
+   "padrao": "^\\d{2,3}QNED90TS",
+   "modelo_ref": "65QNED90TSA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/qned/65qned90tsa/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "Mini LED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "taxa_nativa_hz": 120,
+    "hdmi_qtd": 4,
+    "hdmi_120": "Sim",
+    "vrr": "Sim",
+    "allm": "Sim",
+    "dolby_atmos": "Sim",
+    "som_w": 40
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "QNED89TS",
+   "padrao": "^\\d{2,3}QNED89TS",
+   "modelo_ref": "98QNED89TSA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/qned/98qned89tsa/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "QNED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "taxa_nativa_hz": 120,
+    "hdmi_qtd": 4,
+    "hdmi_120": "Sim",
+    "vrr": "Sim",
+    "allm": "Sim",
+    "som_w": 40
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "QNED82AS",
+   "padrao": "^\\d{2,3}QNED82AS",
+   "modelo_ref": "86QNED82ASG",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/qned/86qned82asg/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "QNED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "taxa_nativa_hz": 60,
+    "hdmi_qtd": 3,
+    "vrr": "Sim",
+    "allm": "Sim",
+    "dolby_atmos": "Sim",
+    "som_w": 20
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "QNED80AS",
+   "padrao": "^\\d{2,3}QNED80AS",
+   "modelo_ref": "55QNED80ASA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/qned/55qned80asa/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "QNED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "taxa_nativa_hz": 60,
+    "hdmi_qtd": 3,
+    "vrr": "Sim",
+    "allm": "Sim",
+    "som_w": 20
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "QNED70AS",
+   "padrao": "^\\d{2,3}QNED70AS",
+   "modelo_ref": "50QNED70ASA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/qned/50qned70asa/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "QNED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "taxa_nativa_hz": 60,
+    "hdmi_qtd": 3,
+    "vrr": "Sim",
+    "allm": "Sim",
+    "som_w": 20
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "QNED73AS",
+   "padrao": "^\\d{2,3}QNED73AS",
+   "modelo_ref": "50QNED73ASA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/qned/50qned73asa/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "QNED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "taxa_nativa_hz": 60,
+    "hdmi_qtd": 3,
+    "vrr": "Sim",
+    "allm": "Sim",
+    "som_w": 20
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "QNED85B",
+   "padrao": "^\\d{2,3}QNED85B",
+   "modelo_ref": "100QNED85BS",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/qned/100qned85bs/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "Mini LED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "taxa_nativa_hz": 120,
+    "hdmi_qtd": 4,
+    "hdmi_120": "Sim",
+    "vrr": "Sim",
+    "allm": "Sim",
+    "dolby_vision": "Sim",
+    "dolby_atmos": "Sim",
+    "som_w": 40
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "QNED80BS",
+   "padrao": "^\\d{2,3}QNED80BS",
+   "modelo_ref": "55QNED80BSG",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/qned/55qned80bsg/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "Mini LED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "taxa_nativa_hz": 60,
+    "hdmi_qtd": 3,
+    "vrr": "Sim",
+    "allm": "Sim",
+    "dolby_atmos": "Sim",
+    "som_w": 20
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "QNED70BS",
+   "padrao": "^\\d{2,3}QNED70BS",
+   "modelo_ref": "50QNED70BSA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/qned/50qned70bsa/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "Mini LED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "taxa_nativa_hz": 60,
+    "hdmi_qtd": 3,
+    "vrr": "Sim",
+    "allm": "Sim",
+    "som_w": 20
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "SK8000PS",
+   "padrao": "^\\d{2,3}SK8000PS",
+   "modelo_ref": "75SK8000PSA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/telas-gigantes/75sk8000psa/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "NanoCell",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS"
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "UN8000PS",
+   "padrao": "^\\d{2,3}UN8000PS",
+   "modelo_ref": "86UN8000PSB",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/telas-gigantes/86un8000psb/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "LED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "dolby_atmos": "Sim"
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "UK6520PS",
+   "padrao": "^\\d{2,3}UK6520PS",
+   "modelo_ref": "75UK6520PSA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/telas-gigantes/75uk6520psa/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "LED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS"
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "MRGB85BS",
+   "padrao": "^\\d{2,3}MRGB85BS",
+   "modelo_ref": "86MRGB85BSC",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/mini-rgb-evo/86mrgb85bsc/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "Mini RGB",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "taxa_nativa_hz": 120,
+    "hdmi_qtd": 3,
+    "hdmi_120": "Sim",
+    "vrr": "Sim",
+    "allm": "Sim",
+    "dolby_vision": "Sim",
+    "dolby_atmos": "Sim",
+    "som_w": 20
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "OLEDC2PS",
+   "padrao": "^OLED\\d{2,3}C2PS",
+   "modelo_ref": "OLED42C2PSA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/oled-evo/oled42c2psa/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "OLED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "taxa_nativa_hz": 120,
+    "vrr": "Sim",
+    "allm": "Sim",
+    "dolby_vision": "Sim",
+    "dolby_atmos": "Sim"
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "OLEDC3PS",
+   "padrao": "^OLED\\d{2,3}C3PS",
+   "modelo_ref": "OLED55C3PSA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/oled-evo/oled55c3psa/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "OLED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "hdmi_qtd": 4,
+    "hdmi_120": "Sim",
+    "vrr": "Sim",
+    "allm": "Sim",
+    "dolby_vision": "Sim"
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "OLEDG3PS",
+   "padrao": "^OLED\\d{2,3}G3PS",
+   "modelo_ref": "OLED55G3PSA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/oled-evo/oled55g3psa/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "OLED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "hdmi_qtd": 4,
+    "hdmi_120": "Sim",
+    "vrr": "Sim",
+    "allm": "Sim",
+    "dolby_vision": "Sim"
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "OLEDG2PS",
+   "padrao": "^OLED\\d{2,3}G2PS",
+   "modelo_ref": "OLED65G2PSA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/oled-evo/oled65g2psa/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "OLED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "taxa_nativa_hz": 120,
+    "vrr": "Sim",
+    "allm": "Sim",
+    "dolby_vision": "Sim",
+    "dolby_atmos": "Sim"
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "OLEDZ3PS",
+   "padrao": "^OLED\\d{2,3}Z3PS",
+   "modelo_ref": "OLED77Z3PSA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/oled-evo/oled77z3psa/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "OLED",
+    "resolucao_fab": "8K",
+    "sistema_fab": "webOS",
+    "taxa_nativa_hz": 120,
+    "hdmi_qtd": 4,
+    "hdmi_120": "Sim",
+    "vrr": "Sim",
+    "allm": "Sim",
+    "dolby_vision": "Sim",
+    "dolby_atmos": "Sim",
+    "som_w": 60
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "OLEDG1PS",
+   "padrao": "^OLED\\d{2,3}G1PS",
+   "modelo_ref": "OLED65G1PSA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/oled-evo/oled65g1psa/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "OLED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "dolby_atmos": "Sim"
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "OLEDC4PS",
+   "padrao": "^OLED\\d{2,3}C4PS",
+   "modelo_ref": "OLED42C4PSA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/oled-evo/oled42c4psa/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "OLED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "taxa_nativa_hz": 120,
+    "hdmi_qtd": 4,
+    "hdmi_120": "Sim",
+    "vrr": "Sim",
+    "allm": "Sim",
+    "dolby_atmos": "Sim",
+    "som_w": 20
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "OLEDG4PS",
+   "padrao": "^OLED\\d{2,3}G4PS",
+   "modelo_ref": "OLED55G4PSA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/oled-evo/oled55g4psa/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "OLED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "taxa_nativa_hz": 120,
+    "hdmi_qtd": 4,
+    "hdmi_120": "Sim",
+    "vrr": "Sim",
+    "allm": "Sim",
+    "dolby_atmos": "Sim",
+    "som_w": 60
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "OLEDC5PS",
+   "padrao": "^OLED\\d{2,3}C5PS",
+   "modelo_ref": "OLED77C5PSA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/oled-evo/oled77c5psa/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "OLED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "taxa_nativa_hz": 120,
+    "hdmi_qtd": 4,
+    "hdmi_120": "Sim",
+    "vrr": "Sim",
+    "allm": "Sim",
+    "dolby_vision": "Sim",
+    "dolby_atmos": "Sim",
+    "som_w": 40
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "OLEDG5PS",
+   "padrao": "^OLED\\d{2,3}G5PS",
+   "modelo_ref": "OLED97G5PSA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/oled-evo/oled97g5psa/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "OLED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "taxa_nativa_hz": 120,
+    "hdmi_qtd": 4,
+    "hdmi_120": "Sim",
+    "vrr": "Sim",
+    "allm": "Sim",
+    "dolby_vision": "Sim",
+    "dolby_atmos": "Sim",
+    "som_w": 60
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "OLEDG6PS",
+   "padrao": "^OLED\\d{2,3}G6PS",
+   "modelo_ref": "OLED65G6PSA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/oled-evo/oled65g6psa/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "OLED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "taxa_nativa_hz": 120,
+    "hdmi_qtd": 4,
+    "hdmi_120": "Sim",
+    "vrr": "Sim",
+    "allm": "Sim",
+    "dolby_vision": "Sim",
+    "dolby_atmos": "Sim",
+    "som_w": 60
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "OLEDC6PS",
+   "padrao": "^OLED\\d{2,3}C6PS",
+   "modelo_ref": "OLED83C6PSA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/oled-evo/oled83c6psa/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "OLED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "taxa_nativa_hz": 120,
+    "hdmi_qtd": 4,
+    "hdmi_120": "Sim",
+    "vrr": "Sim",
+    "allm": "Sim",
+    "dolby_vision": "Sim",
+    "dolby_atmos": "Sim",
+    "som_w": 40
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "OLEDC1PS",
+   "padrao": "^OLED\\d{2,3}C1PS",
+   "modelo_ref": "OLED48C1PSA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/oled/oled48c1psa/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "OLED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "dolby_atmos": "Sim"
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "OLEDA1PS",
+   "padrao": "^OLED\\d{2,3}A1PS",
+   "modelo_ref": "OLED55A1PSA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/oled/oled55a1psa/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "OLED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "dolby_atmos": "Sim"
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "OLEDB3PS",
+   "padrao": "^OLED\\d{2,3}B3PS",
+   "modelo_ref": "OLED55B3PSA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/oled/oled55b3psa/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "OLED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "taxa_nativa_hz": 120,
+    "hdmi_qtd": 4,
+    "hdmi_120": "Sim",
+    "vrr": "Sim",
+    "allm": "Sim",
+    "dolby_vision": "Sim",
+    "dolby_atmos": "Sim",
+    "som_w": 20
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "OLEDB8SS",
+   "padrao": "^OLED\\d{2,3}B8SS",
+   "modelo_ref": "OLED55B8SSC",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/oled/oled55b8ssc/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "OLED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS"
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "OLEDB9PS",
+   "padrao": "^OLED\\d{2,3}B9PS",
+   "modelo_ref": "OLED55B9PSB",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/oled/oled55b9psb/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "OLED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS"
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "OLEDC8PS",
+   "padrao": "^OLED\\d{2,3}C8PS",
+   "modelo_ref": "OLED55C8PSA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/oled/oled55c8psa/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "OLED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS"
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "OLEDW8PS",
+   "padrao": "^OLED\\d{2,3}W8PS",
+   "modelo_ref": "OLED65W8PSA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/oled/oled65w8psa/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "OLED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "dolby_atmos": "Sim"
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "OLEDC9PS",
+   "padrao": "^OLED\\d{2,3}C9PS",
+   "modelo_ref": "OLED77C9PSB",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/oled/oled77c9psb/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "OLED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS"
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "OLEDB5PS",
+   "padrao": "^OLED\\d{2,3}B5PS",
+   "modelo_ref": "OLED55B5PSA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/oled/oled55b5psa/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "OLED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "taxa_nativa_hz": 120,
+    "hdmi_qtd": 4,
+    "hdmi_120": "Sim",
+    "vrr": "Sim",
+    "allm": "Sim",
+    "dolby_vision": "Sim",
+    "dolby_atmos": "Sim",
+    "som_w": 20
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "OLEDB6PS",
+   "padrao": "^OLED\\d{2,3}B6PS",
+   "modelo_ref": "OLED55B6PSA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/oled/oled55b6psa/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "OLED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "taxa_nativa_hz": 120,
+    "hdmi_qtd": 4,
+    "hdmi_120": "Sim",
+    "vrr": "Sim",
+    "allm": "Sim",
+    "dolby_vision": "Sim",
+    "dolby_atmos": "Sim",
+    "som_w": 20
+   }
+  },
+  {
+   "marca": "LG",
+   "serie": "OLEDB6ES",
+   "padrao": "^OLED\\d{2,3}B6ES",
+   "modelo_ref": "OLED65B6ESA",
+   "url": "https://www.lg.com/br/tvs-e-soundbars/oled/oled65b6esa/",
+   "coletado_em": "2026-12-03",
+   "campos": {
+    "tecnologia_fab": "OLED",
+    "resolucao_fab": "4K",
+    "sistema_fab": "webOS",
+    "taxa_nativa_hz": 120,
+    "hdmi_qtd": 4,
+    "hdmi_120": "Sim",
+    "vrr": "Sim",
+    "allm": "Sim",
+    "dolby_vision": "Sim",
+    "dolby_atmos": "Sim",
+    "som_w": 20
+   }
+  }
+ ]
+}

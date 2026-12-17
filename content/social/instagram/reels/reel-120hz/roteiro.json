@@ -1,0 +1,28 @@
+{
+ "id": "reel-120hz",
+ "gancho": "Você precisa de *120 Hz?*",
+ "duracao_s": 15.8,
+ "narrado": true,
+ "cenas": [
+  {
+   "foto": "sala-tv-moderna",
+   "texto": "Você precisa de *120 Hz?*",
+   "fala": "Você precisa mesmo de uma TV de cento e vinte hertz?"
+  },
+  {
+   "foto": "sala-tv-clara",
+   "texto": "PS5 ou Xbox Series: *sim*",
+   "fala": "Se joga no PS cinco ou no Xbox Series, sim."
+  },
+  {
+   "foto": "sala-tv-minimal",
+   "texto": "Novela e streaming: *60 Hz basta*",
+   "fala": "Para novela, notícia e streaming, sessenta hertz dá conta."
+  },
+  {
+   "foto": "compra-celular",
+   "texto": "Economize onde *não precisa*",
+   "fala": "Economize onde não precisa. Compare no Qual Levar."
+  }
+ ]
+}

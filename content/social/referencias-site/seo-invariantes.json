@@ -1,0 +1,411 @@
+[
+ {
+  "nome": "inicio",
+  "url": "/",
+  "titulo": "Qual Levar: comprar bem é saber escolher",
+  "descricao": "Entenda o que você precisa, compare tecnologias, características e preços e encontre o produto certo. Smart TVs, Geladeiras, Lavadoras, Ar-condicionado, Micro-ondas comparados com dados oficiais.",
+  "canonica": "https://qualevar.com.br/",
+  "robots": "index, follow (padrão)",
+  "h1": [
+   "Comprar bem é saber escolher."
+  ],
+  "titulos": [
+   "H2: O que você quer comprar?",
+   "H2: Antes de comprar"
+  ],
+  "dados_estruturados": [
+   "WebSite"
+  ],
+  "links_internos": 28
+ },
+ {
+  "nome": "categoria",
+  "url": "/televisores/",
+  "titulo": "Qual TV comprar? Assistente, comparativos e modelos | Qual Levar",
+  "descricao": "Diga como você assiste e mostramos o tamanho certo, a tecnologia que vale a pena e o que não precisa pagar a mais. Seleções por perfil, características explicadas e 875 modelos comparáveis.",
+  "canonica": "https://qualevar.com.br/televisores/",
+  "robots": "index, follow (padrão)",
+  "h1": [
+   "Qual TV comprar?"
+  ],
+  "titulos": [
+   "H2: Encontre o produto certo do seu jeito",
+   "H3: Para que você vai usar a TV, principalmente?",
+   "H3: Marcas no catálogo",
+   "H3: Orçamento",
+   "H2: Destaques por perfil",
+   "H3: Prontas para videogame: os primeiros da lista",
+   "H2: Para que você mais vai usar a TV?",
+   "H2: Entenda o que você está comprando",
+   "H2: Dúvidas comuns, lado a lado",
+   "H2: Classificações por critério",
+   "H2: Guias rápidos"
+  ],
+  "dados_estruturados": [
+   "BreadcrumbList"
+  ],
+  "links_internos": 73
+ },
+ {
+  "nome": "categoria-ar",
+  "url": "/ar-condicionado/",
+  "titulo": "Qual ar-condicionado comprar? Assistente, comparativos e modelos | Qual Levar",
+  "descricao": "Informe o tamanho do cômodo e como você usa. Calculamos os BTUs e mostramos os modelos que gastam menos e rendem bem no calor. Seleções por perfil, características explicadas e 1.084 modelos comparáveis.",
+  "canonica": "https://qualevar.com.br/ar-condicionado/",
+  "robots": "index, follow (padrão)",
+  "h1": [
+   "Qual ar-condicionado comprar?"
+  ],
+  "titulos": [
+   "H2: Encontre o produto certo do seu jeito",
+   "H3: Onde o ar-condicionado vai ficar?",
+   "H3: Marcas no catálogo",
+   "H3: Orçamento",
+   "H2: Destaques por perfil",
+   "H3: Para quarto de até 12 m²: os primeiros da lista",
+   "H2: Qual o tamanho do cômodo?",
+   "H2: Entenda o que você está comprando",
+   "H2: Dúvidas comuns, lado a lado",
+   "H2: Classificações por critério",
+   "H2: Guias rápidos"
+  ],
+  "dados_estruturados": [
+   "BreadcrumbList"
+  ],
+  "links_internos": 63
+ },
+ {
+  "nome": "assistente",
+  "url": "/televisores/escolher/",
+  "titulo": "Qual TV comprar? Me ajude a escolher | Qual Levar",
+  "descricao": "Responda perguntas simples, entenda o que importa para o seu uso e encontre televisores com os filtros certos já aplicados.",
+  "canonica": "https://qualevar.com.br/televisores/escolher/",
+  "robots": "index, follow (padrão)",
+  "h1": [
+   "Me ajude a escolher"
+  ],
+  "titulos": [
+   "H2: Para que você vai usar a TV, principalmente?"
+  ],
+  "dados_estruturados": [
+   "BreadcrumbList"
+  ],
+  "links_internos": 20
+ },
+ {
+  "nome": "resultado-assistente",
+  "url": "/ar-condicionado/escolher/?amb=quarto&area=12&sol=s&pessoas=2&aparelhos=1&horas=8&calor=s&aquecer=n&pri=silencio&tensao=220&marcas=sp&orc=livre",
+  "titulo": "Qual ar-condicionado comprar? Me ajude a escolher | Qual Levar",
+  "descricao": "Responda perguntas simples, entenda o que importa para o seu uso e encontre ar-condicionado com os filtros certos já aplicados.",
+  "canonica": "https://qualevar.com.br/ar-condicionado/escolher/",
+  "robots": "index, follow (padrão)",
+  "h1": [
+   "Me ajude a escolher"
+  ],
+  "titulos": [
+   "H2: Ar-condicionado para quarto de até 12 m² com sol forte",
+   "H2: 1. Entenda o que importa para você",
+   "H3: Capacidade em BTUs e o tamanho do cômodo",
+   "H3: Tensão elétrica (127 V ou 220 V)",
+   "H3: Inverter ou convencional",
+   "H3: Eficiência (IDRS), classe e consumo",
+   "H3: Rendimento no calor forte",
+   "H3: Nível de ruído",
+   "H2: 2. Características recomendadas para o seu perfil",
+   "H2: 3. Compare poucas opções",
+   "H3: Selecionamos para você"
+  ],
+  "dados_estruturados": [
+   "BreadcrumbList"
+  ],
+  "links_internos": 39
+ },
+ {
+  "nome": "lista-modelos",
+  "url": "/televisores/modelos/",
+  "titulo": "Televisores: todos os 875 modelos com filtros | Qual Levar",
+  "descricao": "Filtre televisores por tamanho, tela, taxa nativa, nível de recursos, marca e compare com dados oficiais.",
+  "canonica": "https://qualevar.com.br/televisores/modelos/",
+  "robots": "index, follow (padrão)",
+  "h1": [
+   "Televisores"
+  ],
+  "titulos": [],
+  "dados_estruturados": [
+   "BreadcrumbList"
+  ],
+  "links_internos": 43
+ },
+ {
+  "nome": "marcas",
+  "url": "/televisores/marcas/",
+  "titulo": "Marcas de televisores: linhas, tecnologias e modelos | Qual Levar",
+  "descricao": "Conheça o que LG, Samsung, Philco, Hisense, Philips e outras marcas oferecem em televisores: linhas, tecnologias e quantos modelos há no catálogo.",
+  "canonica": "https://qualevar.com.br/televisores/marcas/",
+  "robots": "index, follow (padrão)",
+  "h1": [
+   "Marcas de televisores"
+  ],
+  "titulos": [
+   "H2: LG",
+   "H3: Famílias da LG",
+   "H3: Linhas da LG, da entrada ao topo",
+   "H2: Samsung",
+   "H3: Famílias da Samsung",
+   "H3: Linhas da Samsung, da entrada ao topo",
+   "H2: Philco",
+   "H3: Famílias da Philco",
+   "H2: Hisense",
+   "H3: Famílias da Hisense",
+   "H2: Philips",
+   "H3: Famílias da Philips",
+   "H2: Multilaser",
+   "H3: Famílias da Multilaser",
+   "H2: Britânia",
+   "H3: Famílias da Britânia",
+   "H2: Toshiba",
+   "H3: Famílias da Toshiba",
+   "H2: TCL",
+   "H3: Famílias da TCL",
+   "H2: Haier",
+   "H3: Famílias da Haier",
+   "H2: AOC",
+   "H3: Famílias da AOC",
+   "H2: Cobia"
+  ],
+  "dados_estruturados": [
+   "BreadcrumbList"
+  ],
+  "links_internos": 20
+ },
+ {
+  "nome": "entenda",
+  "url": "/televisores/entenda/",
+  "titulo": "Televisores: entenda cada característica antes de comprar | Qual Levar",
+  "descricao": "O que significa, como funciona, quando vale pagar mais e como conferir na ficha: tamanho da tela: distância, conforto e imersão, taxa de atualização nativa (60, 120 e 144 hz), hdmi 2.1 e 4k a 120 hz, vrr (taxa de atualização variável).",
+  "canonica": "https://qualevar.com.br/televisores/entenda/",
+  "robots": "index, follow (padrão)",
+  "h1": [
+   "Entenda antes de comprar"
+  ],
+  "titulos": [
+   "H2: Tamanho da tela: distância, conforto e imersão",
+   "H2: Taxa de atualização nativa (60, 120 e 144 Hz)",
+   "H2: HDMI 2.1 e 4K a 120 Hz",
+   "H2: VRR (taxa de atualização variável)",
+   "H2: Resolução: Full HD, 4K e 8K",
+   "H2: Contraste e preto: tecnologia, implementação e desempenho",
+   "H2: LED, QLED, QNED, Mini LED e OLED",
+   "H2: Brilho da tela em sala clara",
+   "H2: Tratamento de reflexos",
+   "H2: HDR, Dolby Vision e HDR10+",
+   "H2: Som da TV e Dolby Atmos",
+   "H2: Marcas, linhas e modelos",
+   "H2: Orçamento e preços"
+  ],
+  "dados_estruturados": [
+   "BreadcrumbList"
+  ],
+  "links_internos": 21
+ },
+ {
+  "nome": "guias",
+  "url": "/guias/",
+  "titulo": "Guias de compra: entenda antes de escolher | Qual Levar",
+  "descricao": "Explicações simples sobre tecnologias, tamanhos e recursos de TVs, geladeiras, lavadoras, ar-condicionado e micro-ondas.",
+  "canonica": "https://qualevar.com.br/guias/",
+  "robots": "index, follow (padrão)",
+  "h1": [
+   "Guias de compra"
+  ],
+  "titulos": [
+   "H2: Televisores",
+   "H2: Geladeiras e frigobares",
+   "H2: Lavadoras e lava e seca",
+   "H2: Ar-condicionado",
+   "H2: Micro-ondas",
+   "H2: Para qualquer compra"
+  ],
+  "dados_estruturados": [],
+  "links_internos": 31
+ },
+ {
+  "nome": "comparativos",
+  "url": "/comparativos/",
+  "titulo": "Comparativos: dúvidas reais respondidas lado a lado | Qual Levar",
+  "descricao": "Samsung ou LG, OLED ou Mini LED, 120 Hz, geladeira para quatro pessoas, lavadora frontal ou superior: comparações com dados verificáveis.",
+  "canonica": "https://qualevar.com.br/comparativos/",
+  "robots": "index, follow (padrão)",
+  "h1": [
+   "Comparativos"
+  ],
+  "titulos": [],
+  "dados_estruturados": [],
+  "links_internos": 26
+ },
+ {
+  "nome": "como-funciona",
+  "url": "/como-funciona/",
+  "titulo": "Como o Qual Levar avalia produtos | Qual Levar",
+  "descricao": "Critérios por categoria, origem de cada dado, classificações, verificações de qualidade e transparência sobre afiliados.",
+  "canonica": "https://qualevar.com.br/como-funciona/",
+  "robots": "index, follow (padrão)",
+  "h1": [
+   "Como avaliamos"
+  ],
+  "titulos": [
+   "H2: Princípios",
+   "H2: De onde vem cada informação",
+   "H2: Televisores",
+   "H3: Classificações publicadas",
+   "H3: Ainda não publicadas",
+   "H3: Fichas dos fabricantes",
+   "H2: Geladeiras e frigobares",
+   "H3: Classificações publicadas",
+   "H3: Ainda não publicadas",
+   "H2: Lavadoras e lava e seca",
+   "H3: Classificações publicadas",
+   "H3: Ainda não publicadas",
+   "H2: Ar-condicionado",
+   "H3: Classificações publicadas",
+   "H3: Ainda não publicadas",
+   "H2: Micro-ondas",
+   "H3: Classificações publicadas",
+   "H3: Ainda não publicadas",
+   "H2: Verificações automáticas",
+   "H2: Lojas e afiliados"
+  ],
+  "dados_estruturados": [],
+  "links_internos": 19
+ },
+ {
+  "nome": "sobre",
+  "url": "/sobre/",
+  "titulo": "Sobre | Qual Levar",
+  "descricao": "O que é o Qual Levar e como ajudamos você a decidir uma compra.",
+  "canonica": "https://qualevar.com.br/sobre/",
+  "robots": "index, follow (padrão)",
+  "h1": [
+   "Sobre o Qual Levar"
+  ],
+  "titulos": [
+   "H2: Nossos princípios"
+  ],
+  "dados_estruturados": [],
+  "links_internos": 19
+ },
+ {
+  "nome": "busca",
+  "url": "/buscar/?q=samsung",
+  "titulo": "Buscar | Qual Levar",
+  "descricao": "Busque produtos, marcas e modelos.",
+  "canonica": "https://qualevar.com.br/buscar/",
+  "robots": "noindex,follow",
+  "h1": [
+   "Buscar"
+  ],
+  "titulos": [
+   "H2: Ar-condicionado (50) Usar o assistente",
+   "H2: Geladeiras e frigobares (55) Usar o assistente",
+   "H2: Lavadoras e lava e seca (18) Usar o assistente",
+   "H2: Televisores (233) Usar o assistente",
+   "H2: Micro-ondas (2) Usar o assistente"
+  ],
+  "dados_estruturados": [],
+  "links_internos": 198
+ },
+ {
+  "nome": "produto",
+  "url": "/televisores/hisense-32a4nv/",
+  "titulo": "TV Hisense 32 polegadas 4K (32A4NV): vale a pena? | Qual Levar",
+  "descricao": "TV de 32 polegadas da Hisense (4K, segundo o registro do fabricante no Inmetro). Sofá a cerca de 1,0 a 1,3 m da tela. Destaques, limitações, comparação com alternativas e onde encontrar.",
+  "canonica": "https://qualevar.com.br/televisores/hisense-32a4nv/",
+  "robots": "index, follow (padrão)",
+  "h1": [
+   "TV Hisense 32\""
+  ],
+  "titulos": [
+   "H2: Onde comprar",
+   "H2: Combina com você?",
+   "H2: Prós e contras para o uso comum",
+   "H2: Em resumo",
+   "H3: Destaques comprováveis",
+   "H3: Limitações e o que não sabemos",
+   "H2: Como se compara",
+   "H3: Alternativas em 32 polegadas, por mais indicadas",
+   "H2: Quanto gasta de energia",
+   "H2: Critérios que usamos para televisores",
+   "H2: Ficha técnica completa",
+   "H3: ",
+   "H3: ",
+   "H3: ",
+   "H3: Equivalentes de outras marcas",
+   "H3: Outras opções da Hisense",
+   "H2: Onde encontrar"
+  ],
+  "dados_estruturados": [
+   "BreadcrumbList",
+   "Product"
+  ],
+  "links_internos": 33
+ },
+ {
+  "nome": "comparar",
+  "url": "/comparar/?c=televisores&ids=mystic-my-sg32129i,mystic-my-sg40129i,mystic-my-sg43129i",
+  "titulo": "Comparar produtos | Qual Levar",
+  "descricao": "Compare modelos lado a lado.",
+  "canonica": "https://qualevar.com.br/comparar/",
+  "robots": "noindex,follow",
+  "h1": [
+   "Comparar"
+  ],
+  "titulos": [
+   "H2: Comparação prática",
+   "H2: Comparação técnica detalhada"
+  ],
+  "dados_estruturados": [],
+  "links_internos": 23
+ },
+ {
+  "nome": "guia",
+  "url": "/guias/oled-qled-mini-led-ou-led/",
+  "titulo": "OLED, QLED, Mini LED ou LED: qual a diferença? | Qual Levar",
+  "descricao": "LED é a mais barata. QLED dá cores mais vivas. Mini LED controla a luz por zonas, com contraste melhor e potencial de brilho alto, conforme o modelo. OLED tem o preto perfeito, a melhor para filmes no escuro.",
+  "canonica": "https://qualevar.com.br/guias/oled-qled-mini-led-ou-led/",
+  "robots": "index, follow (padrão)",
+  "h1": [
+   "OLED, QLED, Mini LED ou LED: qual a diferença?"
+  ],
+  "titulos": [
+   "H2: LED (LCD): a tela mais comum",
+   "H2: QLED: LED com cores mais vivas",
+   "H2: Mini LED: contraste melhor e potencial de brilho alto",
+   "H2: OLED: cada ponto acende sozinho",
+   "H2: Qual escolher?",
+   "H2: Outros guias"
+  ],
+  "dados_estruturados": [
+   "BreadcrumbList",
+   "Article"
+  ],
+  "links_internos": 24
+ },
+ {
+  "nome": "comparativo",
+  "url": "/comparativos/samsung-ou-lg-tv/",
+  "titulo": "TV Samsung ou LG: quais diferenças considerar? | Qual Levar",
+  "descricao": "As duas marcas têm opções da entrada ao topo. As diferenças mais práticas estão no sistema (Tizen × webOS), nos formatos de HDR (a Samsung aposta no HDR10+; a LG, no Dolby Vision) e na tecnologia de tela de cada linha. Escolha primeiro o tamanho e a tecnologia; a marca vem depois.",
+  "canonica": "https://qualevar.com.br/comparativos/samsung-ou-lg-tv/",
+  "robots": "index, follow (padrão)",
+  "h1": [
+   "TV Samsung ou LG: quais diferenças considerar?"
+  ],
+  "titulos": [
+   "H2: Outros comparativos"
+  ],
+  "dados_estruturados": [
+   "BreadcrumbList"
+  ],
+  "links_internos": 24
+ }
+]

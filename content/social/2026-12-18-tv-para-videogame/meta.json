@@ -1,0 +1,37 @@
+{
+ "linha": 3,
+ "slug": "tv-para-videogame",
+ "data": "2026-12-18",
+ "hora": "12:00",
+ "serie": "O melhor para cada perfil",
+ "fixar": false,
+ "titulo": "3 itens que o gamer confere",
+ "base": "instagram/posts/tv-para-videogame",
+ "arquivos": [
+  "slide-01.png",
+  "slide-02.png",
+  "slide-03.png",
+  "slide-04.png"
+ ],
+ "pin": "slide-01.png",
+ "capa": null,
+ "legendas": {
+  "instagram": "Vai jogar no PS5 ou no Xbox Series X? 🎮 Confira estes 3 itens na ficha antes de comprar a TV.\n\n🔗 Link na bio\n\n#qualevar #dicasdecompra #comprainteligente #comparativo #tecnologia #casa",
+  "facebook": "Vai jogar no PS5 ou no Xbox Series X? 🎮 Confira estes 3 itens na ficha antes de comprar a TV.\n\n👉 https://qualevar.com.br/televisores/escolher/?utm_source=facebook&utm_medium=social&utm_campaign=tv-para-videogame",
+  "pinterest": {
+   "titulo": "3 itens que o gamer confere",
+   "descricao": "Vai jogar no PS5 ou no Xbox Series X? 🎮 Confira estes 3 itens na ficha antes de comprar a TV.",
+   "link": "https://qualevar.com.br/televisores/escolher/?utm_source=pinterest&utm_medium=social&utm_campaign=tv-para-videogame"
+  },
+  "youtube": {
+   "titulo": "3 itens que o gamer confere #shorts",
+   "descricao": "Vai jogar no PS5 ou no Xbox Series X? 🎮 Confira estes 3 itens na ficha antes de comprar a TV.\n\nCompare no Qual Levar: https://qualevar.com.br/televisores/escolher/?utm_source=youtube&utm_medium=social&utm_campaign=tv-para-videogame\n\n#qualevar #dicasdecompra #comprainteligente #comparativo #tecnologia #casa"
+  }
+ },
+ "status": {
+  "instagram": "pendente",
+  "facebook": "pendente",
+  "pinterest": "pendente"
+ },
+ "publicacoes": {}
+}

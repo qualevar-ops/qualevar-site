@@ -1,0 +1,131 @@
+{
+ "id": "fones-de-ouvido",
+ "nome": "Fones de ouvido",
+ "nome_singular": "fone de ouvido",
+ "descricao": "Fones de ouvido à venda no Brasil, com as características da ficha oficial do fabricante.",
+ "atributos": [
+  {
+   "id": "marca",
+   "label": "Marca",
+   "tipo": "texto",
+   "obrigatorio": true,
+   "origem": "fabricante"
+  },
+  {
+   "id": "modelo_ui",
+   "label": "Modelo",
+   "tipo": "texto",
+   "obrigatorio": true,
+   "origem": "fabricante"
+  },
+  {
+   "id": "formato_br",
+   "label": "Formato",
+   "tipo": "texto",
+   "obrigatorio_para_recomendar": true,
+   "origem": "fabricante"
+  },
+  {
+   "id": "sem_fio",
+   "label": "Sem fio",
+   "tipo": "texto",
+   "obrigatorio_para_recomendar": true,
+   "origem": "fabricante"
+  },
+  {
+   "id": "anc",
+   "label": "Cancelamento de ruído ativo",
+   "tipo": "texto",
+   "origem": "fabricante"
+  },
+  {
+   "id": "bateria_h",
+   "label": "Bateria",
+   "tipo": "numero",
+   "unidade": "horas",
+   "origem": "fabricante"
+  },
+  {
+   "id": "estojo_h",
+   "label": "Bateria com estojo",
+   "tipo": "numero",
+   "unidade": "horas",
+   "origem": "fabricante"
+  },
+  {
+   "id": "bluetooth",
+   "label": "Bluetooth",
+   "tipo": "texto",
+   "origem": "fabricante"
+  },
+  {
+   "id": "microfone",
+   "label": "Microfone",
+   "tipo": "texto",
+   "origem": "fabricante"
+  },
+  {
+   "id": "ip",
+   "label": "Resistência a água e suor",
+   "tipo": "texto",
+   "origem": "fabricante"
+  }
+ ],
+ "validacoes": [],
+ "variantes": {
+  "chave": [
+   "marca",
+   "modelo_ui"
+  ],
+  "exige_campos": [],
+  "prefixo_modelo_min": 99
+ },
+ "perfil": {
+  "icone": "fone",
+  "titulo": "{marca} {nome_fabricante}",
+  "grupo": {
+   "campos": [
+    "formato_br"
+   ]
+  },
+  "metrica": {
+   "campo": "adequacao",
+   "ordem": "desc",
+   "rotulo": "Indicação",
+   "unidade": "",
+   "explicacao": "adequação ao uso do dia a dia"
+  },
+  "desempate": [],
+  "consumo_kwh_ano": null,
+  "resumo": [
+   "formato_br"
+  ],
+  "perguntas": [],
+  "termo_loja": "fone de ouvido {marca} {modelo}"
+ },
+ "fontes": [
+  {
+   "id": "open-icecat",
+   "nome": "Fichas oficiais dos fabricantes (Open Icecat), casadas pelo EAN dos modelos vendidos por lojas parceiras no Brasil",
+   "url": "https://icecat.biz",
+   "versao": "",
+   "data_referencia": "",
+   "coletado_em": "",
+   "metodo": "extração determinística da ficha técnica fornecida pelo fabricante ao Open Icecat (scripts/icecat.py)"
+  }
+ ],
+ "afiliados": [
+  "amazon",
+  "mercadolivre",
+  "magalu"
+ ],
+ "quality_gate": {
+  "min_produtos_recomendaveis": 40,
+  "min_marcas": 5,
+  "exige_verificacao_deterministica": true,
+  "max_idade_fonte_dias": 120,
+  "max_inconsistencias_pct": 5,
+  "min_completude_pct": 60,
+  "nota_min_marcas": "17/12/2026: 5 marcas porque o feed da loja parceira (KaBuM) concentra as marcas com ficha oficial no Open Icecat; a exigência de dados (ficha do fabricante casada por EAN) não mudou."
+ }
+}

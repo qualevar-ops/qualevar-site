@@ -1,0 +1,38 @@
+name: vigia
+# Confere a cada 6 horas se as rotinas automáticas estão rodando; se alguma parar, abre um alerta (issue) e falha.
+on:
+  schedule:
+    - cron: "37 */6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+  actions: read
+jobs:
+  vigia:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Conferir rotinas, dados e site
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/vigia.mjs
+      - name: Gravar relatório de saúde
+        run: |
+          git config user.name "qualevar-bot"
+          git config user.email "qualevar-bot@users.noreply.github.com"
+          git add ops/saude.md
+          git diff --cached --quiet || (git commit -m "Saúde das automações [CF-Pages-Skip]" && git pull --rebase && git push)
+      - name: Alerta
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ -s ops/saude-alerta.txt ]; then
+            n=$(gh issue list --state open --label automacao-parada --json number -q '.[0].number')
+            gh label create automacao-parada --color B60205 2>/dev/null || true
+            if [ -n "$n" ]; then gh issue comment "$n" --body-file ops/saude-alerta.txt; else gh issue create --title "Automação parada" --label automacao-parada --body-file ops/saude-alerta.txt; fi
+            exit 1
+          fi

@@ -1,0 +1,10 @@
+{
+ "fotos": "src/marketing/fotos.json (Pexels)",
+ "produtos": "https://qualevar.com.br/assets/dados",
+ "escolhas": {
+  "oled": "Samsung QN55S85FAGXZD",
+  "mini": "Samsung QN55QN85DBGXZD",
+  "game": "Samsung MRN55R85HAGXZD"
+ },
+ "voz": "Piper pt_BR-faber-medium (MIT; dados CC0)"
+}

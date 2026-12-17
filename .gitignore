@@ -1,0 +1,8 @@
+node_modules/
+build/
+site/assets/catalog.js
+site/assets/lib.js
+site/sitemap.xml
+site/robots.txt
+site/ar-condicionado/
+content/pinterest/*.png

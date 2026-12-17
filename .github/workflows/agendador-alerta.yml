@@ -1,0 +1,19 @@
+name: agendador-alerta
+# Recebe alertas do agendador externo (Cloudflare Worker) e abre um issue. O Worker só tem permissão de
+# disparar workflows; quem escreve o issue é este workflow, com o token interno do GitHub.
+on:
+  workflow_dispatch:
+    inputs:
+      mensagem: {description: 'texto do alerta', required: true, type: string}
+permissions: {issues: write}
+jobs:
+  alerta:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          MSG: ${{ inputs.mensagem }}
+        run: |
+          t="Agendador: $(echo "$MSG" | cut -c1-70)"
+          if gh issue list -R "$GITHUB_REPOSITORY" --state open --search "in:title \"$(echo "$MSG" | cut -c1-40)\"" --json number --jq '.[0].number' | grep -q .; then exit 0; fi
+          gh issue create -R "$GITHUB_REPOSITORY" --title "$t" --body "$MSG"

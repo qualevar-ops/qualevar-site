@@ -1,0 +1,131 @@
+{
+  "id": "robos-aspiradores",
+  "nome": "Robôs aspiradores",
+  "nome_singular": "robô aspirador",
+  "descricao": "Robôs aspiradores à venda no Brasil, com as características da ficha oficial do fabricante.",
+  "atributos": [
+    {
+      "id": "marca",
+      "label": "Marca",
+      "tipo": "texto",
+      "obrigatorio": true,
+      "origem": "fabricante"
+    },
+    {
+      "id": "modelo_ui",
+      "label": "Modelo",
+      "tipo": "texto",
+      "obrigatorio": true,
+      "origem": "fabricante"
+    },
+    {
+      "id": "funcao_br",
+      "label": "Função",
+      "tipo": "texto",
+      "obrigatorio_para_recomendar": true,
+      "origem": "fabricante"
+    },
+    {
+      "id": "succao_pa",
+      "label": "Sucção",
+      "tipo": "numero",
+      "unidade": "Pa",
+      "origem": "fabricante"
+    },
+    {
+      "id": "autonomia_min",
+      "label": "Autonomia",
+      "tipo": "numero",
+      "unidade": "min",
+      "obrigatorio_para_recomendar": true,
+      "origem": "fabricante"
+    },
+    {
+      "id": "navegacao",
+      "label": "Navegação",
+      "tipo": "texto",
+      "origem": "fabricante"
+    },
+    {
+      "id": "esfrega",
+      "label": "Passa pano",
+      "tipo": "texto",
+      "origem": "fabricante"
+    },
+    {
+      "id": "auto_esvazia",
+      "label": "Base que esvazia sozinha",
+      "tipo": "texto",
+      "origem": "fabricante"
+    },
+    {
+      "id": "app",
+      "label": "Controle pelo celular",
+      "tipo": "texto",
+      "origem": "fabricante"
+    },
+    {
+      "id": "deposito_l",
+      "label": "Depósito de pó",
+      "tipo": "numero",
+      "unidade": "L",
+      "origem": "fabricante"
+    }
+  ],
+  "validacoes": [],
+  "variantes": {
+    "chave": [
+      "marca",
+      "modelo_ui"
+    ],
+    "exige_campos": [],
+    "prefixo_modelo_min": 99
+  },
+  "perfil": {
+    "icone": "robo",
+    "titulo": "{marca} {nome_fabricante}",
+    "grupo": {
+      "campos": [
+        "funcao_br"
+      ]
+    },
+    "metrica": {
+      "campo": "adequacao",
+      "ordem": "desc",
+      "rotulo": "Indicação",
+      "unidade": "",
+      "explicacao": "adequação ao uso do dia a dia"
+    },
+    "desempate": [],
+    "consumo_kwh_ano": null,
+    "resumo": [
+      "funcao_br"
+    ],
+    "perguntas": [],
+    "termo_loja": "robô aspirador {marca} {modelo}"
+  },
+  "fontes": [
+    {
+      "id": "open-icecat",
+      "nome": "Fichas oficiais dos fabricantes (Open Icecat), modelos com mercado Brasil",
+      "url": "https://icecat.biz",
+      "versao": "",
+      "data_referencia": "",
+      "coletado_em": "",
+      "metodo": "extração determinística da ficha técnica fornecida pelo fabricante ao Open Icecat (scripts/icecat.py)"
+    }
+  ],
+  "afiliados": [
+    "amazon",
+    "mercadolivre",
+    "magalu"
+  ],
+  "quality_gate": {
+    "min_produtos_recomendaveis": 40,
+    "min_marcas": 8,
+    "exige_verificacao_deterministica": true,
+    "max_idade_fonte_dias": 120,
+    "max_inconsistencias_pct": 5,
+    "min_completude_pct": 60
+  }
+}

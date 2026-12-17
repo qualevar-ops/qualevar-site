@@ -1,0 +1,2887 @@
+{
+"fonte": "Anatel, produtos homologados (dados abertos)",
+"url": "https://www.anatel.gov.br/dadosabertos/paineis_de_dados/certificacao_de_produtos/produtos_certificados.zip",
+"coletado_em": "2026-12-10",
+"registros": [
+{
+"fabricante": "Shenzhen Ajazz Tongchuang Electronic Technology Co",
+"modelo": "AJ139 V2 APEX",
+"nome_comercial": ", , , , , , ,",
+"homologacao": "019962517666",
+"data": "14/04/2025",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen DO Intelligent Technology Co., Ltd",
+"modelo": "TWGOAF/T8T",
+"nome_comercial": "Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go",
+"homologacao": "060092210771",
+"data": "12/12/2024",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen DO Intelligent Technology Co., Ltd",
+"modelo": "TWGOAG/T8N",
+"nome_comercial": "Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go",
+"homologacao": "060092210771",
+"data": "12/12/2024",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen DO Intelligent Technology Co., Ltd",
+"modelo": "TWGOAD/8R",
+"nome_comercial": "Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go",
+"homologacao": "060092210771",
+"data": "12/12/2024",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Guangdong COROS Sports Technology Joint Stock Company",
+"modelo": "B19",
+"nome_comercial": "APEX 2 Pro, APEX 2, VERTIX 2",
+"homologacao": "147162113664",
+"data": "16/06/2023",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Guangdong COROS Sports Technology Joint Stock Company",
+"modelo": "W521",
+"nome_comercial": "APEX 2 Pro, APEX 2, VERTIX 2",
+"homologacao": "147162113664",
+"data": "16/06/2023",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Guangdong COROS Sports Technology Joint Stock Company",
+"modelo": "W522",
+"nome_comercial": "APEX 2 Pro, APEX 2, VERTIX 2",
+"homologacao": "147162113664",
+"data": "16/06/2023",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen COLMI Technology Co. Ltd.",
+"modelo": "KBSAC000",
+"nome_comercial": "KABUM! SMART SMARTWATCH 500",
+"homologacao": "158312114367",
+"data": "13/04/2022",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "GARMIN INTERNATIONAL INC.",
+"modelo": "VENU SQ 2 MUSIC",
+"nome_comercial": ",",
+"homologacao": "086872103330",
+"data": "14/07/2023",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Zhilian Shengya Electronic Technology Co.",
+"modelo": "WATCH 8 PRO",
+"nome_comercial": ", , , ,",
+"homologacao": "040342615739",
+"data": "13/05/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Fossil Group, Inc.",
+"modelo": "DW14F1",
+"nome_comercial": "Gen 6 Hybrid Smartwatch Machine, Gen 6 Hybrid Smartwatch Stella, Neutra Hybrid Smartwatch HR, Carlie Hybrid Smartwatch HR",
+"homologacao": "049892208724",
+"data": "18/08/2022",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Fossil Group, Inc.",
+"modelo": "DW15F1",
+"nome_comercial": "Gen 6 Hybrid Smartwatch Machine, Gen 6 Hybrid Smartwatch Stella, Neutra Hybrid Smartwatch HR, Carlie Hybrid Smartwatch HR",
+"homologacao": "049892208724",
+"data": "18/08/2022",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Fossil Group, Inc.",
+"modelo": "DW14F2",
+"nome_comercial": "Gen 6 Hybrid Smartwatch Machine, Gen 6 Hybrid Smartwatch Stella, Neutra Hybrid Smartwatch HR, Carlie Hybrid Smartwatch HR",
+"homologacao": "049892208724",
+"data": "18/08/2022",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Fossil Group, Inc.",
+"modelo": "DW15F2",
+"nome_comercial": "Gen 6 Hybrid Smartwatch Machine, Gen 6 Hybrid Smartwatch Stella, Neutra Hybrid Smartwatch HR, Carlie Hybrid Smartwatch HR",
+"homologacao": "049892208724",
+"data": "18/08/2022",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "GARMIN INTERNATIONAL INC.",
+"modelo": "VENU SQ 2",
+"nome_comercial": null,
+"homologacao": "131192203330",
+"data": "29/09/2022",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Zhendingyun Intelligent Technology (Shenzhen) Co.,",
+"modelo": "LH726",
+"nome_comercial": "WATCH 7 PRO, SMART BIG Z53, FPRO",
+"homologacao": "144772214072",
+"data": "25/10/2022",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Zhendingyun Intelligent Technology (Shenzhen) Co.,",
+"modelo": "AP-09",
+"nome_comercial": "MIBRO GS, MIBRO LITE2, ULTRA PRO, MA06, RUN 2, W8P, WATCH 8 PRO, RUN6, GT3 MINI, HW28, HW3 MAX, HW3 MINI, HW3 PRO, MIBRO A1, MIBRO X1, RT, RT2, FTR-A, FTR-4, MIBRO GS, MIBRO LITE2, ULTRA PRO, MA06, RUN 2, W8P, WATCH 8 PRO, RUN6, GT4 mini, GX 2, DW, ULTRA 3 Pro, ULTRA Pro mini, RUN 8, WATCH GT4 MAX, MA08, Watch 5 Pro, AMAX 3 ULTRA, HW3 ULTRAMAX, R23, MIBRO A2, MIBRO GS PRO, MIBRO GS ACTIVE",
+"homologacao": "149962214072",
+"data": "12/07/2024",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Polar Electro Oy",
+"modelo": "6F",
+"nome_comercial": "POLAR LOOP",
+"homologacao": "045622503667",
+"data": "07/10/2025",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "Mi5",
+"nome_comercial": "Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch",
+"homologacao": "210502214637",
+"data": "22/06/2023",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "Mi6",
+"nome_comercial": "Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch",
+"homologacao": "210502214637",
+"data": "22/06/2023",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "XMWTCL02",
+"nome_comercial": "Mi Watch",
+"homologacao": "174102009185",
+"data": "16/01/2023",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Shengye Technology Co., Ltd",
+"modelo": "Smartwatch T900 Pro Max",
+"nome_comercial": "Smartwatch T900 Pro Max",
+"homologacao": "005112313015",
+"data": "05/07/2023",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "GARMIN INTERNATIONAL INC.",
+"modelo": "Instinct Crossover",
+"nome_comercial": null,
+"homologacao": "022002301493",
+"data": "01/02/2023",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Smart linktech Co., Ltd",
+"modelo": "WATCH 8 PRO",
+"nome_comercial": ", , , , , , , , , , , , , , , , , , , , , , , , , , , ,",
+"homologacao": "024282314497",
+"data": "20/08/2024",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "GARMIN INTERNATIONAL INC.",
+"modelo": "ENDURO",
+"nome_comercial": null,
+"homologacao": "038032103330",
+"data": "04/05/2023",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Smart Care Technology Limited",
+"modelo": "Smartwatch GT Plus",
+"nome_comercial": "Smartwatch GT Plus",
+"homologacao": "039592310165",
+"data": "01/03/2023",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Progress Technology (Shenzhen) Co.,Ltd",
+"modelo": "HZ-GT5D",
+"nome_comercial": "My Watch S Echo",
+"homologacao": "048562315502",
+"data": "15/03/2023",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Dibet Technology Co., Ltd.",
+"modelo": "Smartwatch T500",
+"nome_comercial": "I 9.0",
+"homologacao": "056712313969",
+"data": "24/04/2023",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "GARMIN INTERNATIONAL INC.",
+"modelo": "FORERUNNER 745",
+"nome_comercial": null,
+"homologacao": "037782103330",
+"data": "24/05/2023",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "GARMIN INTERNATIONAL INC.",
+"modelo": "VENU 2S",
+"nome_comercial": ",",
+"homologacao": "034992103330",
+"data": "09/05/2023",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "GARMIN INTERNATIONAL INC.",
+"modelo": "VENU 2",
+"nome_comercial": ",",
+"homologacao": "034992103330",
+"data": "09/05/2023",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Anhui Huami Information Technology Co., Ltd",
+"modelo": "A2296",
+"nome_comercial": "Smart Watch",
+"homologacao": "096402307820",
+"data": "23/05/2023",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "M2235W1",
+"nome_comercial": "Redmi Watch 3 Active",
+"homologacao": "122662309185",
+"data": "09/02/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "SHENZHEN LONGDI ELECTRONIC CO., LTD.",
+"modelo": "Watch 7",
+"nome_comercial": "Watch Ultra, UltraMax, Bip 3, Bip 3 pro, GTS 4 mini, Pop2, X8+Ultra , X8 Ultra, N8 Ultra Max, Bw8 Ultra, S8 Ultra mini, S8 pro Max, S8 Ultra pro Max, P8 Ultra , S9 Ultra Pro Max",
+"homologacao": "126592314286",
+"data": "11/07/2023",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "SHENZHEN LONGDI ELECTRONIC CO., LTD.",
+"modelo": "Watch 6",
+"nome_comercial": "Watch Ultra, UltraMax, Bip 3, Bip 3 pro, GTS 4 mini, Pop2, X8+Ultra , X8 Ultra, N8 Ultra Max, Bw8 Ultra, S8 Ultra mini, S8 pro Max, S8 Ultra pro Max, P8 Ultra , S9 Ultra Pro Max",
+"homologacao": "126592314286",
+"data": "11/07/2023",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "SHENZHEN LONGDI ELECTRONIC CO., LTD.",
+"modelo": "HW12",
+"nome_comercial": "Watch Ultra, UltraMax, Bip 3, Bip 3 pro, GTS 4 mini, Pop2, X8+Ultra , X8 Ultra, N8 Ultra Max, Bw8 Ultra, S8 Ultra mini, S8 pro Max, S8 Ultra pro Max, P8 Ultra , S9 Ultra Pro Max",
+"homologacao": "126592314286",
+"data": "11/07/2023",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "GARMIN INTERNATIONAL INC.",
+"modelo": "VENU 3",
+"nome_comercial": null,
+"homologacao": "138612303330",
+"data": "07/08/2023",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "SHENZHEN NJY TECHNOLOGY CO., LTD",
+"modelo": "JX-1",
+"nome_comercial": "ULTRA 9, ULTRA 9 PLUS, ULTRA MINI, WATCH 9, WATCH ULTRA W68+, WATCH ULTRA W69",
+"homologacao": "141382315300",
+"data": "25/09/2023",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Huizhou Shengdongshi Electronics Co., Ltd.",
+"modelo": "AI WATCH 11",
+"nome_comercial": ", , , , , , , , , , ,",
+"homologacao": "060262613889",
+"data": "18/08/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Smart linktech Co., Ltd",
+"modelo": "WATCH X PRO",
+"nome_comercial": ", , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , ,",
+"homologacao": "061982314497",
+"data": "18/07/2024",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Huizhou Shengdongshi Electronics Co., Ltd.",
+"modelo": "WATCH 5",
+"nome_comercial": null,
+"homologacao": "193442313889",
+"data": "06/10/2023",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Zhixintongchuang Technology Co., Ltd",
+"modelo": "HZ-82",
+"nome_comercial": ", MY WATCH SPORT PRO",
+"homologacao": "068912416905",
+"data": "02/10/2024",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Zhixintongchuang Technology Co., Ltd",
+"modelo": "HZ-86",
+"nome_comercial": ", MY WATCH SPORT PRO",
+"homologacao": "068902416905",
+"data": "02/10/2024",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "SHENZHEN LINWEAR INNOVATION TECHNOLOGY CO., LTD.",
+"modelo": "LVW-30",
+"nome_comercial": "Smartwatch Level LVW-10, Smartwatch Level LVW-30",
+"homologacao": "226682316360",
+"data": "04/01/2024",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "SHENZHEN LINWEAR INNOVATION TECHNOLOGY CO., LTD.",
+"modelo": "LVW-10",
+"nome_comercial": "Smartwatch Level LVW-10, Smartwatch Level LVW-30",
+"homologacao": "226682316360",
+"data": "04/01/2024",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "M2315W1",
+"nome_comercial": "Redmi Watch 4",
+"homologacao": "237952314550",
+"data": "01/02/2024",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "SHENZHEN NJY TECHNOLOGY CO., LTD",
+"modelo": "Watch Ultra Pro",
+"nome_comercial": ",",
+"homologacao": "090162415300",
+"data": "13/12/2024",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "GARMIN INTERNATIONAL INC.",
+"modelo": "Forerunner 255s",
+"nome_comercial": null,
+"homologacao": "102032203330",
+"data": "17/04/2024",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "GARMIN INTERNATIONAL INC.",
+"modelo": "Forerunner 255s Music",
+"nome_comercial": null,
+"homologacao": "090702203330",
+"data": "24/04/2024",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "GARMIN INTERNATIONAL INC.",
+"modelo": "Forerunner 255",
+"nome_comercial": null,
+"homologacao": "102022203330",
+"data": "17/04/2024",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "CARDIACSENSE LTD",
+"modelo": "CardiacSense Watch 3",
+"nome_comercial": "CS Watch 3",
+"homologacao": "059512416788",
+"data": "28/05/2024",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Huizhou Shengdongshi Electronics Co., Ltd.",
+"modelo": "KA-9951",
+"nome_comercial": "KA-9951, SY-9951, KA-9953, SY-9953, KA-9955, SY-9955, KA-9957, SY-9957, KA-9958, SY-9958, KA-9966, SY-9966, KA-9967, SY-9967, KA-9970, SY-9970, KA-9973, SY-9973, KA-9977, SY-9977, KA-9980, SY-9980, KA-9986, SY-9986, KA-9991, SY-9991, KA-9992, SY-9992, KA-9993, SY-9993, KA-9995, SY-9995, KA-9951, SY-9951, KA-9955, SY-9955, KA-9961, SY-9961, KA-9962, SY-9962, KA-5958, T20, W89, WATCH9, HY-S9, GL08, GS8 MINI, HW9 PRO MAX, HW68 MINI, M8 PRO MAX, S9 PRO, W29 MAX, W29 PRO, W59 MINI, W59, WATCH 9 MAX, CS9 PRO",
+"homologacao": "062382413889",
+"data": "13/05/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "SHENZHEN NJY TECHNOLOGY CO., LTD",
+"modelo": "KA-9965",
+"nome_comercial": "KA-9965, KA-9968, KA-9969, KA-9971, KA-9976, KA-9983, AMAX 3MAX, GS WATCH 4, GS WATCH 4 PRO, GT3 PRO, HW28, RUN2, SY-9965, SY-9968, SY-9969, SY-9971, SY-9983, SY-9976",
+"homologacao": "062552415300",
+"data": "09/10/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Progress Technology (Shenzhen) Co.,Ltd",
+"modelo": "HZ-02 C PRO",
+"nome_comercial": "MY WATCH J PRO, MY WATCH C PRO",
+"homologacao": "037172415502",
+"data": "03/04/2024",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "CE Brands International Inc.",
+"modelo": "MOSWZ 120",
+"nome_comercial": "Moto Watch 120, REEBOK PULSE, REEBOK ICON",
+"homologacao": "069952416956",
+"data": "02/09/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "CE Brands International Inc.",
+"modelo": "RPUS1",
+"nome_comercial": "Moto Watch 120, REEBOK PULSE, REEBOK ICON",
+"homologacao": "069952416956",
+"data": "02/09/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "CE Brands International Inc.",
+"modelo": "RICS1",
+"nome_comercial": "Moto Watch 120, REEBOK PULSE, REEBOK ICON",
+"homologacao": "069952416956",
+"data": "02/09/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMW 2401",
+"nome_comercial": "Watch S2",
+"homologacao": "074992413366",
+"data": "02/08/2024",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Smart linktech Co., Ltd",
+"modelo": "WATCH 9",
+"nome_comercial": ", , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , ,",
+"homologacao": "061982314497",
+"data": "18/07/2024",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Hongtengda Technology Co., Ltd.",
+"modelo": "K9 Ultra 2",
+"nome_comercial": "Smartwatch, elógio Inteligente",
+"homologacao": "098782417270",
+"data": "13/12/2024",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Zhendingyun Intelligent Technology (Shenzhen) Co.,",
+"modelo": "HZ-ZL34",
+"nome_comercial": "MY WATCH I SLIM, MY WATCH PRO",
+"homologacao": "137132214072",
+"data": "10/01/2025",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Zhendingyun Intelligent Technology (Shenzhen) Co.,",
+"modelo": "HZ-Z15",
+"nome_comercial": "MY WATCH I SLIM, MY WATCH PRO",
+"homologacao": "137132214072",
+"data": "10/01/2025",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "INFINIX MOBILITY LIMITED",
+"modelo": "XW3",
+"nome_comercial": "Infinix Watch S5",
+"homologacao": "108102415156",
+"data": "31/01/2025",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Guangdong COROS Sports Technology Joint Stock Company",
+"modelo": "W332",
+"nome_comercial": "COROS PACE Pro",
+"homologacao": "108252413664",
+"data": "08/01/2025",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Dongguan Liesheng Electronic Co., Ltd.",
+"modelo": "HF010",
+"nome_comercial": "HAYLOU Watch S6",
+"homologacao": "002012513388",
+"data": "28/01/2025",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "NJY Science & Technology CO., LTD",
+"modelo": "SK7 PLUS",
+"nome_comercial": "Fênix, Brave, Thunder, Life, Royals, Órion, GPS M9, GT 5 Mini, WATCH ULTRA 2",
+"homologacao": "020972512202",
+"data": "11/08/2025",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Nakinmi Tecnologia Inteligente Co., Ltd",
+"modelo": "SMARTWATCH ACIUM B1",
+"nome_comercial": "ACIUM MOV B1",
+"homologacao": "196232316217",
+"data": "25/10/2023",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Zhendingyun Intelligent Technology (Shenzhen) Co.,",
+"modelo": "XPAW016",
+"nome_comercial": "MIBRO LITE3 PRO, MIBRO GS PRO, MIBRO GS PRO 2, MIBRO GS ACTIVE, MIBRO GS ACTIVE2, MIBRO A3, MIBRO LITE3, MIBRO WATCH GT, MIBRO WATCH GS EXPLORER, MIBRO GS EXPLORER S",
+"homologacao": "046232517961",
+"data": "27/08/2025",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Zhendingyun Intelligent Technology (Shenzhen) Co.,",
+"modelo": "XPAW024",
+"nome_comercial": "MIBRO LITE3 PRO, MIBRO GS PRO, MIBRO GS PRO 2, MIBRO GS ACTIVE, MIBRO GS ACTIVE2, MIBRO A3, MIBRO LITE3, MIBRO WATCH GT, MIBRO WATCH GS EXPLORER, MIBRO GS EXPLORER S",
+"homologacao": "046232517961",
+"data": "27/08/2025",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Zhendingyun Intelligent Technology (Shenzhen) Co.,",
+"modelo": "XPAW022",
+"nome_comercial": "MIBRO LITE3 PRO, MIBRO GS PRO, MIBRO GS PRO 2, MIBRO GS ACTIVE, MIBRO GS ACTIVE2, MIBRO A3, MIBRO LITE3, MIBRO WATCH GT, MIBRO WATCH GS EXPLORER, MIBRO GS EXPLORER S",
+"homologacao": "046232517961",
+"data": "27/08/2025",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Zhendingyun Intelligent Technology (Shenzhen) Co.,",
+"modelo": "XPAW020",
+"nome_comercial": "MIBRO LITE3 PRO, MIBRO GS PRO, MIBRO GS PRO 2, MIBRO GS ACTIVE, MIBRO GS ACTIVE2, MIBRO A3, MIBRO LITE3, MIBRO WATCH GT, MIBRO WATCH GS EXPLORER, MIBRO GS EXPLORER S",
+"homologacao": "046232517961",
+"data": "27/08/2025",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Zhendingyun Intelligent Technology (Shenzhen) Co.,",
+"modelo": "XPAW026",
+"nome_comercial": "MIBRO LITE3 PRO, MIBRO GS PRO, MIBRO GS PRO 2, MIBRO GS ACTIVE, MIBRO GS ACTIVE2, MIBRO A3, MIBRO LITE3, MIBRO WATCH GT, MIBRO WATCH GS EXPLORER, MIBRO GS EXPLORER S",
+"homologacao": "046232517961",
+"data": "27/08/2025",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Zhendingyun Intelligent Technology (Shenzhen) Co.,",
+"modelo": "XPAW017",
+"nome_comercial": "MIBRO LITE3 PRO, MIBRO GS PRO, MIBRO GS PRO 2, MIBRO GS ACTIVE, MIBRO GS ACTIVE2, MIBRO A3, MIBRO LITE3, MIBRO WATCH GT, MIBRO WATCH GS EXPLORER, MIBRO GS EXPLORER S",
+"homologacao": "046232517961",
+"data": "27/08/2025",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Zhendingyun Intelligent Technology (Shenzhen) Co.,",
+"modelo": "AW1022",
+"nome_comercial": "MIBRO LITE3 PRO, MIBRO GS PRO, MIBRO GS PRO 2, MIBRO GS ACTIVE, MIBRO GS ACTIVE2, MIBRO A3, MIBRO LITE3, MIBRO WATCH GT, MIBRO WATCH GS EXPLORER, MIBRO GS EXPLORER S",
+"homologacao": "046232517961",
+"data": "27/08/2025",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Zhendingyun Intelligent Technology (Shenzhen) Co.,",
+"modelo": "XPAW019",
+"nome_comercial": "MIBRO LITE3 PRO, MIBRO GS PRO, MIBRO GS PRO 2, MIBRO GS ACTIVE, MIBRO GS ACTIVE2, MIBRO A3, MIBRO LITE3, MIBRO WATCH GT, MIBRO WATCH GS EXPLORER, MIBRO GS EXPLORER S",
+"homologacao": "046232517961",
+"data": "27/08/2025",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Zhendingyun Intelligent Technology (Shenzhen) Co.,",
+"modelo": "XPAW013",
+"nome_comercial": "MIBRO LITE3 PRO, MIBRO GS PRO, MIBRO GS PRO 2, MIBRO GS ACTIVE, MIBRO GS ACTIVE2, MIBRO A3, MIBRO LITE3, MIBRO WATCH GT, MIBRO WATCH GS EXPLORER, MIBRO GS EXPLORER S",
+"homologacao": "046232517961",
+"data": "27/08/2025",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Zhendingyun Intelligent Technology (Shenzhen) Co.,",
+"modelo": "XPAW025",
+"nome_comercial": "MIBRO LITE3 PRO, MIBRO GS PRO, MIBRO GS PRO 2, MIBRO GS ACTIVE, MIBRO GS ACTIVE2, MIBRO A3, MIBRO LITE3, MIBRO WATCH GT, MIBRO WATCH GS EXPLORER, MIBRO GS EXPLORER S",
+"homologacao": "046232517961",
+"data": "27/08/2025",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "GARMIN INTERNATIONAL INC.",
+"modelo": "A04916",
+"nome_comercial": "D2 AIR X15 45MM, VENU 4 45MM",
+"homologacao": "050512503330",
+"data": "05/09/2025",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "GARMIN INTERNATIONAL INC.",
+"modelo": "FORERUNNER 265",
+"nome_comercial": ",",
+"homologacao": "095312303330",
+"data": "15/09/2025",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "GARMIN INTERNATIONAL INC.",
+"modelo": "FORERUNNER 265S",
+"nome_comercial": ",",
+"homologacao": "095312303330",
+"data": "15/09/2025",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "INFINIX MOBILITY LIMITED",
+"modelo": "XW4L",
+"nome_comercial": "SMART WATCH",
+"homologacao": "081292515156",
+"data": "29/12/2025",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "SHENZHEN NJY TECHNOLOGY CO., LTD",
+"modelo": "Watch 10",
+"nome_comercial": "Watch Ultra, Watch Ultra, Watch Ultra, Watch Ultra",
+"homologacao": "010912615300",
+"data": "23/02/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "SHENZHEN NJY TECHNOLOGY CO., LTD",
+"modelo": "Watch Ultra",
+"nome_comercial": "Watch Ultra, Watch Ultra, Watch Ultra, Watch Ultra",
+"homologacao": "010912615300",
+"data": "23/02/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "SHENZHEN NJY TECHNOLOGY CO., LTD",
+"modelo": "Watch Ultra 2",
+"nome_comercial": "Watch Ultra, Watch Ultra, Watch Ultra, Watch Ultra",
+"homologacao": "010912615300",
+"data": "23/02/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "SHENZHEN NJY TECHNOLOGY CO., LTD",
+"modelo": "Watch 9",
+"nome_comercial": "Watch Ultra, Watch Ultra, Watch Ultra, Watch Ultra",
+"homologacao": "010912615300",
+"data": "23/02/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "GRUPO MULTILASER S.A.",
+"modelo": "WR208",
+"nome_comercial": "SMARTWATCH G2R",
+"homologacao": "199732306569",
+"data": "23/03/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Primo Tech Industrial Limited",
+"modelo": "PAW-109",
+"nome_comercial": "PACE",
+"homologacao": "028502618859",
+"data": "16/04/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Hongtengda Technology Co., Ltd.",
+"modelo": "K10 Ultra Mini",
+"nome_comercial": "Smartwatch,  Relógio Inteligente, Smartwatch,  Relógio Inteligente",
+"homologacao": "098772417270",
+"data": "16/01/2025",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Hongtengda Technology Co., Ltd.",
+"modelo": "K10 Mini",
+"nome_comercial": "Smartwatch,  Relógio Inteligente, Smartwatch,  Relógio Inteligente",
+"homologacao": "098772417270",
+"data": "16/01/2025",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "LAUNCH TECH CO., LTD.",
+"modelo": "X-431 PRO3 APEX",
+"nome_comercial": "AUTO Smart Diagnostic Tool, AUTO Smart Diagnostic Tool, AUTO Smart Diagnostic Tool, AUTO Smart Diagnostic Tool, AUTO Smart Diagnostic Tool, AUTO Smart Diagnostic Tool, AUTO Smart Diagnostic Tool, AUTO Smart Diagnostic Tool, AUTO Smart Diagnostic Tool, AUTO Smart Diagnostic Tool",
+"homologacao": "049032618594",
+"data": "18/06/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Honor Device Co., Ltd",
+"modelo": "WTS-B19",
+"nome_comercial": "Watch X5i",
+"homologacao": "066642615801",
+"data": "05/08/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Zhilian Shengya Electronic Technology Co.",
+"modelo": "GS-14120",
+"nome_comercial": "SMARTWATCH ACTIVE ARMOR",
+"homologacao": "062502615739",
+"data": "02/09/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Honor Device Co., Ltd",
+"modelo": "LWS-WB11",
+"nome_comercial": "Watch 2 Pro",
+"homologacao": "066702615801",
+"data": "05/08/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Anhui Huami Information Technology Co., Ltd",
+"modelo": "A2570",
+"nome_comercial": "Smartwatch",
+"homologacao": "078722607820",
+"data": "09/09/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "SHENZHEN LONGDI ELECTRONIC CO., LTD.",
+"modelo": "WATCH ULTRA",
+"nome_comercial": ",",
+"homologacao": "052252614286",
+"data": "03/07/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "SHENZHEN LONGDI ELECTRONIC CO., LTD.",
+"modelo": "Watch 5",
+"nome_comercial": "X8 Pro, X8 Ultra, X8+ Ultra, S8 Max, Ultra Max, W8, HW8 Ultra, BW8 Ultra, X8 Pro, X8 Ultra, X8+ Ultra, S8 Max, HW8 Ultra, BW8 Ultra",
+"homologacao": "067712314286",
+"data": "05/05/2023",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "GARMIN INTERNATIONAL INC.",
+"modelo": "Forerunner 255 Music",
+"nome_comercial": null,
+"homologacao": "090692203330",
+"data": "17/04/2024",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "SHENZHEN NJY TECHNOLOGY CO., LTD",
+"modelo": "WATCH S13 PRO",
+"nome_comercial": ", , , , , , ,",
+"homologacao": "060232615300",
+"data": "05/08/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "SHENZHEN LONGDI ELECTRONIC CO., LTD.",
+"modelo": "WATCH 11 MAX",
+"nome_comercial": null,
+"homologacao": "068412614286",
+"data": "11/08/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Guangdong COROS Sports Technology Joint Stock Company",
+"modelo": "W541",
+"nome_comercial": "COROS Apex 4 46mm W541",
+"homologacao": "073412513664",
+"data": "11/11/2025",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "SHENZHEN LONGDI ELECTRONIC CO., LTD.",
+"modelo": "W26+ - W34S",
+"nome_comercial": "SMARTWATCH",
+"homologacao": "054892214286",
+"data": "13/05/2022",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Dongguan Liesheng Electronic Co., Ltd.",
+"modelo": "HAYLOU Watch R8",
+"nome_comercial": null,
+"homologacao": "048742413388",
+"data": "28/05/2024",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "SHENZHEN NJY TECHNOLOGY CO., LTD",
+"modelo": "Watch Ultra Pro 2",
+"nome_comercial": ",",
+"homologacao": "090162415300",
+"data": "13/12/2024",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "GARMIN INTERNATIONAL INC.",
+"modelo": "VENU 3S",
+"nome_comercial": null,
+"homologacao": "138862303330",
+"data": "07/08/2023",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "GARMIN INTERNATIONAL INC.",
+"modelo": "Forerunner 245",
+"nome_comercial": ",",
+"homologacao": "063781903330",
+"data": "26/04/2022",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "GARMIN INTERNATIONAL INC.",
+"modelo": "Forerunner 245 Music",
+"nome_comercial": ",",
+"homologacao": "063781903330",
+"data": "26/04/2022",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "DongGuan Hele Electronics Co.,Ltd.",
+"modelo": "WATCH X",
+"nome_comercial": ",",
+"homologacao": "064702503372",
+"data": "01/12/2025",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "DongGuan Hele Electronics Co.,Ltd.",
+"modelo": "WATCH 9",
+"nome_comercial": ",",
+"homologacao": "064702503372",
+"data": "01/12/2025",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Anhui Huami Information Technology Co., Ltd",
+"modelo": "A2294",
+"nome_comercial": "Smart Watch",
+"homologacao": "106432307820",
+"data": "06/06/2023",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "M2101B1",
+"nome_comercial": "Redmi Smart Band Pro",
+"homologacao": "136972109185",
+"data": "15/10/2025",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Mitoto Technology Co., Ltd.",
+"modelo": "Smart Watch WB",
+"nome_comercial": "WB Watch, WB Watch (WBE03900370H / WBE03900255P)",
+"homologacao": "148522215130",
+"data": "11/08/2025",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "SHENZHEN NJY TECHNOLOGY CO., LTD",
+"modelo": "WATCH",
+"nome_comercial": ", ,",
+"homologacao": "016212415300",
+"data": "19/02/2024",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Starmax Technology Co., Ltd",
+"modelo": "GTS7 Pro",
+"nome_comercial": "SM Watch Care Plus, CSM Watch Sync Plus, CSM Watch Pulse Plus",
+"homologacao": "015622618686",
+"data": "15/05/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Hazel Second Factory Technology Co., Ltd",
+"modelo": "HW-N",
+"nome_comercial": "MIBRO T2, WATCH X MINI, ULTRA 3 MINI, W99, W99+, W29 PRO, W59 MINI, U9PLUS, U9 S, W69+, ULTRA3, ULTRA 3 PRO, AMAX 9 ULTRA MAX, AMAX ULTRA, HW9 ULTRAMAX, HW68 ULTRAMINI, HW9 ULTRA 2, HW11 ULTRA 2, HW ULTRA 2, HW10 ULTRA 2, HW68 MINI, HW9 PROMAX, AMAX 9PRO, HW9 PRO 2, HW 10 PRO 2, HW11 PRO 2, WATCH S11, WATCH S10, WATCH S10Pro, WATCH S11 PRO, WATCH S10 MINI, WATCH 11 MINI, WATCH 11X, WATCH 11minipro",
+"homologacao": "051032415274",
+"data": "11/08/2025",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Progress Technology (Shenzhen) Co.,Ltd",
+"modelo": "HZ-SM-77",
+"nome_comercial": "My Watch 2 Pro, HZ-SM-84, My Watch 2 Pro, HZ-SM77",
+"homologacao": "185982315502",
+"data": "06/02/2024",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Progress Technology (Shenzhen) Co.,Ltd",
+"modelo": "HZ-SM84",
+"nome_comercial": "My Watch 2 Pro, HZ-SM-84, My Watch 2 Pro, HZ-SM77",
+"homologacao": "196282315502",
+"data": "11/10/2023",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Smart Care Technology Limited",
+"modelo": "WATCH X MINI",
+"nome_comercial": ", ,",
+"homologacao": "088122410165",
+"data": "14/10/2024",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Smart Care Technology Limited",
+"modelo": "WATCH ULTRA 3 MINI",
+"nome_comercial": ", ,",
+"homologacao": "088122410165",
+"data": "14/10/2024",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Hazel Second Factory Technology Co., Ltd",
+"modelo": "LX8",
+"nome_comercial": "W28P+, W68+, WATCH 8",
+"homologacao": "155632315274",
+"data": "05/09/2023",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "NJY Science & Technology CO., LTD",
+"modelo": "BW25 Ultra Max",
+"nome_comercial": "BW25 Ultra Max, BW15 Ultra Max, MA02, U9 Plus, BW9 Ultra, BW9 Watch 9",
+"homologacao": "243002312202",
+"data": "17/01/2024",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "Mi7",
+"nome_comercial": "Smart watch, Relógio Inteligente",
+"homologacao": "210512214637",
+"data": "30/01/2023",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Smart linktech Co., Ltd",
+"modelo": "WATCH X",
+"nome_comercial": ", , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , ,",
+"homologacao": "061982314497",
+"data": "18/07/2024",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "GARMIN INTERNATIONAL INC.",
+"modelo": "VENU SQ MUSIC",
+"nome_comercial": ",",
+"homologacao": "086872103330",
+"data": "14/07/2023",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Zhilian Shengya Electronic Technology Co.",
+"modelo": "WATCH 8 CLASSIC",
+"nome_comercial": ", , , ,",
+"homologacao": "040342615739",
+"data": "13/05/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Zhilian Shengya Electronic Technology Co.",
+"modelo": "WATCH ULTRA 4",
+"nome_comercial": ", , , ,",
+"homologacao": "040342615739",
+"data": "13/05/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Zhilian Shengya Electronic Technology Co.",
+"modelo": "WATCH ULTRA",
+"nome_comercial": ", , , ,",
+"homologacao": "040342615739",
+"data": "13/05/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Zhilian Shengya Electronic Technology Co.",
+"modelo": "WATCH 8",
+"nome_comercial": ", , , ,",
+"homologacao": "040342615739",
+"data": "13/05/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Nakinmi Tecnologia Inteligente Co., Ltd",
+"modelo": "SMARTWATCH ACIUM Z1 SLIM",
+"nome_comercial": "ACIUM MOV Z1",
+"homologacao": "196222316217",
+"data": "23/10/2023",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Shengye Technology Co., Ltd",
+"modelo": "Watch Ultra",
+"nome_comercial": "Watch T800 Ultra",
+"homologacao": "005192313015",
+"data": "04/07/2023",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Shengye Technology Co., Ltd",
+"modelo": "HW8 Ultra",
+"nome_comercial": "Smartwatch HW8 Ultra",
+"homologacao": "005202313015",
+"data": "04/07/2023",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Shengye Technology Co., Ltd",
+"modelo": "LH726",
+"nome_comercial": "RUN5, MIBRO C3, F23, P80, DT36, B57, U78 (IWO12PRO), P70, F8, W26, W46, W34+, W34, W66 (IWO14), W56 (IWO13), W76 (IW015), U98 (IWO13PLUS), LD5, D20, W26M, T80S, X16, T800, P80PRO, S88, W56M, LS05, HW12, HW13, HW16, HW18, HW19, HW22, HW22PRO, HW33PLUS, HW22PLUS, HW22PROMAX, HW26, HW56PLUS, M26 PLUS, M26 PRO, W26 PRO, W34S, PL6 PRO, X8, X9, WATCH 7, M16, M16 PLUS, M16 MINI, W17, W17 PRO, W27 PRO, W27 MAX, 007, W97, W97 PRO, S8, S8 PRO, S8 MINI, S9, S9 MINI, HW17, HW7 MAX, HW67 PLUS, HW67 MINI, HW67 PRO MAX, HW37 PLUS, HW57 PRO, I7 PRO MAX, W57, W28 PRO, W58,  WATCH 8,, 8 NOTE PRO, GT4, MIBRO C2, MIBRO T1, W68, HW8 ULTRA, W59, WATCH9 PRO, U9, WATCH ULTRA, W69, ULTRA MINI, W69 MINI, W29MAX, WATCH 9, W29PRO, P80, DT36, B57, U78 (iwo12PRO), P70, F8, W26, W46, W34+, W34, W66 (iwo14), W56 (iwo13), W76 (Iw015), u98 (iwo13plus); , LD5, D20, W26M, T80S, X16, T800, P80PRO, S88, W56M, LS05, HW12, HW13, HW16, HW18, HW19, HW22, HW22PRO, HW33PLUS, HW22PLUS, HW22PROMAX, HW26, HW56PLUS, M26 PLUS, M26 PRO, W26 PRO, W34S, PL6 PRO, X8; , X9, WATCH 7, M16, M16 PLUS, M16 MINI, W17, W17 PRO, W27 PRO, W27 MAX, 007, W97, W97 PRO, S8, S8 PRO, S8 MINI, S9, S9 MINI, HW17, HW7 MAX, HW67 PLUS, HW67 MINI, HW67 PRO MAX, HW37 PLUS, HW57 PRO, I7 PRO MAX, W57, W28 PRO, W58, WATCH 8, 8 NOTE PRO, GT4, MIBRO C2, MIBRO T1, W68, HW8 Ultra",
+"homologacao": "037442113015",
+"data": "25/10/2023",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "SHENZHEN NJY TECHNOLOGY CO., LTD",
+"modelo": "WATCH 12 MINI PRO",
+"nome_comercial": ", , , , ,",
+"homologacao": "043222615300",
+"data": "12/06/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "SHENZHEN NJY TECHNOLOGY CO., LTD",
+"modelo": "WATCH 11 MINI",
+"nome_comercial": ", , , , ,",
+"homologacao": "043222615300",
+"data": "12/06/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Xiaojiu Technology Co. Ltd",
+"modelo": "F10",
+"nome_comercial": "Carregador para Relógio–Indução para Galaxy Watch",
+"homologacao": "062902416105",
+"data": "28/05/2024",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "SHENZHEN LINWEAR INNOVATION TECHNOLOGY CO., LTD.",
+"modelo": "LVW 50",
+"nome_comercial": "Smartwatch Level LVW 50",
+"homologacao": "226692316360",
+"data": "19/02/2024",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "SHENZHEN LINWEAR INNOVATION TECHNOLOGY CO., LTD.",
+"modelo": "WATCH S2 PRO",
+"nome_comercial": "TITAN LITE, TITAN PRO, TITAN PRO 2",
+"homologacao": "068522516360",
+"data": "28/10/2025",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "GARMIN INTERNATIONAL INC.",
+"modelo": "Forerunner 45",
+"nome_comercial": ",",
+"homologacao": "060131903330",
+"data": "04/10/2023",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "DongGuan Hele Electronics Co.,Ltd.",
+"modelo": "WATCH ULTRA",
+"nome_comercial": "AJ-L49, AJ-L72, AJ-L56, W69+, AJ-L55, MINI 10 ULTRA",
+"homologacao": "064712503372",
+"data": "03/12/2025",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "DongGuan Hele Electronics Co.,Ltd.",
+"modelo": "WATCH 10 ULTRA PLUS",
+"nome_comercial": "AJ-L49, AJ-L72, AJ-L56, W69+, AJ-L55, MINI 10 ULTRA",
+"homologacao": "064712503372",
+"data": "03/12/2025",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Polar Electro Oy",
+"modelo": "4J",
+"nome_comercial": "Polar Verity Sense",
+"homologacao": "038132103667",
+"data": "05/02/2025",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "GRUPO MULTILASER S.A.",
+"modelo": "WR206",
+"nome_comercial": "SMARTWATCH M2R",
+"homologacao": "199722306569",
+"data": "05/10/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Anhui Huami Information Technology Co., Ltd",
+"modelo": "A2559",
+"nome_comercial": "Smart Watch",
+"homologacao": "024782607820",
+"data": "27/03/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "M2351W1",
+"nome_comercial": "Redmi Watch 5 Active",
+"homologacao": "082482409185",
+"data": "07/10/2024",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "SHENZHEN NJY TECHNOLOGY CO., LTD",
+"modelo": "WATCH S12 PRO",
+"nome_comercial": ", , , , , , ,",
+"homologacao": "060232615300",
+"data": "05/08/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "SHENZHEN NJY TECHNOLOGY CO., LTD",
+"modelo": "WATCH S11 PRO",
+"nome_comercial": ", , , , , , ,",
+"homologacao": "060232615300",
+"data": "05/08/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "SHENZHEN NJY TECHNOLOGY CO., LTD",
+"modelo": "WATCH 11X",
+"nome_comercial": ", , , , , , ,",
+"homologacao": "060232615300",
+"data": "05/08/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "SHENZHEN NJY TECHNOLOGY CO., LTD",
+"modelo": "WATCH S12",
+"nome_comercial": ", , , , , , ,",
+"homologacao": "060232615300",
+"data": "05/08/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "SHENZHEN NJY TECHNOLOGY CO., LTD",
+"modelo": "WATCH S13",
+"nome_comercial": ", , , , , , ,",
+"homologacao": "060232615300",
+"data": "05/08/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "SHENZHEN NJY TECHNOLOGY CO., LTD",
+"modelo": "WATCH S11",
+"nome_comercial": ", , , , , , ,",
+"homologacao": "060232615300",
+"data": "05/08/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen DO Intelligent Technology Co., Ltd",
+"modelo": "BW25 Ultra Max",
+"nome_comercial": "11 GPS, AI WATCH 11, WATCH 11 MINI PRO, WATCH 11 PRO, WATCH 11 S, WATCH 11 X, GS10 mini, MICROWEAR, Horizon, Horizon Titan, Horizon Pro",
+"homologacao": "021062510771",
+"data": "11/08/2025",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Dongguan Liesheng Electronic Co., Ltd.",
+"modelo": "HCS02",
+"nome_comercial": "HAYLOU Watch 3",
+"homologacao": "007462613388",
+"data": "18/03/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "M2225B1",
+"nome_comercial": ", , Redmi Smart Band 2 ,  Xiaomi Smart Band 8 Active",
+"homologacao": "207132209185",
+"data": "15/10/2024",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "M2302B1",
+"nome_comercial": ", , Redmi Smart Band 2 ,  Xiaomi Smart Band 8 Active",
+"homologacao": "207132209185",
+"data": "15/10/2024",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Huizhou Shengdongshi Electronics Co., Ltd.",
+"modelo": "SMARTWATCH 1,44 - MODM-B01 SERIE 1",
+"nome_comercial": ",",
+"homologacao": "187632313889",
+"data": "04/10/2023",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Huizhou Shengdongshi Electronics Co., Ltd.",
+"modelo": "SMARTWATCH 1,44 - MODM-B02 SERIE 2",
+"nome_comercial": ",",
+"homologacao": "187632313889",
+"data": "04/10/2023",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Huizhou Shengdongshi Electronics Co., Ltd.",
+"modelo": "KA-9952",
+"nome_comercial": "KA-9952, KA-9956, KA-9960, KA-9972, KA-9975, KA-9978, KA-9979, KA-9981, KA-9982, KA-9985, KA-9987, KA-9988, KA-9989, KA-9996, KA-9997, KA-9998, KA-9950, KA-9952, KA-9953, KA-9957, KA-9990, KA-5959, L8, ZT04, ZT04 ULTRA2, HW ULTRA 2, HW9 ULTRA MAX, HW68 ULTRA MINI, M8 ULTRA MAX, M9 ULTRA MINI, S8 ULTRA PRO, S9 ULTRA, U9 PLUS ULTRA, U9 ULTRA, W68 ULTRA, W69 MINI, W69 ULTRA, W69+, WATCH 9 ULTRA, X8 ULTRA, CU9 ULTRA, W69, GTS4, H13, HW68 ULTRA, KA-9959, SY-9952, SY-9956, SY-9959, SY-9960, SY-9972, SY-9975, SY-9978, SY-9979, SY-9981, SY-9982, SY-9985, SY-9987, SY-9988, SY-9989, SY-9996, SY-9997, SY-9998, SY-9950, SY-9952, SY-9953, SY-9990, SY-9957",
+"homologacao": "062452413889",
+"data": "02/09/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "SHENZHEN NJY TECHNOLOGY CO., LTD",
+"modelo": "WATCH ULTRA 3 (U3W)",
+"nome_comercial": ", , , , , , , , , , , ,",
+"homologacao": "032802515300",
+"data": "23/06/2025",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen DO Intelligent Technology Co., Ltd",
+"modelo": "TWGOAA/8P",
+"nome_comercial": "Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go",
+"homologacao": "060092210771",
+"data": "12/12/2024",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen DO Intelligent Technology Co., Ltd",
+"modelo": "TWGOAH/T8R",
+"nome_comercial": "Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go",
+"homologacao": "060092210771",
+"data": "12/12/2024",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "S8",
+"nome_comercial": "Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente",
+"homologacao": "037192214637",
+"data": "23/09/2024",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "X8",
+"nome_comercial": "Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente",
+"homologacao": "037192214637",
+"data": "23/09/2024",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "W34S",
+"nome_comercial": "Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente",
+"homologacao": "037192214637",
+"data": "23/09/2024",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "LD5",
+"nome_comercial": "Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente",
+"homologacao": "037192214637",
+"data": "23/09/2024",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "S9",
+"nome_comercial": "Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente",
+"homologacao": "037192214637",
+"data": "23/09/2024",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "S8 PRO",
+"nome_comercial": "Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente",
+"homologacao": "037192214637",
+"data": "23/09/2024",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "HW9 ULTRA MAX",
+"nome_comercial": "Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente",
+"homologacao": "037192214637",
+"data": "23/09/2024",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "HW9 PRO MAX",
+"nome_comercial": "Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente",
+"homologacao": "037192214637",
+"data": "23/09/2024",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "K8",
+"nome_comercial": "Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente",
+"homologacao": "037192214637",
+"data": "23/09/2024",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "K8 MAX",
+"nome_comercial": "Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente",
+"homologacao": "037192214637",
+"data": "23/09/2024",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen DO Intelligent Technology Co., Ltd",
+"modelo": "TWGOAE/T8R",
+"nome_comercial": "Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go",
+"homologacao": "060092210771",
+"data": "12/12/2024",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "K8 PRO",
+"nome_comercial": "Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente",
+"homologacao": "037192214637",
+"data": "23/09/2024",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "K8 PRO MAX",
+"nome_comercial": "Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente",
+"homologacao": "037192214637",
+"data": "23/09/2024",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "K8 ULTRA",
+"nome_comercial": "Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente",
+"homologacao": "037192214637",
+"data": "23/09/2024",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "K8 ULTRA PRO",
+"nome_comercial": "Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente",
+"homologacao": "037192214637",
+"data": "23/09/2024",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "K8 ULTRA PRO MAX",
+"nome_comercial": "Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente",
+"homologacao": "037192214637",
+"data": "23/09/2024",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "K9",
+"nome_comercial": "Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente",
+"homologacao": "037192214637",
+"data": "23/09/2024",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "K9 MAX",
+"nome_comercial": "Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente",
+"homologacao": "037192214637",
+"data": "23/09/2024",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "K9 PRO",
+"nome_comercial": "Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente",
+"homologacao": "037192214637",
+"data": "23/09/2024",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "K9 PRO MAX",
+"nome_comercial": "Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente",
+"homologacao": "037192214637",
+"data": "23/09/2024",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "K9 ULTRA",
+"nome_comercial": "Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente",
+"homologacao": "037192214637",
+"data": "23/09/2024",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "K9 ULTRA PRO",
+"nome_comercial": "Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente",
+"homologacao": "037192214637",
+"data": "23/09/2024",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "K9 ULTRA PRO MAX",
+"nome_comercial": "Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente",
+"homologacao": "037192214637",
+"data": "23/09/2024",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "S9 KHS",
+"nome_comercial": "Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente",
+"homologacao": "037192214637",
+"data": "23/09/2024",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "S9 KHS MAX",
+"nome_comercial": "Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente",
+"homologacao": "037192214637",
+"data": "23/09/2024",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "SHENZHEN NJY TECHNOLOGY CO., LTD",
+"modelo": "WATCH 11 GPS",
+"nome_comercial": ", , , , , , ,",
+"homologacao": "060232615300",
+"data": "05/08/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "S9 KHS PRO",
+"nome_comercial": "Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente",
+"homologacao": "037192214637",
+"data": "23/09/2024",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "S9 KHS PRO MAX",
+"nome_comercial": "Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente",
+"homologacao": "037192214637",
+"data": "23/09/2024",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "S9 KHS ULTRA",
+"nome_comercial": "Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente",
+"homologacao": "037192214637",
+"data": "23/09/2024",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "S9 MAX",
+"nome_comercial": "Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente",
+"homologacao": "037192214637",
+"data": "23/09/2024",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "S9 PRO MAX",
+"nome_comercial": "Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente",
+"homologacao": "037192214637",
+"data": "23/09/2024",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "S9 ULTRA KHS MAX",
+"nome_comercial": "Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente",
+"homologacao": "037192214637",
+"data": "23/09/2024",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "S9 ULTRA PRO MAX",
+"nome_comercial": "Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente",
+"homologacao": "037192214637",
+"data": "23/09/2024",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "S9 ULTRA KHS PRO",
+"nome_comercial": "Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente",
+"homologacao": "037192214637",
+"data": "23/09/2024",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "S9 ULTRA KHS PRO MAX",
+"nome_comercial": "Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente",
+"homologacao": "037192214637",
+"data": "23/09/2024",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "S9 ULTRA MAX",
+"nome_comercial": "Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente",
+"homologacao": "037192214637",
+"data": "23/09/2024",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "S9 ULTRA PRO",
+"nome_comercial": "Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente",
+"homologacao": "037192214637",
+"data": "23/09/2024",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "S28 PRO MAX",
+"nome_comercial": "Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente",
+"homologacao": "037192214637",
+"data": "23/09/2024",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Smart linktech Co., Ltd",
+"modelo": "WATCH ULTRA 3 PRO",
+"nome_comercial": ", , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , ,",
+"homologacao": "061982314497",
+"data": "18/07/2024",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "S28 ULTRA PRO",
+"nome_comercial": "Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente",
+"homologacao": "037192214637",
+"data": "23/09/2024",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "S28 ULTRA PRO GOLD",
+"nome_comercial": "Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente",
+"homologacao": "037192214637",
+"data": "23/09/2024",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "S58 SPORT",
+"nome_comercial": "Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente",
+"homologacao": "037192214637",
+"data": "23/09/2024",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "S58 ULTRA PRO MAX",
+"nome_comercial": "Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente",
+"homologacao": "037192214637",
+"data": "23/09/2024",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "S68 ULTRA PRO MAX",
+"nome_comercial": "Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente",
+"homologacao": "037192214637",
+"data": "23/09/2024",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "S68 ULTRA MAX",
+"nome_comercial": "Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente",
+"homologacao": "037192214637",
+"data": "23/09/2024",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "S68 ULTRA MAX GOLD",
+"nome_comercial": "Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente",
+"homologacao": "037192214637",
+"data": "23/09/2024",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "ULTRA MINI GOLD",
+"nome_comercial": "Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente",
+"homologacao": "037192214637",
+"data": "23/09/2024",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen PGD Digital Technology Co., Ltd.",
+"modelo": "CH50015",
+"nome_comercial": "Champion Smartwatch, Champion Smartwatch",
+"homologacao": "072821912518",
+"data": "25/09/2023",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen PGD Digital Technology Co., Ltd.",
+"modelo": "CH50006",
+"nome_comercial": "Champion Smartwatch, Champion Smartwatch",
+"homologacao": "072821912518",
+"data": "25/09/2023",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Shengye Technology Co., Ltd",
+"modelo": "D20 Smart Band",
+"nome_comercial": "Smartwatch D20",
+"homologacao": "005242313015",
+"data": "30/05/2023",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Anhui Huami Information Technology Co., Ltd",
+"modelo": "A2430",
+"nome_comercial": "Smart Watch",
+"homologacao": "024712607820",
+"data": "27/03/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "ShenZhen SiGo Electronic Co.,Ltd",
+"modelo": "WATCH 5",
+"nome_comercial": null,
+"homologacao": "054542619079",
+"data": "03/07/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Dongguan Meisen Electronics Co., Ltd.",
+"modelo": "Smartwatch MS40",
+"nome_comercial": "I 15.0",
+"homologacao": "200462214991",
+"data": "21/12/2022",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "SHENZHEN NJY TECHNOLOGY CO., LTD",
+"modelo": "XPAW021 e XPAW027",
+"nome_comercial": "Mibro Watch C4 e Mibro Watch Fit",
+"homologacao": "072942615300",
+"data": "25/08/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "M2216W1",
+"nome_comercial": "Redmi Watch 3",
+"homologacao": "149562309185",
+"data": "21/08/2023",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Guangdong COROS Sports Technology Joint Stock Company",
+"modelo": "W331",
+"nome_comercial": "PACE 3",
+"homologacao": "215202313664",
+"data": "27/11/2023",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "GRUPO MULTILASER S.A.",
+"modelo": "WR202",
+"nome_comercial": "SMARTWATCH L2, SMARTWATCH L2",
+"homologacao": "199692306569",
+"data": "16/01/2024",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "GRUPO MULTILASER S.A.",
+"modelo": "WR203",
+"nome_comercial": "SMARTWATCH L2, SMARTWATCH L2",
+"homologacao": "199692306569",
+"data": "16/01/2024",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen COLMI Technology Co. Ltd.",
+"modelo": "KBSAC001",
+"nome_comercial": "KABUM! SMART SMARTWATCH 550",
+"homologacao": "158322114367",
+"data": "13/04/2022",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "SHENZHEN LONGDI ELECTRONIC CO., LTD.",
+"modelo": "W26+",
+"nome_comercial": "Band 1, T10 MAX, T10 ULTRA, W10 MAX, W10 ULTRA, N10 MAX, N10 ULTRA, W11 PRO, W11 WATCH, MINI 11, GL09, W69",
+"homologacao": "057932614286",
+"data": "27/07/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "SHENZHEN LONGDI ELECTRONIC CO., LTD.",
+"modelo": "D20",
+"nome_comercial": "SmartWatch",
+"homologacao": "054782214286",
+"data": "24/10/2022",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Wuhan Qiwu Technology Co., Ltd.",
+"modelo": "QW-WR02",
+"nome_comercial": "GPS Sport Watch",
+"homologacao": "045222614620",
+"data": "05/08/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "HW3 PRO",
+"nome_comercial": "Smartwatch, Smartwatch, Relógio Inteligente, Smart Bracelet, Smartwatch, Relógio Inteligente, Smart Bracelet, Smartwatch, Relógio Inteligente, Smart Bracelet, Smartwatch, Relógio Inteligente, Smart Bracelet, Smartwatch, Relógio Inteligente, Sport Bracelet, Smart Bracelet, Smart Bracelet, Smart Bracelet, Relógio Inteligente, Sport Bracelet, Smartwatch, Relógio Inteligente, Sport Bracelet",
+"homologacao": "037222214637",
+"data": "02/02/2023",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "HW3 MINI",
+"nome_comercial": "Smartwatch, Smartwatch, Relógio Inteligente, Smart Bracelet, Smartwatch, Relógio Inteligente, Smart Bracelet, Smartwatch, Relógio Inteligente, Smart Bracelet, Smartwatch, Relógio Inteligente, Smart Bracelet, Smartwatch, Relógio Inteligente, Sport Bracelet, Smart Bracelet, Smart Bracelet, Smart Bracelet, Relógio Inteligente, Sport Bracelet, Smartwatch, Relógio Inteligente, Sport Bracelet",
+"homologacao": "037222214637",
+"data": "02/02/2023",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "HW3 MAX",
+"nome_comercial": "Smartwatch, Smartwatch, Relógio Inteligente, Smart Bracelet, Smartwatch, Relógio Inteligente, Smart Bracelet, Smartwatch, Relógio Inteligente, Smart Bracelet, Smartwatch, Relógio Inteligente, Smart Bracelet, Smartwatch, Relógio Inteligente, Sport Bracelet, Smart Bracelet, Smart Bracelet, Smart Bracelet, Relógio Inteligente, Sport Bracelet, Smartwatch, Relógio Inteligente, Sport Bracelet",
+"homologacao": "037222214637",
+"data": "02/02/2023",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "HW28",
+"nome_comercial": "Smartwatch, Smartwatch, Relógio Inteligente, Smart Bracelet, Smartwatch, Relógio Inteligente, Smart Bracelet, Smartwatch, Relógio Inteligente, Smart Bracelet, Smartwatch, Relógio Inteligente, Smart Bracelet, Smartwatch, Relógio Inteligente, Sport Bracelet, Smart Bracelet, Smart Bracelet, Smart Bracelet, Relógio Inteligente, Sport Bracelet, Smartwatch, Relógio Inteligente, Sport Bracelet",
+"homologacao": "037222214637",
+"data": "02/02/2023",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "T80s",
+"nome_comercial": "Smartwatch, Smartwatch, Relógio Inteligente, Smart Bracelet, Smartwatch, Relógio Inteligente, Smart Bracelet, Smartwatch, Relógio Inteligente, Smart Bracelet, Smartwatch, Relógio Inteligente, Smart Bracelet, Smartwatch, Relógio Inteligente, Sport Bracelet, Smart Bracelet, Smart Bracelet, Smart Bracelet, Relógio Inteligente, Sport Bracelet, Smartwatch, Relógio Inteligente, Sport Bracelet",
+"homologacao": "037222214637",
+"data": "02/02/2023",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "P80",
+"nome_comercial": "Smartwatch, Smartwatch, Relógio Inteligente, Smart Bracelet, Smartwatch, Relógio Inteligente, Smart Bracelet, Smartwatch, Relógio Inteligente, Smart Bracelet, Smartwatch, Relógio Inteligente, Smart Bracelet, Smartwatch, Relógio Inteligente, Sport Bracelet, Smart Bracelet, Smart Bracelet, Smart Bracelet, Relógio Inteligente, Sport Bracelet, Smartwatch, Relógio Inteligente, Sport Bracelet",
+"homologacao": "037222214637",
+"data": "02/02/2023",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "P70",
+"nome_comercial": "Smartwatch, Smartwatch, Relógio Inteligente, Smart Bracelet, Smartwatch, Relógio Inteligente, Smart Bracelet, Smartwatch, Relógio Inteligente, Smart Bracelet, Smartwatch, Relógio Inteligente, Smart Bracelet, Smartwatch, Relógio Inteligente, Sport Bracelet, Smart Bracelet, Smart Bracelet, Smart Bracelet, Relógio Inteligente, Sport Bracelet, Smartwatch, Relógio Inteligente, Sport Bracelet",
+"homologacao": "037222214637",
+"data": "02/02/2023",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "GRUPO MULTILASER S.A.",
+"modelo": "ES436",
+"nome_comercial": "SMARTWATCH L1, SMARTWATCH L1",
+"homologacao": "119122203111",
+"data": "28/07/2022",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "GRUPO MULTILASER S.A.",
+"modelo": "ES437",
+"nome_comercial": "SMARTWATCH L1, SMARTWATCH L1",
+"homologacao": "119122203111",
+"data": "28/07/2022",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Dier Digital Audio (LongNan) Co., Ltd.",
+"modelo": "CS-MT6BT",
+"nome_comercial": "Speaker Bluetooth com Relógio Digital",
+"homologacao": "124342114010",
+"data": "02/03/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Hexinchuang Electronic Technology (Shenzhen) Co.,",
+"modelo": "HW13",
+"nome_comercial": "smart watch",
+"homologacao": "101972214013",
+"data": "25/08/2022",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Sigewei Electronic Co Ltd",
+"modelo": "DR20",
+"nome_comercial": "Bracelete Inteligente, Bracelete Inteligente, Bracelete Inteligente, Bracelete Inteligente, Bracelete Inteligente, Bracelete Inteligente, Relógio Inteligente, Relógio Inteligente, Relógio Inteligente, Relógio Inteligente, Relógio Inteligente, Relógio Inteligente, Relógio Inteligente, Bracelete Inteligente",
+"homologacao": "189272312881",
+"data": "23/10/2023",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Sigewei Electronic Co Ltd",
+"modelo": "DR40",
+"nome_comercial": "Bracelete Inteligente, Bracelete Inteligente, Bracelete Inteligente, Bracelete Inteligente, Bracelete Inteligente, Bracelete Inteligente, Relógio Inteligente, Relógio Inteligente, Relógio Inteligente, Relógio Inteligente, Relógio Inteligente, Relógio Inteligente, Relógio Inteligente, Bracelete Inteligente",
+"homologacao": "189272312881",
+"data": "23/10/2023",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Sigewei Electronic Co Ltd",
+"modelo": "DRW34+",
+"nome_comercial": "Bracelete Inteligente, Bracelete Inteligente, Bracelete Inteligente, Bracelete Inteligente, Bracelete Inteligente, Bracelete Inteligente, Relógio Inteligente, Relógio Inteligente, Relógio Inteligente, Relógio Inteligente, Relógio Inteligente, Relógio Inteligente, Relógio Inteligente, Bracelete Inteligente",
+"homologacao": "189272312881",
+"data": "23/10/2023",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Sigewei Electronic Co Ltd",
+"modelo": "DR10",
+"nome_comercial": "Bracelete Inteligente, Bracelete Inteligente, Bracelete Inteligente, Bracelete Inteligente, Bracelete Inteligente, Bracelete Inteligente, Relógio Inteligente, Relógio Inteligente, Relógio Inteligente, Relógio Inteligente, Relógio Inteligente, Relógio Inteligente, Relógio Inteligente, Bracelete Inteligente",
+"homologacao": "189272312881",
+"data": "23/10/2023",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Sigewei Electronic Co Ltd",
+"modelo": "DR30",
+"nome_comercial": "Bracelete Inteligente, Bracelete Inteligente, Bracelete Inteligente, Bracelete Inteligente, Bracelete Inteligente, Bracelete Inteligente, Relógio Inteligente, Relógio Inteligente, Relógio Inteligente, Relógio Inteligente, Relógio Inteligente, Relógio Inteligente, Relógio Inteligente, Bracelete Inteligente",
+"homologacao": "189272312881",
+"data": "23/10/2023",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Sigewei Electronic Co Ltd",
+"modelo": "DR50",
+"nome_comercial": "Bracelete Inteligente, Bracelete Inteligente, Bracelete Inteligente, Bracelete Inteligente, Bracelete Inteligente, Bracelete Inteligente, Relógio Inteligente, Relógio Inteligente, Relógio Inteligente, Relógio Inteligente, Relógio Inteligente, Relógio Inteligente, Relógio Inteligente, Bracelete Inteligente",
+"homologacao": "189272312881",
+"data": "23/10/2023",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Sigewei Electronic Co Ltd",
+"modelo": "DRGT3",
+"nome_comercial": "Bracelete Inteligente, Bracelete Inteligente, Bracelete Inteligente, Bracelete Inteligente, Bracelete Inteligente, Bracelete Inteligente, Relógio Inteligente, Relógio Inteligente, Relógio Inteligente, Relógio Inteligente, Relógio Inteligente, Relógio Inteligente, Relógio Inteligente, Bracelete Inteligente",
+"homologacao": "189272312881",
+"data": "23/10/2023",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "eBuyNow eCommerce Ltd.",
+"modelo": "Moto Watch 100",
+"nome_comercial": null,
+"homologacao": "010372213184",
+"data": "15/03/2022",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Worldwell Technology Co., Limited",
+"modelo": "COSMOS",
+"nome_comercial": "SmartWatch Superframe Cosmos",
+"homologacao": "080432518408",
+"data": "12/12/2025",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Huizhou Shengdongshi Electronics Co., Ltd.",
+"modelo": "Smartwatch Charger",
+"nome_comercial": null,
+"homologacao": "110562313889",
+"data": "25/08/2025",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Anhui Huami Information Technology Co., Ltd",
+"modelo": "A2177",
+"nome_comercial": "Amazfit Band 7",
+"homologacao": "115322207820",
+"data": "28/07/2022",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Dibet Technology Co., Ltd.",
+"modelo": "Smartwatch D20",
+"nome_comercial": "I 3.0",
+"homologacao": "056722313969",
+"data": "13/04/2023",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Fission Intelligent Co., Ltd.",
+"modelo": "AIWR Watch (Square)",
+"nome_comercial": null,
+"homologacao": "017652517662",
+"data": "20/05/2025",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Ajazz Tongchuang Electronic Technology Co",
+"modelo": "AJ159 APEX",
+"nome_comercial": ", , , , , ,",
+"homologacao": "050202517666",
+"data": "18/08/2025",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "SHENZHEN NJY TECHNOLOGY CO., LTD",
+"modelo": "WATCH 13 MINI PRO",
+"nome_comercial": ", , , , ,",
+"homologacao": "060132615300",
+"data": "05/08/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "SHENZHEN NJY TECHNOLOGY CO., LTD",
+"modelo": "WATCH 12 MINI",
+"nome_comercial": ", , , , ,",
+"homologacao": "060132615300",
+"data": "05/08/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "SHENZHEN NJY TECHNOLOGY CO., LTD",
+"modelo": "WATCH 13 MINI",
+"nome_comercial": ", , , , ,",
+"homologacao": "060132615300",
+"data": "05/08/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "SHENZHEN NJY TECHNOLOGY CO., LTD",
+"modelo": "WATCH 11 MINI PRO",
+"nome_comercial": ", , , , ,",
+"homologacao": "060132615300",
+"data": "05/08/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Hazel Second Factory Technology Co., Ltd",
+"modelo": "7-SB",
+"nome_comercial": "WATCH 8 PRO, S9 PRO, WATCH SERIES 9,",
+"homologacao": "172382315274",
+"data": "23/02/2024",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Progress Technology (Shenzhen) Co.,Ltd",
+"modelo": "HZ-V230D",
+"nome_comercial": "My Watch S Life",
+"homologacao": "048552315502",
+"data": "15/03/2023",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Zhixintongchuang Technology Co., Ltd",
+"modelo": "HZ-139",
+"nome_comercial": ", MY WATCH MINI",
+"homologacao": "068882416905",
+"data": "29/10/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jingjia Technology Co., Ltd",
+"modelo": "HZ-WS005",
+"nome_comercial": ", MY WATCH FULL PRO",
+"homologacao": "068892416906",
+"data": "02/10/2024",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Huizhou Shengdongshi Electronics Co., Ltd.",
+"modelo": "DSLCSKNDE",
+"nome_comercial": ", Carregador Wireless para Apple Watch",
+"homologacao": "163232313889",
+"data": "05/04/2024",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Huizhou Shengdongshi Electronics Co., Ltd.",
+"modelo": "GS-9452",
+"nome_comercial": ", Carregador Wireless para Apple Watch",
+"homologacao": "163232313889",
+"data": "05/04/2024",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Mattel Asia Pacific Sourcing Ltd.",
+"modelo": "HJR14",
+"nome_comercial": "Fisher-Price Linkimals Puzzlin Shapes Polar Bear",
+"homologacao": "072082207207",
+"data": "23/05/2022",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Fossil Group, Inc.",
+"modelo": "DW13F1",
+"nome_comercial": "Gen 6 Smartwatch, Gen 6 Smartwatch, Gen 6 Smartwat, Gen 6 Smartwat, Gen 6  Bradshaw, Griffed, Camille, Gen 6 Smartwatch Wellness Edition",
+"homologacao": "088812108724",
+"data": "27/09/2022",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Fossil Group, Inc.",
+"modelo": "DW13M1",
+"nome_comercial": "Gen 6 Smartwatch, Gen 6 Smartwatch, Gen 6 Smartwat, Gen 6 Smartwat, Gen 6  Bradshaw, Griffed, Camille, Gen 6 Smartwatch Wellness Edition",
+"homologacao": "088812108724",
+"data": "27/09/2022",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Fossil Group, Inc.",
+"modelo": "DW13D2",
+"nome_comercial": "Gen 6 Smartwatch, Gen 6 Smartwatch, Gen 6 Smartwat, Gen 6 Smartwat, Gen 6  Bradshaw, Griffed, Camille, Gen 6 Smartwatch Wellness Edition",
+"homologacao": "088812108724",
+"data": "27/09/2022",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Fossil Group, Inc.",
+"modelo": "DW13M2",
+"nome_comercial": "Gen 6 Smartwatch, Gen 6 Smartwatch, Gen 6 Smartwat, Gen 6 Smartwat, Gen 6  Bradshaw, Griffed, Camille, Gen 6 Smartwatch Wellness Edition",
+"homologacao": "088812108724",
+"data": "27/09/2022",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Fossil Group, Inc.",
+"modelo": "DW13F3",
+"nome_comercial": "Gen 6 Smartwatch, Gen 6 Smartwatch, Gen 6 Smartwat, Gen 6 Smartwat, Gen 6  Bradshaw, Griffed, Camille, Gen 6 Smartwatch Wellness Edition",
+"homologacao": "088812108724",
+"data": "27/09/2022",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Fossil Group, Inc.",
+"modelo": "DW13F2",
+"nome_comercial": "Gen 6 Smartwatch, Gen 6 Smartwatch, Gen 6 Smartwat, Gen 6 Smartwat, Gen 6  Bradshaw, Griffed, Camille, Gen 6 Smartwatch Wellness Edition",
+"homologacao": "088812108724",
+"data": "27/09/2022",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen DO Intelligent Technology Co., Ltd",
+"modelo": "ID217G",
+"nome_comercial": "SmartWatch Husky Sports 700 GPS",
+"homologacao": "001232210771",
+"data": "15/03/2022",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "GARMIN INTERNATIONAL INC.",
+"modelo": "A04714",
+"nome_comercial": "FORERUNNER 165",
+"homologacao": "219112303330",
+"data": "01/12/2025",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "GARMIN INTERNATIONAL INC.",
+"modelo": "Epix Pro (Gen 2)",
+"nome_comercial": ", , ,",
+"homologacao": "147232303330",
+"data": "22/03/2024",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "GARMIN INTERNATIONAL INC.",
+"modelo": "FENIX 7 PRO",
+"nome_comercial": ", ,",
+"homologacao": "147342303330",
+"data": "19/12/2023",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "GARMIN INTERNATIONAL INC.",
+"modelo": "FENIX 7S PRO",
+"nome_comercial": ", ,",
+"homologacao": "147342303330",
+"data": "19/12/2023",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "GARMIN INTERNATIONAL INC.",
+"modelo": "FENIX 7X PRO",
+"nome_comercial": ", ,",
+"homologacao": "147342303330",
+"data": "19/12/2023",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "GARMIN INTERNATIONAL INC.",
+"modelo": "Fenix 2",
+"nome_comercial": "Fenix 2",
+"homologacao": "013241403330",
+"data": "14/05/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "DongGuan Hele Electronics Co.,Ltd.",
+"modelo": "WA23S5A",
+"nome_comercial": "QCY Watch GS2",
+"homologacao": "236822303372",
+"data": "20/02/2024",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Polar Electro Oy",
+"modelo": "6J",
+"nome_comercial": "Polar Street X",
+"homologacao": "012322603667",
+"data": "02/03/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "GARMIN INTERNATIONAL INC.",
+"modelo": "AA4714",
+"nome_comercial": "FORERUNNER 165 MUSIC",
+"homologacao": "228232303330",
+"data": "19/12/2025",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Mitoto Technology Co., Ltd.",
+"modelo": "WBE00100591H",
+"nome_comercial": "SMARTWATCH WB 46MM REDONDO, SMARTWATCH WB 46MM REDONDO",
+"homologacao": "038142615130",
+"data": "20/05/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Mitoto Technology Co., Ltd.",
+"modelo": "WBE00100592P",
+"nome_comercial": "SMARTWATCH WB 46MM REDONDO, SMARTWATCH WB 46MM REDONDO",
+"homologacao": "038142615130",
+"data": "20/05/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "GRUPO MULTILASER S.A.",
+"modelo": "ES434",
+"nome_comercial": "Smartwatch M1, Smartwatch M1",
+"homologacao": "123622203111",
+"data": "02/08/2022",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "GRUPO MULTILASER S.A.",
+"modelo": "ES435",
+"nome_comercial": "Smartwatch M1, Smartwatch M1",
+"homologacao": "123622203111",
+"data": "02/08/2022",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "Y68S",
+"nome_comercial": "Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente",
+"homologacao": "037202214637",
+"data": "28/04/2022",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "MACARON Color",
+"nome_comercial": "Smartwatch, Relógio Inteligente, Smartwatch, Relógio Inteligente",
+"homologacao": "037202214637",
+"data": "28/04/2022",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "T7Plus",
+"nome_comercial": "Smartwatch, Relógio Inteligente",
+"homologacao": "037232214637",
+"data": "26/08/2022",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Zhendingyun Intelligent Technology (Shenzhen) Co.,",
+"modelo": "WS-7",
+"nome_comercial": "MACTIVE PRO, Z68 ULTRA, H8, GT8 ULTRA, AMAX ULTRA, WATCH ULTRA 8",
+"homologacao": "029432314072",
+"data": "04/10/2023",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen DO Intelligent Technology Co., Ltd",
+"modelo": "TWGOAB/8T",
+"nome_comercial": "Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go",
+"homologacao": "060092210771",
+"data": "12/12/2024",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen DO Intelligent Technology Co., Ltd",
+"modelo": "TWGOAC/8A",
+"nome_comercial": "Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go, Touch Go / Touch Smartwatch Go",
+"homologacao": "060092210771",
+"data": "12/12/2024",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "SHENZHEN LONGDI ELECTRONIC CO., LTD.",
+"modelo": "WATCH S10",
+"nome_comercial": null,
+"homologacao": "052262614286",
+"data": "03/07/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "SHENZHEN LONGDI ELECTRONIC CO., LTD.",
+"modelo": "WATCH ULTRA 3",
+"nome_comercial": ",",
+"homologacao": "052292614286",
+"data": "07/07/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Guangdong COROS Sports Technology Joint Stock Company",
+"modelo": "B19S",
+"nome_comercial": "Vertix 2S",
+"homologacao": "097452413664",
+"data": "22/01/2025",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Guangdong COROS Sports Technology Joint Stock Company",
+"modelo": "W542",
+"nome_comercial": "COROS Apex 4 42mm (W542)",
+"homologacao": "075762513664",
+"data": "18/11/2025",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Dongguan Liesheng Electronic Co., Ltd.",
+"modelo": "SmartWatch GTS",
+"nome_comercial": "Filwans GTS e HAYLOU GTS, Filwans GTS e HAYLOU GTS",
+"homologacao": "055422413388",
+"data": "20/08/2024",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Dongguan Liesheng Electronic Co., Ltd.",
+"modelo": "HF011",
+"nome_comercial": ", HAYLOU Watch 4",
+"homologacao": "036172513388",
+"data": "17/07/2025",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Dongguan Liesheng Electronic Co., Ltd.",
+"modelo": "HCS04",
+"nome_comercial": "HAYLOU Watch Faro",
+"homologacao": "032562613388",
+"data": "12/06/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Dongguan Liesheng Electronic Co., Ltd.",
+"modelo": "HSS02",
+"nome_comercial": "HAYLOU Watch Hyper",
+"homologacao": "032542613388",
+"data": "12/06/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "ShenZhen Zeblaze Smart Company Limited",
+"modelo": "Vertix",
+"nome_comercial": ",",
+"homologacao": "058912517060",
+"data": "24/09/2025",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Fission Intelligent Co., Ltd.",
+"modelo": "AIWR WATCH (Round)",
+"nome_comercial": null,
+"homologacao": "017662517662",
+"data": "19/05/2025",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen DO Intelligent Technology Co., Ltd",
+"modelo": "ID206",
+"nome_comercial": "SmartWatch KaBuM! Smart 700",
+"homologacao": "001222210771",
+"data": "15/03/2022",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen DO Intelligent Technology Co., Ltd",
+"modelo": "IDW26",
+"nome_comercial": "X-WATCH, XS-1",
+"homologacao": "055732410771",
+"data": "03/07/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Aiker Electronic Technology Co., Ltd",
+"modelo": "W001",
+"nome_comercial": "Carregador de relógio sem fio para Galaxy Watch, Carregador de relógio sem fio para Apple Watch",
+"homologacao": "038642416104",
+"data": "01/03/2024",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "SHENZHEN NJY TECHNOLOGY CO., LTD",
+"modelo": "WATCH 5 MAX",
+"nome_comercial": ", , , , ,",
+"homologacao": "060162615300",
+"data": "04/08/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "SHENZHEN NJY TECHNOLOGY CO., LTD",
+"modelo": "WATCH M9",
+"nome_comercial": ", , , , ,",
+"homologacao": "060162615300",
+"data": "04/08/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shantou Chenghai Qileyu Toy Factory",
+"modelo": "49642",
+"nome_comercial": "MINI CARRO NO RELOGIO COM CONTROLE REMOTO SEM FIO",
+"homologacao": "078152315391",
+"data": "04/05/2023",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Zhilian Shengya Electronic Technology Co.",
+"modelo": "Apex z1",
+"nome_comercial": null,
+"homologacao": "075652615739",
+"data": "30/09/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "GARMIN INTERNATIONAL INC.",
+"modelo": "FENIX 7X SOLAR",
+"nome_comercial": ",",
+"homologacao": "152672203330",
+"data": "09/02/2023",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "GARMIN INTERNATIONAL INC.",
+"modelo": "FENIX 7X SAPPHIRE SOLAR",
+"nome_comercial": ",",
+"homologacao": "152672203330",
+"data": "09/02/2023",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "GARMIN INTERNATIONAL INC.",
+"modelo": "FORERUNNER 955",
+"nome_comercial": ",",
+"homologacao": "146812203330",
+"data": "18/10/2022",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "GARMIN INTERNATIONAL INC.",
+"modelo": "FORERUNNER 955 SOLAR",
+"nome_comercial": ",",
+"homologacao": "146812203330",
+"data": "18/10/2022",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "GARMIN INTERNATIONAL INC.",
+"modelo": "Fênix 6X",
+"nome_comercial": null,
+"homologacao": "054401903330",
+"data": "20/09/2022",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "GARMIN INTERNATIONAL INC.",
+"modelo": "FORERUNNER 965",
+"nome_comercial": null,
+"homologacao": "082632303330",
+"data": "10/09/2025",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "GARMIN INTERNATIONAL INC.",
+"modelo": "INSTINCT 2X",
+"nome_comercial": null,
+"homologacao": "008002403330",
+"data": "08/02/2024",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "DongGuan Hele Electronics Co.,Ltd.",
+"modelo": "WA23S3A",
+"nome_comercial": "QCY Watch GT2",
+"homologacao": "236812303372",
+"data": "07/02/2024",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "INFINIX MOBILITY LIMITED",
+"modelo": "XW4",
+"nome_comercial": "SMART WATCH",
+"homologacao": "084632515156",
+"data": "19/12/2025",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Harman International Industries Inc.",
+"modelo": "ENDURANCE PACE",
+"nome_comercial": null,
+"homologacao": "034412507120",
+"data": "25/08/2025",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Huizhou Shengdongshi Electronics Co., Ltd.",
+"modelo": "SMARTWATCH 1,83 - MODX-B01 SERIE 1",
+"nome_comercial": ",",
+"homologacao": "167242313889",
+"data": "13/09/2023",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Huizhou Shengdongshi Electronics Co., Ltd.",
+"modelo": "SMARTWATCH 1,83 - MODX-B02 SERIE 2",
+"nome_comercial": ",",
+"homologacao": "167242313889",
+"data": "13/09/2023",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "INFINIX MOBILITY LIMITED",
+"modelo": "XW S3",
+"nome_comercial": "Infinix Watch S3",
+"homologacao": "020792315156",
+"data": "22/02/2023",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shanghai Flyding Electronics Tech. Co., Ltd",
+"modelo": "Apex 5",
+"nome_comercial": null,
+"homologacao": "084612518460",
+"data": "22/12/2025",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Starmax Technology Co., Ltd",
+"modelo": "GTL2",
+"nome_comercial": "CSM Watch Care, CSM Watch Pulse, CSM Watch Sync",
+"homologacao": "015652618686",
+"data": "15/05/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen KY Technology Co., Ltd.",
+"modelo": "watch X",
+"nome_comercial": ", , , , , , , , , , , , , , , , , , ,",
+"homologacao": "056782616085",
+"data": "07/07/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "SHENZHEN LINWEAR INNOVATION TECHNOLOGY CO., LTD.",
+"modelo": "LVW-51S",
+"nome_comercial": "Smartwatch Hi Level - LVW-51S",
+"homologacao": "023802516360",
+"data": "02/06/2025",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "GARMIN INTERNATIONAL INC.",
+"modelo": "VENU 2 PLUS",
+"nome_comercial": null,
+"homologacao": "021252203330",
+"data": "05/04/2024",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Starmax Technology Co., Ltd",
+"modelo": "GTS10 AMOLED",
+"nome_comercial": "CSM Watch Care Pro, CSM Watch Pulse Pro, CSM Watch Sync Pro",
+"homologacao": "012312618686",
+"data": "22/05/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "SHENZHEN LINWEAR INNOVATION TECHNOLOGY CO., LTD.",
+"modelo": "LVW-60S",
+"nome_comercial": "Smartwatch Hi Level - LVW-60S",
+"homologacao": "023822516360",
+"data": "30/05/2025",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Huazeng Technology Co., Ltd",
+"modelo": "PI4709Y",
+"nome_comercial": "RELÓGIO SPEAKER LUZ GRADUAL BEATLES, RELÓGIO SPEAKER LUZ GRADUAL MEU TEMPO",
+"homologacao": "083172112851",
+"data": "08/07/2022",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Huazeng Technology Co., Ltd",
+"modelo": "PI5545Y",
+"nome_comercial": "RELÓGIO SPEAKER LUZ GRADUAL BEATLES, RELÓGIO SPEAKER LUZ GRADUAL MEU TEMPO",
+"homologacao": "083172112851",
+"data": "08/07/2022",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "eBuyNow eCommerce Ltd.",
+"modelo": "MOSWZ 40",
+"nome_comercial": "Moto Watch 40",
+"homologacao": "221972313184",
+"data": "18/03/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Dongguan Liesheng Electronic Co., Ltd.",
+"modelo": "HAYLOU Watch 2 Pro",
+"nome_comercial": ", ,",
+"homologacao": "048732413388",
+"data": "17/09/2024",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Dongguan Liesheng Electronic Co., Ltd.",
+"modelo": "HF012",
+"nome_comercial": ", HAYLOU Watch 4S",
+"homologacao": "038822513388",
+"data": "03/09/2025",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Dongguan Liesheng Electronic Co., Ltd.",
+"modelo": "HZ-ZL02D",
+"nome_comercial": "MY WATCH FIT",
+"homologacao": "137122213388",
+"data": "21/11/2024",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Progress Technology (Shenzhen) Co.,Ltd",
+"modelo": "HZ-02 J PRO",
+"nome_comercial": "MY WATCH J PRO, MY WATCH C PRO",
+"homologacao": "037172415502",
+"data": "03/04/2024",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Huizhou Shengdongshi Electronics Co., Ltd.",
+"modelo": "Watch U11S",
+"nome_comercial": ", , , , , ,",
+"homologacao": "023382613889",
+"data": "13/05/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Huizhou Shengdongshi Electronics Co., Ltd.",
+"modelo": "INK12",
+"nome_comercial": ", W69, HELLO WATCH 3, H12 ULTRA, H12 ULTRA SE",
+"homologacao": "110582313889",
+"data": "25/08/2025",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Huizhou Shengdongshi Electronics Co., Ltd.",
+"modelo": "Smartwatch Charger HW-W11 ULTRA",
+"nome_comercial": null,
+"homologacao": "073902513889",
+"data": "19/12/2025",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Guangdong COROS Sports Technology Joint Stock Company",
+"modelo": "W335",
+"nome_comercial": "COROS Pace 4",
+"homologacao": "080892513664",
+"data": "03/12/2025",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "GRUPO MULTILASER S.A.",
+"modelo": "WR204",
+"nome_comercial": "SMARTWATCH M2, SMARTWATCH M2",
+"homologacao": "199702306569",
+"data": "24/06/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "GRUPO MULTILASER S.A.",
+"modelo": "WR205",
+"nome_comercial": "SMARTWATCH M2, SMARTWATCH M2",
+"homologacao": "199702306569",
+"data": "24/06/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "GARMIN INTERNATIONAL INC.",
+"modelo": "FENIX 7 SOLAR",
+"nome_comercial": ", ,",
+"homologacao": "152652203330",
+"data": "09/02/2023",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "GARMIN INTERNATIONAL INC.",
+"modelo": "FENIX 7 SAPPHIRE",
+"nome_comercial": ", ,",
+"homologacao": "152652203330",
+"data": "09/02/2023",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "GARMIN INTERNATIONAL INC.",
+"modelo": "FENIX 7S",
+"nome_comercial": ", ,",
+"homologacao": "152662203330",
+"data": "06/03/2023",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "GARMIN INTERNATIONAL INC.",
+"modelo": "FENIX 7S SOLAR",
+"nome_comercial": ", ,",
+"homologacao": "152662203330",
+"data": "06/03/2023",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "GARMIN INTERNATIONAL INC.",
+"modelo": "FENIX 7S SAPPHIRE SOLAR",
+"nome_comercial": ", ,",
+"homologacao": "152662203330",
+"data": "06/03/2023",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "GARMIN INTERNATIONAL INC.",
+"modelo": "VIVOACTIVE 5",
+"nome_comercial": null,
+"homologacao": "139042303330",
+"data": "10/08/2023",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "GARMIN INTERNATIONAL INC.",
+"modelo": "FORERUNNER 55",
+"nome_comercial": null,
+"homologacao": "066642103330",
+"data": "29/05/2023",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "GARMIN INTERNATIONAL INC.",
+"modelo": "INSTINCT 2",
+"nome_comercial": ", , ,",
+"homologacao": "179952103330",
+"data": "09/05/2024",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "GARMIN INTERNATIONAL INC.",
+"modelo": "INSTINCT 2 SOLAR",
+"nome_comercial": ", , ,",
+"homologacao": "179952103330",
+"data": "09/05/2024",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "GARMIN INTERNATIONAL INC.",
+"modelo": "INSTINCT 2S",
+"nome_comercial": ", , ,",
+"homologacao": "179952103330",
+"data": "09/05/2024",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "GARMIN INTERNATIONAL INC.",
+"modelo": "INSTINCT 2S SOLAR",
+"nome_comercial": ", , ,",
+"homologacao": "179952103330",
+"data": "09/05/2024",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "DongGuan Hele Electronics Co.,Ltd.",
+"modelo": "WATCH 10 MINI",
+"nome_comercial": ", , , , , , , ,",
+"homologacao": "032842603372",
+"data": "24/06/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "DongGuan Hele Electronics Co.,Ltd.",
+"modelo": "WATCH 11 MINI",
+"nome_comercial": ", , , , , , , ,",
+"homologacao": "032842603372",
+"data": "24/06/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "DongGuan Hele Electronics Co.,Ltd.",
+"modelo": "WATCH 11 MINI PRO",
+"nome_comercial": ", , , , , , , ,",
+"homologacao": "032842603372",
+"data": "24/06/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "mophie LLC",
+"modelo": "SNP-3N1-BYO-WCH",
+"nome_comercial": "mophie snap+ 3-in-1 w/BYO watch",
+"homologacao": "165812205669",
+"data": "14/10/2022",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Kingwear Technology Development Co., Ltd.",
+"modelo": "XC-SMART-09",
+"nome_comercial": "XC-SMART-09, XC-SMART-10, XC-SMART-11, XC-SMART-12, XC-SMART-13, XC-SMART-14, XC-SMART-15, XC-SMART-16, XC-SMART-17, XC-SMART-18, XC-SMART-19, XC-SMART-20, ARMOR PAD 4 ULTRA, ARMOR PAD 5 SERIES, ARMOR PAD 3 SERIES, ARMOR PAD 2 SERIES, ARMOR PAD PRÓ, ARMOR WATCH PRÓ, ARMOR WATCH ULTRA",
+"homologacao": "035412618644",
+"data": "16/11/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen NJY Industrial Co.,Ltd.",
+"modelo": "AI WATCH 6",
+"nome_comercial": null,
+"homologacao": "098442619443",
+"data": "18/11/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen NJY Industrial Co.,Ltd.",
+"modelo": "AI WATCH 3",
+"nome_comercial": null,
+"homologacao": "098442619443",
+"data": "18/11/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "W77 PRO MAX",
+"nome_comercial": "Smartwatch, Relógio Inteligente , Bracelete Inteligente , Smartwatch, Relógio Inteligente , Bracelete Inteligente , Smartwatch, Relógio Inteligente , Bracelete Inteligente , Smartwatch, Relógio Inteligente , Bracelete Inteligente",
+"homologacao": "037242214637",
+"data": "13/11/2026",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "W69+",
+"nome_comercial": "Smartwatch, Relógio Inteligente , Bracelete Inteligente , Smartwatch, Relógio Inteligente , Bracelete Inteligente , Smartwatch, Relógio Inteligente , Bracelete Inteligente , Smartwatch, Relógio Inteligente , Bracelete Inteligente",
+"homologacao": "037242214637",
+"data": "13/11/2026",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "S27 ULTRA MAX",
+"nome_comercial": "Smartwatch, Relógio Inteligente , Bracelete Inteligente , Smartwatch, Relógio Inteligente , Bracelete Inteligente , Smartwatch, Relógio Inteligente , Bracelete Inteligente , Smartwatch, Relógio Inteligente , Bracelete Inteligente",
+"homologacao": "037242214637",
+"data": "13/11/2026",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Shenzhen Jinhongxing Technology Co., Ltd.",
+"modelo": "W38 PRO MAX",
+"nome_comercial": "Smartwatch, Relógio Inteligente , Bracelete Inteligente , Smartwatch, Relógio Inteligente , Bracelete Inteligente , Smartwatch, Relógio Inteligente , Bracelete Inteligente , Smartwatch, Relógio Inteligente , Bracelete Inteligente",
+"homologacao": "037242214637",
+"data": "13/11/2026",
+"tipo": "Equipamento de Radiocomunicação de Radiação Restrita"
+},
+{
+"fabricante": "Guangdong COROS Sports Technology Joint Stock Company",
+"modelo": "W337",
+"nome_comercial": "PACE 4 PRO",
+"homologacao": "089542613664",
+"data": "21/10/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "SHENZHEN NJY TECHNOLOGY CO., LTD",
+"modelo": "AI WATCH 5",
+"nome_comercial": null,
+"homologacao": "098492615300",
+"data": "24/11/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "SHENZHEN NJY TECHNOLOGY CO., LTD",
+"modelo": "AI WATCH 4",
+"nome_comercial": null,
+"homologacao": "098492615300",
+"data": "24/11/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "SHENZHEN NJY TECHNOLOGY CO., LTD",
+"modelo": "AI WATCH N5",
+"nome_comercial": null,
+"homologacao": "098492615300",
+"data": "24/11/2026",
+"tipo": "Transceptor de Radiação Restrita"
+},
+{
+"fabricante": "Polar Electro Oy",
+"modelo": "5T",
+"nome_comercial": "Polar 360",
+"homologacao": "082402403667",
+"data": "04/12/2026",
+"tipo": "Transceptor de Radiação Restrita"
+}
+]
+}

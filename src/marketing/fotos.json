@@ -1,0 +1,18 @@
+{
+ "licenca": "Licença Pexels (https://www.pexels.com/pt-br/licenca/): uso comercial gratuito, sem atribuição obrigatória; proibido revender a foto sem alteração ou sugerir que pessoas retratadas endossam o produto. Usamos só ambientes e objetos, sem rostos identificáveis.",
+ "regra": "Fotos de ambiente ilustram o tema, nunca um modelo específico. Foto de produto específico só de fonte oficial autorizada (feed do afiliado, API da loja ou banco de imagens do fabricante com permissão), com o modelo conferido.",
+ "fotos": {
+  "sala-tv-clara": {"pexels": 34277710, "mostra": "sala de estar clara com TV na parede"},
+  "sala-tv-moderna": {"pexels": 34153693, "mostra": "sala moderna com TV grande e janela"},
+  "sala-tv-minimal": {"pexels": 37537187, "mostra": "sala minimalista com TV"},
+  "cozinha-geladeira-amarela": {"pexels": 36956541, "mostra": "cozinha com armários amarelos e geladeira branca"},
+  "cozinha-geladeira-inox": {"pexels": 38369490, "mostra": "cozinha moderna com geladeira inox"},
+  "geladeira-inox": {"pexels": 6264409, "mostra": "geladeira inox em cozinha de madeira"},
+  "lavadora-frontal": {"pexels": 32792514, "mostra": "lavadora de abertura frontal branca"},
+  "ar-parede": {"pexels": 27427771, "mostra": "ar-condicionado em parede rosa"},
+  "ar-fachada": {"pexels": 14528674, "mostra": "unidade externa de ar-condicionado"},
+  "micro-ondas-bancada": {"pexels": 32168944, "mostra": "micro-ondas em bancada"},
+  "micro-ondas-cozinha": {"pexels": 29149068, "mostra": "micro-ondas em cozinha"},
+  "compra-celular": {"pexels": 230544, "mostra": "mãos com celular em loja on-line"}
+ }
+}

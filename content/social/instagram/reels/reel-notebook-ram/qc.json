@@ -1,0 +1,17 @@
+{
+ "gerado_em": "2026-12-15T10:20:25.684Z",
+ "slides": {
+  "capa": {
+   "erros": [
+    "contraste 1.0:1: \"Qual Levar\"",
+    "contraste 1.0:1: \"Notebook: 8 ou 16 GB?\"",
+    "contraste 1.5:1: \"8 ou 16 GB?\"",
+    "fora da área segura: \"Na dúvida, compare.\"",
+    "contraste 1.5:1: \"Na dúvida, compare.\""
+   ],
+   "avisos": [],
+   "corrigido": false,
+   "tentativas": 3
+  }
+ }
+}

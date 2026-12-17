@@ -1,0 +1,38 @@
+{
+ "id": "reel-tv-distancia",
+ "gancho": "Sua TV está do *tamanho certo?*",
+ "duracao_s": 20.5,
+ "narrado": true,
+ "cenas": [
+  {
+   "foto": "sala-tv-clara",
+   "texto": "Sua TV está do *tamanho certo?*",
+   "fala": "Sua TV está do tamanho certo?",
+   "seg": 2.4
+  },
+  {
+   "foto": "sala-tv-moderna",
+   "texto": "Não é gosto. *É distância.*",
+   "fala": "Não é questão de gosto. É questão de distância.",
+   "seg": 2.4
+  },
+  {
+   "foto": "sala-tv-minimal",
+   "texto": "55\" 4K: sofá entre *1,7 e 2,3 m*",
+   "fala": "Uma TV quatro K de cinquenta e cinco polegadas fica confortável com o sofá entre um metro e setenta e dois metros e trinta.",
+   "seg": 3.2
+  },
+  {
+   "foto": "sala-tv-clara",
+   "texto": "Sofá mais longe? *Suba o tamanho*",
+   "fala": "Sofá mais longe? Vale subir o tamanho.",
+   "seg": 2.4
+  },
+  {
+   "foto": "compra-celular",
+   "texto": "A conta de cada tamanho está no *Qual Levar*",
+   "fala": "A conta de cada tamanho está no Qual Levar.",
+   "seg": 2.6
+  }
+ ]
+}

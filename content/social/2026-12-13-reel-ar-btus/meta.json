@@ -1,0 +1,42 @@
+{
+ "linha": 3,
+ "slug": "reel-ar-btus",
+ "data": "2026-12-13",
+ "hora": "19:00",
+ "serie": "Não compre antes de saber disso",
+ "fixar": false,
+ "titulo": "Quantos BTUs?",
+ "base": "instagram/reels/reel-ar-btus",
+ "arquivos": [
+  "reel.mp4",
+  "capa.jpg"
+ ],
+ "pin": null,
+ "capa": "capa.jpg",
+ "legendas": {
+  "instagram": "Quantos BTUs? A conta tem quatro ingredientes. ❄️ Comenta a área do seu quarto!\n\n🔗 Link na bio\n\n#qualevar #dicasdecompra #comprainteligente #comparativo #tecnologia #casa",
+  "facebook": "Quantos BTUs? A conta tem quatro ingredientes. ❄️ Comenta a área do seu quarto!\n\n👉 https://qualevar.com.br/ar-condicionado/escolher/?utm_source=facebook&utm_medium=social&utm_campaign=reel-ar-btus",
+  "pinterest": {
+   "titulo": "Quantos BTUs?",
+   "descricao": "Quantos BTUs? A conta tem quatro ingredientes. ❄️ Comenta a área do seu quarto!",
+   "link": "https://qualevar.com.br/ar-condicionado/escolher/?utm_source=pinterest&utm_medium=social&utm_campaign=reel-ar-btus"
+  },
+  "youtube": {
+   "titulo": "Quantos BTUs? #shorts",
+   "descricao": "Quantos BTUs? A conta tem quatro ingredientes. ❄️ Comenta a área do seu quarto!\n\nCompare no Qual Levar: https://qualevar.com.br/ar-condicionado/escolher/?utm_source=youtube&utm_medium=social&utm_campaign=reel-ar-btus\n\n#qualevar #dicasdecompra #comprainteligente #comparativo #tecnologia #casa"
+  }
+ },
+ "status": {
+  "instagram": "publicado",
+  "facebook": "aguardando_credencial",
+  "youtube": "aguardando_credencial"
+ },
+ "publicacoes": {
+  "instagram": {
+   "id": "17952356817069453",
+   "link": "https://www.instagram.com/reel/Dg5-qSfyzL0/",
+   "story": null,
+   "em": "2026-12-13T22:44:11.238Z"
+  }
+ }
+}

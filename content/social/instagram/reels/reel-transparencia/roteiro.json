@@ -1,0 +1,38 @@
+{
+ "id": "reel-transparencia",
+ "gancho": "Por que não existe *\"a melhor TV\"*",
+ "duracao_s": 14.9,
+ "narrado": true,
+ "cenas": [
+  {
+   "foto": "compra-celular",
+   "texto": "Por que não existe *\"a melhor TV\"*",
+   "fala": "Por que no Qual Levar não existe a melhor TV?",
+   "seg": 2.6
+  },
+  {
+   "foto": "sala-tv-clara",
+   "texto": "Existe a melhor *para o seu uso*",
+   "fala": "Existe a melhor para o seu uso.",
+   "seg": 2.2
+  },
+  {
+   "foto": "compra-celular",
+   "texto": "Comissão *não muda o ranking*",
+   "fala": "Se a loja paga comissão, isso não muda a posição de nenhum produto.",
+   "seg": 2.8
+  },
+  {
+   "foto": "sala-tv-minimal",
+   "texto": "Preço só *quando confirmado*",
+   "fala": "E preço só aparece quando foi confirmado.",
+   "seg": 2.4
+  },
+  {
+   "foto": "compra-celular",
+   "texto": "Na dúvida, *compare.*",
+   "fala": "Na dúvida, compare.",
+   "seg": 2.2
+  }
+ ]
+}

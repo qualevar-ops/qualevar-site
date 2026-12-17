@@ -1,0 +1,38 @@
+{
+ "linha": 0,
+ "slug": "recursos-que-nao-precisa",
+ "data": "2026-12-18",
+ "hora": "12:00",
+ "serie": "Recursos que você talvez não precise",
+ "fixar": false,
+ "titulo": "Recursos que talvez você não precise",
+ "base": "instagram/posts/recursos-que-nao-precisa",
+ "arquivos": [
+  "slide-01.png",
+  "slide-02.png",
+  "slide-03.png",
+  "slide-04.png"
+ ],
+ "pin": "slide-01.png",
+ "capa": null,
+ "legendas": {
+  "instagram": "Recursos que parecem importantes, mas talvez você não precise. 💸 Economizar aqui pode liberar dinheiro para o que faz diferença de verdade (como o tamanho certo).\n\n🔗 Link na bio\n\n#qualevar #dicasdecompra #comprainteligente #comparativo #tecnologia #casa",
+  "facebook": "Recursos que parecem importantes, mas talvez você não precise. 💸 Economizar aqui pode liberar dinheiro para o que faz diferença de verdade (como o tamanho certo).\n\n👉 https://qualevar.com.br/televisores/?utm_source=facebook&utm_medium=social&utm_campaign=recursos-que-nao-precisa",
+  "pinterest": {
+   "titulo": "Recursos que talvez você não precise",
+   "descricao": "Recursos que parecem importantes, mas talvez você não precise. 💸 Economizar aqui pode liberar dinheiro para o que faz diferença de verdade (como o tamanho certo).",
+   "link": "https://qualevar.com.br/televisores/?utm_source=pinterest&utm_medium=social&utm_campaign=recursos-que-nao-precisa"
+  },
+  "youtube": {
+   "titulo": "Recursos que talvez você não precise #shorts",
+   "descricao": "Recursos que parecem importantes, mas talvez você não precise. 💸 Economizar aqui pode liberar dinheiro para o que faz diferença de verdade (como o tamanho certo).\n\nCompare no Qual Levar: https://qualevar.com.br/televisores/?utm_source=youtube&utm_medium=social&utm_campaign=recursos-que-nao-precisa\n\n#qualevar #dicasdecompra #comprainteligente #comparativo #tecnologia #casa"
+  }
+ },
+ "status": {
+  "instagram": "pendente",
+  "facebook": "pendente",
+  "pinterest": "pendente"
+ },
+ "publicacoes": {},
+ "retirada": "2026-12-14"
+}

@@ -1,0 +1,37 @@
+{
+ "linha": 3,
+ "slug": "lava-e-seca-vale-a-pena",
+ "data": "2026-12-15",
+ "hora": "12:00",
+ "serie": "Recursos que você talvez não precise",
+ "fixar": false,
+ "titulo": "Lava e seca vale a pena?",
+ "base": "instagram/posts/lava-e-seca-vale-a-pena",
+ "arquivos": [
+  "slide-01.png",
+  "slide-02.png",
+  "slide-03.png",
+  "slide-04.png"
+ ],
+ "pin": "slide-01.png",
+ "capa": null,
+ "legendas": {
+  "instagram": "Lava e seca vale a pena? Depende de onde você seca a roupa. 👕 Salve para lembrar na hora da compra.\n\n🔗 Link na bio\n\n#qualevar #dicasdecompra #comprainteligente #comparativo #tecnologia #casa",
+  "facebook": "Lava e seca vale a pena? Depende de onde você seca a roupa. 👕 Salve para lembrar na hora da compra.\n\n👉 https://qualevar.com.br/lava-e-seca/?utm_source=facebook&utm_medium=social&utm_campaign=lava-e-seca-vale-a-pena",
+  "pinterest": {
+   "titulo": "Lava e seca vale a pena?",
+   "descricao": "Lava e seca vale a pena? Depende de onde você seca a roupa. 👕 Salve para lembrar na hora da compra.",
+   "link": "https://qualevar.com.br/lava-e-seca/?utm_source=pinterest&utm_medium=social&utm_campaign=lava-e-seca-vale-a-pena"
+  },
+  "youtube": {
+   "titulo": "Lava e seca vale a pena? #shorts",
+   "descricao": "Lava e seca vale a pena? Depende de onde você seca a roupa. 👕 Salve para lembrar na hora da compra.\n\nCompare no Qual Levar: https://qualevar.com.br/lava-e-seca/?utm_source=youtube&utm_medium=social&utm_campaign=lava-e-seca-vale-a-pena\n\n#qualevar #dicasdecompra #comprainteligente #comparativo #tecnologia #casa"
+  }
+ },
+ "status": {
+  "instagram": "pendente",
+  "facebook": "pendente",
+  "pinterest": "pendente"
+ },
+ "publicacoes": {}
+}

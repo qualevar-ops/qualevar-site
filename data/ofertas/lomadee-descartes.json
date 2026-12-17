@@ -1,0 +1,839 @@
+{
+ "coletado_em": "2026-12-17T10:21Z",
+ "brutos": 3215,
+ "validas": 0,
+ "alerta": null,
+ "motivos": {
+  "loja fora do programa do canal": 1419,
+  "fora das categorias do site": 707,
+  "cadastro da loja desatualizado (mais de 72 h)": 545,
+  "peça ou acessório": 325,
+  "não é o aparelho completo (nome ou preço)": 203,
+  "sem preço": 16
+ },
+ "por_categoria": {
+  "loja fora do programa do canal": {
+   "televisores": 445,
+   "geladeiras": 254,
+   "lavadoras": 153,
+   "ar-condicionado": 29,
+   "micro-ondas": 80,
+   "smartphones": 233,
+   "creatina": 31,
+   "whey": 72,
+   "tenis": 16,
+   "relogios": 106
+  },
+  "sem preço": {
+   "televisores": 1,
+   "micro-ondas": 15
+  },
+  "fora das categorias do site": {
+   "televisores": 30,
+   "geladeiras": 4,
+   "lavadoras": 360,
+   "micro-ondas": 28,
+   "whey": 8,
+   "tenis": 274,
+   "relogios": 3
+  },
+  "peça ou acessório": {
+   "televisores": 21,
+   "geladeiras": 118,
+   "lavadoras": 148,
+   "ar-condicionado": 23,
+   "micro-ondas": 6,
+   "smartphones": 1,
+   "tenis": 2,
+   "relogios": 6
+  },
+  "não é o aparelho completo (nome ou preço)": {
+   "televisores": 1,
+   "geladeiras": 24,
+   "lavadoras": 161,
+   "ar-condicionado": 6,
+   "micro-ondas": 5,
+   "smartphones": 4,
+   "whey": 2
+  },
+  "cadastro da loja desatualizado (mais de 72 h)": {
+   "televisores": 1,
+   "lavadoras": 40,
+   "geladeiras": 49,
+   "ar-condicionado": 442,
+   "micro-ondas": 10,
+   "creatina": 1,
+   "whey-protein": 2
+  }
+ },
+ "por_loja": {
+  "loja fora do programa do canal": {
+   "cb279f6a-4d1d-4a09-837e-51628915e74e": 1258,
+   "fc027f2b-9d79-4600-a02c-caf48d2894bf": 89,
+   "07e6fa19-1301-490e-a797-6b4f83e61e88": 25,
+   "d855f505-7e26-4961-a182-c2139aeadd2c": 24,
+   "c15245fa-268f-4311-a335-45ba3e87e2a3": 9,
+   "eb805907-1312-40e3-bc98-1dfb26c4bb67": 3,
+   "41955c5d-e43d-49dc-9c15-1350e92e740b": 3,
+   "14fb5e21-c897-4365-9914-f7c2d41dc39a": 3,
+   "68cbcd60-5ce0-4d1a-9490-f00fb05270ae": 2,
+   "23201c86-0ade-4a14-801c-43d99c213dce": 2
+  },
+  "sem preço": {
+   "0f15db57-cb67-47d7-9a8b-666bdc62e7b6": 15,
+   "c15245fa-268f-4311-a335-45ba3e87e2a3": 1
+  },
+  "fora das categorias do site": {
+   "32f49cb0-40e1-42b7-8b18-d6fffc0e8233": 323,
+   "07365f74-02b7-481f-bb71-98a4929240b6": 203,
+   "10e15c60-c43b-439c-9d53-373bb4388756": 35,
+   "d9a040f8-bb54-40d2-804b-150f007305d0": 29,
+   "6d69265c-6b83-4ff4-916f-95a75057947d": 20,
+   "7f241a92-3f89-4346-86ab-babace37ef8a": 15,
+   "c364d4e3-56e2-4da9-a6ea-195716da559a": 14,
+   "e198615b-4c17-4180-b06f-43376f162714": 12,
+   "e36f5bbb-3e5f-42e2-be4c-6c32dac101c2": 10,
+   "f31e32be-c116-4739-85a3-43f85681b237": 10
+  },
+  "peça ou acessório": {
+   "e36f5bbb-3e5f-42e2-be4c-6c32dac101c2": 283,
+   "de93faa0-5a21-46b6-a1eb-ff6ef1c23779": 18,
+   "d4f00f2f-a064-4a3e-87a0-83c7589ee65d": 7,
+   "d9a040f8-bb54-40d2-804b-150f007305d0": 6,
+   "7f241a92-3f89-4346-86ab-babace37ef8a": 5,
+   "32f49cb0-40e1-42b7-8b18-d6fffc0e8233": 3,
+   "e03cdaaf-233d-4019-9171-0e12be587de0": 1,
+   "e198615b-4c17-4180-b06f-43376f162714": 1,
+   "10e15c60-c43b-439c-9d53-373bb4388756": 1
+  },
+  "não é o aparelho completo (nome ou preço)": {
+   "e36f5bbb-3e5f-42e2-be4c-6c32dac101c2": 171,
+   "7f241a92-3f89-4346-86ab-babace37ef8a": 15,
+   "de93faa0-5a21-46b6-a1eb-ff6ef1c23779": 5,
+   "32f49cb0-40e1-42b7-8b18-d6fffc0e8233": 3,
+   "99d04b75-a41a-4c87-a016-543c7e3634f3": 3,
+   "e198615b-4c17-4180-b06f-43376f162714": 2,
+   "6d69265c-6b83-4ff4-916f-95a75057947d": 2,
+   "d9a040f8-bb54-40d2-804b-150f007305d0": 1,
+   "24e709ab-e640-445b-864a-41223d9eab2e": 1
+  }
+ },
+ "exemplos": {
+  "loja fora do programa do canal": [
+   {
+    "termo": "smart tv",
+    "nome": "Smart TV 85\" Crystal UHD 4K U8100F + Smart TV 32\" HD H5000F - Samsung",
+    "loja": "cb279f6a-4d1d-4a09-837e-51628915e74e",
+    "tem_ean": false
+   },
+   {
+    "termo": "smart tv",
+    "nome": "Combo Smart TV 65\" Vision AI QLED + Samsung Smart Monitor TV 32\" HD - Samsung",
+    "loja": "cb279f6a-4d1d-4a09-837e-51628915e74e",
+    "tem_ean": false
+   },
+   {
+    "termo": "smart tv",
+    "nome": "Samsung Smart TV 58\" Crystal UHD 4K U8000H + Samsung Smart TV 32\" HD H5000F",
+    "loja": "cb279f6a-4d1d-4a09-837e-51628915e74e",
+    "tem_ean": false
+   },
+   {
+    "termo": "geladeira",
+    "nome": "Mini Geladeira Rosa - Skincare Fridge 4l",
+    "loja": "68cbcd60-5ce0-4d1a-9490-f00fb05270ae",
+    "tem_ean": true
+   },
+   {
+    "termo": "geladeira",
+    "nome": "Kit Geladeira Electrolux Frost Free Inverter 322 Litros (IB42G) + Geladeira Electrolux Fro",
+    "loja": "cb279f6a-4d1d-4a09-837e-51628915e74e",
+    "tem_ean": false
+   },
+   {
+    "termo": "geladeira",
+    "nome": "Mini Geladeira Preta - Skincare Fridge Océane Edition 4l",
+    "loja": "68cbcd60-5ce0-4d1a-9490-f00fb05270ae",
+    "tem_ean": true
+   },
+   {
+    "termo": "refrigerador",
+    "nome": "Refrigerador Expositor Philco 211 Litros Vidro Duplo Branco PRE221",
+    "loja": "cb279f6a-4d1d-4a09-837e-51628915e74e",
+    "tem_ean": false
+   },
+   {
+    "termo": "refrigerador",
+    "nome": "Refrigerador Expositor Philco 309 Litros Vidro Duplo Branco PRE319",
+    "loja": "cb279f6a-4d1d-4a09-837e-51628915e74e",
+    "tem_ean": false
+   },
+   {
+    "termo": "refrigerador",
+    "nome": "Refrigerador de Bebidas Gelopar 578 Litros GCB-57VBIN PR",
+    "loja": "cb279f6a-4d1d-4a09-837e-51628915e74e",
+    "tem_ean": false
+   },
+   {
+    "termo": "lavadora",
+    "nome": "Lavadora Semiautomática Itatiaia 10kg Branca Batedor Turbo",
+    "loja": "cb279f6a-4d1d-4a09-837e-51628915e74e",
+    "tem_ean": false
+   },
+   {
+    "termo": "lavadora",
+    "nome": "Lavadora de Roupas 11kg Digital Inverter Samsung Branca WW11T",
+    "loja": "cb279f6a-4d1d-4a09-837e-51628915e74e",
+    "tem_ean": false
+   },
+   {
+    "termo": "lavadora",
+    "nome": "Lavadora de Roupas 11kg Digital Inverter Samsung Inox WW11T",
+    "loja": "cb279f6a-4d1d-4a09-837e-51628915e74e",
+    "tem_ean": false
+   },
+   {
+    "termo": "lava e seca",
+    "nome": "Lava e Seca 11Kg Philco Inverter 16 Programas PLS11C",
+    "loja": "cb279f6a-4d1d-4a09-837e-51628915e74e",
+    "tem_ean": false
+   },
+   {
+    "termo": "lava e seca",
+    "nome": "Kit Lava e Seca 10,5kg Titanium HealthGuard Conectada + Lava Louças 14 Serviços Preta Mide",
+    "loja": "cb279f6a-4d1d-4a09-837e-51628915e74e",
+    "tem_ean": false
+   },
+   {
+    "termo": "lava e seca",
+    "nome": "Lava Louça Electrolux 8 Serviços Preta com Programa Lava e Seca 50 min (LP08E)",
+    "loja": "cb279f6a-4d1d-4a09-837e-51628915e74e",
+    "tem_ean": false
+   },
+   {
+    "termo": "ar condicionado split",
+    "nome": "Ar Condicionado Split Hi-Wall Inverter Gree G-Side 12000 BTUs Frio - 220V",
+    "loja": "cb279f6a-4d1d-4a09-837e-51628915e74e",
+    "tem_ean": false
+   },
+   {
+    "termo": "ar condicionado split",
+    "nome": "Ar Condicionado Split Hi-Wall Inverter Gree Classic 27000 BTUs Só Frio - (220V)",
+    "loja": "cb279f6a-4d1d-4a09-837e-51628915e74e",
+    "tem_ean": false
+   },
+   {
+    "termo": "ar condicionado split",
+    "nome": "Ar Condicionado Split Hi Wall TCL 12.000 BTUs Frio TAC-12CSA1 - 220 Volts",
+    "loja": "cb279f6a-4d1d-4a09-837e-51628915e74e",
+    "tem_ean": false
+   },
+   {
+    "termo": "micro-ondas",
+    "nome": "Micro-ondas Philco 28 Litros Multifunções Branco PMO27BB",
+    "loja": "cb279f6a-4d1d-4a09-837e-51628915e74e",
+    "tem_ean": false
+   },
+   {
+    "termo": "micro-ondas",
+    "nome": "Micro-ondas Philco 20 Litros Espelhado Limpa Fácil PMO23E",
+    "loja": "cb279f6a-4d1d-4a09-837e-51628915e74e",
+    "tem_ean": false
+   },
+   {
+    "termo": "micro-ondas",
+    "nome": "Micro-ondas Philco 33 Litros Pintura Limpa Fácil PMO38E",
+    "loja": "cb279f6a-4d1d-4a09-837e-51628915e74e",
+    "tem_ean": false
+   },
+   {
+    "termo": "smartphone",
+    "nome": "Smartphone Samsung Galaxy A07 128GB, 4GB , Câm. 50MP, Tela 6.7\"- Preto",
+    "loja": "cb279f6a-4d1d-4a09-837e-51628915e74e",
+    "tem_ean": false
+   },
+   {
+    "termo": "smartphone",
+    "nome": "Smartphone Samsung Galaxy A17, 256GB, 8GB RAM, 50MP Tela 6.7\", IP54 - Preto",
+    "loja": "cb279f6a-4d1d-4a09-837e-51628915e74e",
+    "tem_ean": false
+   },
+   {
+    "termo": "smartphone",
+    "nome": "Smartphone Samsung Galaxy A17, 256GB, 8GB RAM, 50MP Tela 6.7\", IP54 - Cinza",
+    "loja": "cb279f6a-4d1d-4a09-837e-51628915e74e",
+    "tem_ean": false
+   },
+   {
+    "termo": "creatina",
+    "nome": "Creatina Pura Probiótica 300g – Creatina Monohidratada",
+    "loja": "fc027f2b-9d79-4600-a02c-caf48d2894bf",
+    "tem_ean": true
+   },
+   {
+    "termo": "creatina",
+    "nome": "Creatina 100% Pura Grow Up 300g – Creatina Monohidratada",
+    "loja": "fc027f2b-9d79-4600-a02c-caf48d2894bf",
+    "tem_ean": false
+   },
+   {
+    "termo": "creatina",
+    "nome": "Creatina (1kg) - Nutrilatina",
+    "loja": "fc027f2b-9d79-4600-a02c-caf48d2894bf",
+    "tem_ean": true
+   },
+   {
+    "termo": "whey protein",
+    "nome": "Iso Whey Zero Lactose DCX 900g – Whey Protein Isolado",
+    "loja": "fc027f2b-9d79-4600-a02c-caf48d2894bf",
+    "tem_ean": true
+   },
+   {
+    "termo": "whey protein",
+    "nome": "100% Whey Max Titanium 900g Pote – Whey Protein Concentrado",
+    "loja": "fc027f2b-9d79-4600-a02c-caf48d2894bf",
+    "tem_ean": true
+   },
+   {
+    "termo": "whey protein",
+    "nome": "Nutri Whey Protein Pouch 900g Baunilha Integralmédica",
+    "loja": "d855f505-7e26-4961-a182-c2139aeadd2c",
+    "tem_ean": true
+   },
+   {
+    "termo": "tenis corrida",
+    "nome": "Massa Corrida Sherwin Williams 25kg - Branca",
+    "loja": "cb279f6a-4d1d-4a09-837e-51628915e74e",
+    "tem_ean": false
+   },
+   {
+    "termo": "tenis corrida",
+    "nome": "Massa Corrida Sherwin Williams 6kg - Branca",
+    "loja": "cb279f6a-4d1d-4a09-837e-51628915e74e",
+    "tem_ean": false
+   },
+   {
+    "termo": "tenis corrida",
+    "nome": "Massa Corrida Sherwin Williams 1,5kg - Branca",
+    "loja": "cb279f6a-4d1d-4a09-837e-51628915e74e",
+    "tem_ean": false
+   },
+   {
+    "termo": "smartwatch",
+    "nome": "Relógio Smartwatch Garmin Vívoactive 6 Branco",
+    "loja": "cb279f6a-4d1d-4a09-837e-51628915e74e",
+    "tem_ean": false
+   },
+   {
+    "termo": "smartwatch",
+    "nome": "Relógio Smartwatch Garmin Vívoactive 6 Rosa",
+    "loja": "cb279f6a-4d1d-4a09-837e-51628915e74e",
+    "tem_ean": false
+   },
+   {
+    "termo": "smartwatch",
+    "nome": "Relógio Smartwatch Samsung Galaxy Watch4 - Pink Gold",
+    "loja": "cb279f6a-4d1d-4a09-837e-51628915e74e",
+    "tem_ean": false
+   },
+   {
+    "termo": "relogio gps",
+    "nome": "GPS Garmin Automotivo Drive 53",
+    "loja": "cb279f6a-4d1d-4a09-837e-51628915e74e",
+    "tem_ean": false
+   },
+   {
+    "termo": "relogio gps",
+    "nome": "Ciclocomputador Garmin com GPS Edge 1050",
+    "loja": "cb279f6a-4d1d-4a09-837e-51628915e74e",
+    "tem_ean": false
+   },
+   {
+    "termo": "relogio gps",
+    "nome": "Relógio Garmin 42mm Forerunner 570 com Monitor Cardíaco de Pulso e GPS - Cinza",
+    "loja": "cb279f6a-4d1d-4a09-837e-51628915e74e",
+    "tem_ean": false
+   }
+  ],
+  "sem preço": [
+   {
+    "termo": "smart tv",
+    "nome": "Suporte Motorizado De Teto Para TV PCYES 43-86 Smart Tuya 45kg PLMSTM02B",
+    "loja": "0f15db57-cb67-47d7-9a8b-666bdc62e7b6",
+    "tem_ean": false
+   },
+   {
+    "termo": "micro-ondas",
+    "nome": "Pincel Micro Aplicador de Silicone - Cotisen",
+    "loja": "c15245fa-268f-4311-a335-45ba3e87e2a3",
+    "tem_ean": true
+   },
+   {
+    "termo": "micro-ondas",
+    "nome": "Cabo PCYES Micro USB para USB A 2.0 50cm PMUAP-05",
+    "loja": "0f15db57-cb67-47d7-9a8b-666bdc62e7b6",
+    "tem_ean": false
+   },
+   {
+    "termo": "micro-ondas",
+    "nome": "Cabo PCYES Micro USB para USB A 2.0 1m PMUAP-1",
+    "loja": "0f15db57-cb67-47d7-9a8b-666bdc62e7b6",
+    "tem_ean": false
+   }
+  ],
+  "fora das categorias do site": [
+   {
+    "termo": "smart tv",
+    "nome": "Palmilha Smart - Unico",
+    "loja": "07365f74-02b7-481f-bb71-98a4929240b6",
+    "tem_ean": true
+   },
+   {
+    "termo": "smart tv",
+    "nome": "Triciclo Smart Fases - Bandeirante",
+    "loja": "d9a040f8-bb54-40d2-804b-150f007305d0",
+    "tem_ean": true
+   },
+   {
+    "termo": "smart tv",
+    "nome": "Termovisor TV-6070 Solden",
+    "loja": "7f241a92-3f89-4346-86ab-babace37ef8a",
+    "tem_ean": false
+   },
+   {
+    "termo": "refrigerador",
+    "nome": "Filtro de Água Electrolux para Refrigerador Water Dispenser",
+    "loja": "e36f5bbb-3e5f-42e2-be4c-6c32dac101c2",
+    "tem_ean": true
+   },
+   {
+    "termo": "refrigerador",
+    "nome": "Filtro de Água para Refrigerador Side by Side 326023173",
+    "loja": "e36f5bbb-3e5f-42e2-be4c-6c32dac101c2",
+    "tem_ean": true
+   },
+   {
+    "termo": "refrigerador",
+    "nome": "Filtro de Água Interno para Refrigerador Electrolux Side By Side",
+    "loja": "e36f5bbb-3e5f-42e2-be4c-6c32dac101c2",
+    "tem_ean": true
+   },
+   {
+    "termo": "lavadora",
+    "nome": "Filtro de Fiapos Lavadora Electrolux LF11 - 41014201",
+    "loja": "e36f5bbb-3e5f-42e2-be4c-6c32dac101c2",
+    "tem_ean": true
+   },
+   {
+    "termo": "lavadora",
+    "nome": "Haste do Filtro de Fiapos Brastemp para Lavadora W10181238",
+    "loja": "e36f5bbb-3e5f-42e2-be4c-6c32dac101c2",
+    "tem_ean": true
+   },
+   {
+    "termo": "lava e seca",
+    "nome": "Hidratante Facial Cerave Pele Seca E Extra Seca 85g",
+    "loja": "6d69265c-6b83-4ff4-916f-95a75057947d",
+    "tem_ean": true
+   },
+   {
+    "termo": "lava e seca",
+    "nome": "Gel Secativo Asepxia Seca Cravos E Espinhas 15g",
+    "loja": "6d69265c-6b83-4ff4-916f-95a75057947d",
+    "tem_ean": true
+   },
+   {
+    "termo": "lava e seca",
+    "nome": "Loção Hidratante Cetaphil Pele Normal E Seca 473ml",
+    "loja": "6d69265c-6b83-4ff4-916f-95a75057947d",
+    "tem_ean": true
+   },
+   {
+    "termo": "micro-ondas",
+    "nome": "As Ondas",
+    "loja": "32f49cb0-40e1-42b7-8b18-d6fffc0e8233",
+    "tem_ean": true
+   },
+   {
+    "termo": "micro-ondas",
+    "nome": "Micro-Habilidades",
+    "loja": "32f49cb0-40e1-42b7-8b18-d6fffc0e8233",
+    "tem_ean": true
+   },
+   {
+    "termo": "micro-ondas",
+    "nome": "Nivelador Micro 100Kg 1/2\" 70MM MICRO III 1/2 VIBRASTOP",
+    "loja": "392fe765-2ba9-47b5-8b41-d2540d6c24b2",
+    "tem_ean": false
+   },
+   {
+    "termo": "whey protein",
+    "nome": "Nutridrink Protein Sem Sabor 350g",
+    "loja": "6d69265c-6b83-4ff4-916f-95a75057947d",
+    "tem_ean": true
+   },
+   {
+    "termo": "whey protein",
+    "nome": "Suplemento Alimentar Nutren Protein Chocolate 400g",
+    "loja": "6d69265c-6b83-4ff4-916f-95a75057947d",
+    "tem_ean": true
+   },
+   {
+    "termo": "whey protein",
+    "nome": "Suplemento Alimentar Nutren Protein Baunilha 800g",
+    "loja": "6d69265c-6b83-4ff4-916f-95a75057947d",
+    "tem_ean": true
+   },
+   {
+    "termo": "tenis corrida",
+    "nome": "Pista De Corrida",
+    "loja": "32f49cb0-40e1-42b7-8b18-d6fffc0e8233",
+    "tem_ean": true
+   },
+   {
+    "termo": "tenis corrida",
+    "nome": "Massa Corrida 25kg Coral",
+    "loja": "e198615b-4c17-4180-b06f-43376f162714",
+    "tem_ean": true
+   },
+   {
+    "termo": "tenis corrida",
+    "nome": "Meu Carro De Corrida Divertido",
+    "loja": "32f49cb0-40e1-42b7-8b18-d6fffc0e8233",
+    "tem_ean": true
+   },
+   {
+    "termo": "relogio gps",
+    "nome": "BALANCA SUSPENSA RELOGIO 25KG",
+    "loja": "7f241a92-3f89-4346-86ab-babace37ef8a",
+    "tem_ean": true
+   },
+   {
+    "termo": "relogio gps",
+    "nome": "Hello Kitty Relogio Digital Kuromi - Fun Divirta-se",
+    "loja": "d9a040f8-bb54-40d2-804b-150f007305d0",
+    "tem_ean": true
+   },
+   {
+    "termo": "relogio gps",
+    "nome": "Hello Kitty Relogio Digital My Melody - Fun Divirta-se",
+    "loja": "d9a040f8-bb54-40d2-804b-150f007305d0",
+    "tem_ean": false
+   }
+  ],
+  "peça ou acessório": [
+   {
+    "termo": "smart tv",
+    "nome": "Mordedor Controle TV Lilás - Elka",
+    "loja": "d9a040f8-bb54-40d2-804b-150f007305d0",
+    "tem_ean": true
+   },
+   {
+    "termo": "smart tv",
+    "nome": "Compressor Smart Air 1,5Hp 220V Pressure",
+    "loja": "7f241a92-3f89-4346-86ab-babace37ef8a",
+    "tem_ean": true
+   },
+   {
+    "termo": "smart tv",
+    "nome": "Compressor Smart Air 1,5Hp 110V Pressure",
+    "loja": "7f241a92-3f89-4346-86ab-babace37ef8a",
+    "tem_ean": true
+   },
+   {
+    "termo": "geladeira",
+    "nome": "Botão Termostato para Geladeira Brastemp",
+    "loja": "e36f5bbb-3e5f-42e2-be4c-6c32dac101c2",
+    "tem_ean": true
+   },
+   {
+    "termo": "geladeira",
+    "nome": "Kit Emergência - Não precisa de geladeira",
+    "loja": "e03cdaaf-233d-4019-9171-0e12be587de0",
+    "tem_ean": true
+   },
+   {
+    "termo": "geladeira",
+    "nome": "Botão Termostato para Geladeira Brastemp BRM47BB",
+    "loja": "e36f5bbb-3e5f-42e2-be4c-6c32dac101c2",
+    "tem_ean": true
+   },
+   {
+    "termo": "refrigerador",
+    "nome": "Termostato Refrigerador Electrolux Df34",
+    "loja": "e36f5bbb-3e5f-42e2-be4c-6c32dac101c2",
+    "tem_ean": true
+   },
+   {
+    "termo": "refrigerador",
+    "nome": "Termostato para Refrigerador Electrolux 41011067",
+    "loja": "e36f5bbb-3e5f-42e2-be4c-6c32dac101c2",
+    "tem_ean": false
+   },
+   {
+    "termo": "refrigerador",
+    "nome": "Placa Potência Refrigerador Electrolux ERF2510",
+    "loja": "e36f5bbb-3e5f-42e2-be4c-6c32dac101c2",
+    "tem_ean": true
+   },
+   {
+    "termo": "lavadora",
+    "nome": "Polia Motor Lavadora Electrolux",
+    "loja": "e36f5bbb-3e5f-42e2-be4c-6c32dac101c2",
+    "tem_ean": true
+   },
+   {
+    "termo": "lavadora",
+    "nome": "Válvula Dupla Lavadora Electrolux 127V",
+    "loja": "e36f5bbb-3e5f-42e2-be4c-6c32dac101c2",
+    "tem_ean": true
+   },
+   {
+    "termo": "lavadora",
+    "nome": "Puxador Porta Lavadora Electrolux LSE11",
+    "loja": "e36f5bbb-3e5f-42e2-be4c-6c32dac101c2",
+    "tem_ean": true
+   },
+   {
+    "termo": "lava e seca",
+    "nome": "Placa de Controle Lava e Seca Electrolux LSE12",
+    "loja": "e36f5bbb-3e5f-42e2-be4c-6c32dac101c2",
+    "tem_ean": true
+   },
+   {
+    "termo": "lava e seca",
+    "nome": "Mangueira Saída para Lava Louça Electrolux LE09X",
+    "loja": "e36f5bbb-3e5f-42e2-be4c-6c32dac101c2",
+    "tem_ean": true
+   },
+   {
+    "termo": "lava e seca",
+    "nome": "Resistência Elétrica para Lava Louças Brastemp W11557305 – 127 Volts",
+    "loja": "e36f5bbb-3e5f-42e2-be4c-6c32dac101c2",
+    "tem_ean": true
+   },
+   {
+    "termo": "ar condicionado split",
+    "nome": "Display Completo Ar Condicionado Split Electrolux Si12f",
+    "loja": "e36f5bbb-3e5f-42e2-be4c-6c32dac101c2",
+    "tem_ean": true
+   },
+   {
+    "termo": "ar condicionado split",
+    "nome": "Placa Potência Ar Condicionado  Split Electrolux VI12R 64501979",
+    "loja": "e36f5bbb-3e5f-42e2-be4c-6c32dac101c2",
+    "tem_ean": true
+   },
+   {
+    "termo": "ar condicionado split",
+    "nome": "Placa de Interface Bivolt para Ar Condicionado Split Consul",
+    "loja": "e36f5bbb-3e5f-42e2-be4c-6c32dac101c2",
+    "tem_ean": true
+   },
+   {
+    "termo": "micro-ondas",
+    "nome": "Placa de Potência Micro-ondas Electrolux MEF33 - Bivolt",
+    "loja": "e36f5bbb-3e5f-42e2-be4c-6c32dac101c2",
+    "tem_ean": true
+   },
+   {
+    "termo": "micro-ondas",
+    "nome": "Micro-ondas de Embutir Mueller 25 Litros Painel Touch Grill Display Digital Preto 220V MMO",
+    "loja": "e36f5bbb-3e5f-42e2-be4c-6c32dac101c2",
+    "tem_ean": true
+   },
+   {
+    "termo": "micro-ondas",
+    "nome": "Mateo Navega Sobre As Ondas - Livro Banho",
+    "loja": "32f49cb0-40e1-42b7-8b18-d6fffc0e8233",
+    "tem_ean": true
+   },
+   {
+    "termo": "smartphone",
+    "nome": "Suporte Celular Smartphone TP Bikers Para Retrovisor Scooter",
+    "loja": "d4f00f2f-a064-4a3e-87a0-83c7589ee65d",
+    "tem_ean": false
+   },
+   {
+    "termo": "tenis corrida",
+    "nome": "Este Livro Não É Só Sobre Corrida",
+    "loja": "32f49cb0-40e1-42b7-8b18-d6fffc0e8233",
+    "tem_ean": true
+   },
+   {
+    "termo": "tenis corrida",
+    "nome": "Suporte e Rede Tenis de Mesa Alicate Ys37205",
+    "loja": "10e15c60-c43b-439c-9d53-373bb4388756",
+    "tem_ean": false
+   },
+   {
+    "termo": "relogio gps",
+    "nome": "Suporte GPS Moto Nh 300 2023+ - Scam",
+    "loja": "d4f00f2f-a064-4a3e-87a0-83c7589ee65d",
+    "tem_ean": true
+   },
+   {
+    "termo": "relogio gps",
+    "nome": "Suporte GPS Moto CB 500X 2016+ - Scam",
+    "loja": "d4f00f2f-a064-4a3e-87a0-83c7589ee65d",
+    "tem_ean": true
+   },
+   {
+    "termo": "relogio gps",
+    "nome": "Suporte GPS Moto BMW C400X 2024+ - Scam",
+    "loja": "d4f00f2f-a064-4a3e-87a0-83c7589ee65d",
+    "tem_ean": true
+   }
+  ],
+  "não é o aparelho completo (nome ou preço)": [
+   {
+    "termo": "smart tv",
+    "nome": "Tomada Antena TV 75 OHMS Composé WEG",
+    "loja": "7f241a92-3f89-4346-86ab-babace37ef8a",
+    "tem_ean": true
+   },
+   {
+    "termo": "geladeira",
+    "nome": "O Que Tem Na Geladeira",
+    "loja": "32f49cb0-40e1-42b7-8b18-d6fffc0e8233",
+    "tem_ean": true
+   },
+   {
+    "termo": "geladeira",
+    "nome": "Geladeira Cookeez Makery Freezy Cakez",
+    "loja": "de93faa0-5a21-46b6-a1eb-ff6ef1c23779",
+    "tem_ean": true
+   },
+   {
+    "termo": "geladeira",
+    "nome": "Geladeira Our Generation Perfectly Fresh",
+    "loja": "de93faa0-5a21-46b6-a1eb-ff6ef1c23779",
+    "tem_ean": true
+   },
+   {
+    "termo": "refrigerador",
+    "nome": "Rodapé Refrigerador Electrolux D44",
+    "loja": "e36f5bbb-3e5f-42e2-be4c-6c32dac101c2",
+    "tem_ean": true
+   },
+   {
+    "termo": "refrigerador",
+    "nome": "Painel Eletrônico Refrigerador Electrolux DF49",
+    "loja": "e36f5bbb-3e5f-42e2-be4c-6c32dac101c2",
+    "tem_ean": true
+   },
+   {
+    "termo": "refrigerador",
+    "nome": "Lâmpada Led para Refrigerador Electrolux",
+    "loja": "e36f5bbb-3e5f-42e2-be4c-6c32dac101c2",
+    "tem_ean": true
+   },
+   {
+    "termo": "lavadora",
+    "nome": "Mecanismo Lavadora Alado compatível Lavadora Mondial 7112103",
+    "loja": "e36f5bbb-3e5f-42e2-be4c-6c32dac101c2",
+    "tem_ean": false
+   },
+   {
+    "termo": "lavadora",
+    "nome": "Polia Transmissão Lavadora Electrolux",
+    "loja": "e36f5bbb-3e5f-42e2-be4c-6c32dac101c2",
+    "tem_ean": true
+   },
+   {
+    "termo": "lavadora",
+    "nome": "Rolete Agitador Lavadora Brastemp",
+    "loja": "e36f5bbb-3e5f-42e2-be4c-6c32dac101c2",
+    "tem_ean": false
+   },
+   {
+    "termo": "lava e seca",
+    "nome": "Pé Nivelador Lava e Seca Electrolux LSE09",
+    "loja": "e36f5bbb-3e5f-42e2-be4c-6c32dac101c2",
+    "tem_ean": true
+   },
+   {
+    "termo": "lava e seca",
+    "nome": "Trava da Porta para Lava e Seca Electrolux 19046400 - 220v",
+    "loja": "e36f5bbb-3e5f-42e2-be4c-6c32dac101c2",
+    "tem_ean": false
+   },
+   {
+    "termo": "lava e seca",
+    "nome": "Timer Lava Louças Enxuta Futura - 127 Volts",
+    "loja": "e36f5bbb-3e5f-42e2-be4c-6c32dac101c2",
+    "tem_ean": false
+   },
+   {
+    "termo": "ar condicionado split",
+    "nome": "Fita de PVC para Instalação de Ar Condicionado Split 10x10cm sem adesivo Preta",
+    "loja": "e36f5bbb-3e5f-42e2-be4c-6c32dac101c2",
+    "tem_ean": false
+   },
+   {
+    "termo": "ar condicionado split",
+    "nome": "Fita de PVC para Instalação de Ar Condicionado Split 10x10cm sem adesivo Branca",
+    "loja": "e36f5bbb-3e5f-42e2-be4c-6c32dac101c2",
+    "tem_ean": true
+   },
+   {
+    "termo": "ar condicionado split",
+    "nome": "Moldura Para Ar Condicionado Branca Molduflex",
+    "loja": "e198615b-4c17-4180-b06f-43376f162714",
+    "tem_ean": true
+   },
+   {
+    "termo": "micro-ondas",
+    "nome": "LOL Surprise! Micro-ondas da Chef",
+    "loja": "de93faa0-5a21-46b6-a1eb-ff6ef1c23779",
+    "tem_ean": true
+   },
+   {
+    "termo": "micro-ondas",
+    "nome": "Homem Micro-Ondas Mulher Fogão A Lenha",
+    "loja": "32f49cb0-40e1-42b7-8b18-d6fffc0e8233",
+    "tem_ean": true
+   },
+   {
+    "termo": "micro-ondas",
+    "nome": "Conjunto de Cozinha com Micro-Ondas - Our Generation",
+    "loja": "de93faa0-5a21-46b6-a1eb-ff6ef1c23779",
+    "tem_ean": true
+   },
+   {
+    "termo": "smartphone",
+    "nome": "Nação Smartphone",
+    "loja": "32f49cb0-40e1-42b7-8b18-d6fffc0e8233",
+    "tem_ean": true
+   },
+   {
+    "termo": "smartphone",
+    "nome": "Mousepad Gamer Ryvel Pink, RGB, Charge (carrega Smartphone), 800x300mm, RY-MP-CG-PK",
+    "loja": "99d04b75-a41a-4c87-a016-543c7e3634f3",
+    "tem_ean": false
+   },
+   {
+    "termo": "smartphone",
+    "nome": "Mousepad Gamer Ryvel White, RGB, Charge (carrega Smartphone), 800x300mm, RY-MP-CG-WT",
+    "loja": "99d04b75-a41a-4c87-a016-543c7e3634f3",
+    "tem_ean": false
+   },
+   {
+    "termo": "whey protein",
+    "nome": "Barra De Proteína Crisp Bar Whey Protein Integralmedica Creme De Coco 45g",
+    "loja": "6d69265c-6b83-4ff4-916f-95a75057947d",
+    "tem_ean": true
+   },
+   {
+    "termo": "whey protein",
+    "nome": "Suplemento Whey Delicious Baunilha Ftw 30g",
+    "loja": "6d69265c-6b83-4ff4-916f-95a75057947d",
+    "tem_ean": true
+   }
+  ]
+ },
+ "idade_cadastro_parado": {
+  "7-30 dias": 545
+ },
+ "validas_por_categoria": {}
+}

@@ -1,0 +1,28 @@
+{
+ "id": "reel-lava-e-seca",
+ "gancho": "Lava e seca *vale a pena?*",
+ "duracao_s": 14.3,
+ "narrado": true,
+ "cenas": [
+  {
+   "foto": "lavadora-frontal",
+   "texto": "Lava e seca *vale a pena?*",
+   "fala": "Lava e seca vale a pena?"
+  },
+  {
+   "foto": "lavadora-frontal",
+   "texto": "Sem varal? *Faz sentido*",
+   "fala": "Para quem não tem varal ou mora em lugar úmido, faz sentido."
+  },
+  {
+   "foto": "lavadora-frontal",
+   "texto": "Secar *gasta bem mais*",
+   "fala": "Mas secar gasta bem mais energia, e a secagem aceita menos roupa que a lavagem."
+  },
+  {
+   "foto": "compra-celular",
+   "texto": "Compare no *Qual Levar*",
+   "fala": "Compare os modelos no Qual Levar."
+  }
+ ]
+}

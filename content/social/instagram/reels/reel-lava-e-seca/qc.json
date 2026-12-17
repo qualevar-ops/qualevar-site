@@ -1,0 +1,17 @@
+{
+ "gerado_em": "2026-12-15T10:21:58.794Z",
+ "slides": {
+  "capa": {
+   "erros": [
+    "contraste 1.0:1: \"Qual Levar\"",
+    "contraste 1.0:1: \"Lava e seca vale a pena?\"",
+    "contraste 1.5:1: \"vale a pena?\"",
+    "fora da área segura: \"Na dúvida, compare.\"",
+    "contraste 1.5:1: \"Na dúvida, compare.\""
+   ],
+   "avisos": [],
+   "corrigido": false,
+   "tentativas": 3
+  }
+ }
+}

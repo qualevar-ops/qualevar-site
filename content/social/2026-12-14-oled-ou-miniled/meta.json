@@ -1,0 +1,36 @@
+{
+ "linha": 3,
+ "slug": "oled-ou-miniled",
+ "data": "2026-12-14",
+ "hora": "12:00",
+ "serie": "O melhor para cada perfil",
+ "fixar": false,
+ "titulo": "",
+ "base": "instagram/posts/oled-ou-miniled",
+ "arquivos": [
+  "slide-01.png",
+  "slide-02.png",
+  "slide-03.png"
+ ],
+ "pin": "slide-01.png",
+ "capa": null,
+ "legendas": {
+  "instagram": "OLED ou Mini LED? Não existe vencedor absoluto: depende da luz da sua sala. 🌙☀️\n\nE na sua casa, a sala é clara ou escura?\n\n🔗 Link na bio\n\n#qualevar #dicasdecompra #comprainteligente #comparativo #tecnologia #casa",
+  "facebook": "OLED ou Mini LED? Não existe vencedor absoluto: depende da luz da sua sala. 🌙☀️\n\nE na sua casa, a sala é clara ou escura?\n\n👉 https://qualevar.com.br/televisores/?utm_source=facebook&utm_medium=social&utm_campaign=oled-ou-miniled",
+  "pinterest": {
+   "titulo": "",
+   "descricao": "OLED ou Mini LED? Não existe vencedor absoluto: depende da luz da sua sala. 🌙☀️ E na sua casa, a sala é clara ou escura?",
+   "link": "https://qualevar.com.br/televisores/?utm_source=pinterest&utm_medium=social&utm_campaign=oled-ou-miniled"
+  },
+  "youtube": {
+   "titulo": " #shorts",
+   "descricao": "OLED ou Mini LED? Não existe vencedor absoluto: depende da luz da sua sala. 🌙☀️\n\nE na sua casa, a sala é clara ou escura?\n\nCompare no Qual Levar: https://qualevar.com.br/televisores/?utm_source=youtube&utm_medium=social&utm_campaign=oled-ou-miniled\n\n#qualevar #dicasdecompra #comprainteligente #comparativo #tecnologia #casa"
+  }
+ },
+ "status": {
+  "instagram": "pendente",
+  "facebook": "pendente",
+  "pinterest": "pendente"
+ },
+ "publicacoes": {}
+}

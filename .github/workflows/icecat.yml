@@ -1,0 +1,43 @@
+name: icecat
+on:
+  workflow_dispatch:
+    inputs:
+      so_imagens:
+        description: "Só fotos das categorias atuais (sem categorias novas)"
+        type: boolean
+        default: false
+      limite:
+        description: "Máximo de modelos por categoria nova"
+        default: "400"
+permissions:
+  contents: write
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Catálogo atual (EANs para casar fotos)
+        run: npm run build || echo "build parcial; seguindo"
+      - name: Fichas e fotos do Open Icecat (mercado Brasil)
+        env:
+          ICECAT_USER: ${{ secrets.ICECAT_USER }}
+          ICECAT_PASS: ${{ secrets.ICECAT_PASS }}
+        run: python3 scripts/icecat.py --limite "${{ inputs.limite }}" ${{ inputs.so_imagens && '--so-imagens' || '' }}
+      - name: Validar
+        run: npm run build && npm test
+      - name: Gravar no ramo de origem
+        run: |
+          git config user.name qualevar-bot
+          git config user.email qualevar-bot@users.noreply.github.com
+          git add -A data/produtos data/imagens ops/icecat-perfil.md
+          git commit -m "icecat: fichas e fotos oficiais (mercado Brasil) [CF-Pages-Skip]" || echo "sem mudancas"
+          git stash -u -q || true
+          git pull --rebase -X theirs origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

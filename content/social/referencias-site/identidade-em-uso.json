@@ -1,0 +1,33 @@
+{
+ "variaveis_css": {
+  "--bg": "#fff",
+  "--soft": "#F3F4F7",
+  "--soft2": "#ECEEF2",
+  "--ink": "#0E1726",
+  "--mute": "#5B6475",
+  "--line": "#E3E7EF",
+  "--brand": "#14243B",
+  "--brand-d": "#0E1726",
+  "--brand-l": "#EDF0F5",
+  "--y": "#FFC83D",
+  "--y-l": "#FFF6DA",
+  "--ok": "#0B8A5C",
+  "--ok-l": "#E6F6EF",
+  "--warn": "#B25E00",
+  "--warn-l": "#FFF3E3",
+  "--r": "16px",
+  "--sh": "0 1px 2px #0e17260d,0 6px 20px #0e17260f",
+  "--navy": "#14243B"
+ },
+ "fonte_titulos": "Archivo, sans-serif",
+ "peso_titulos": "800",
+ "fonte_texto": "Inter, system-ui, sans-serif",
+ "tamanho_texto": "16px",
+ "cor_texto": "rgb(14, 23, 38)",
+ "cor_fundo": "rgb(255, 255, 255)",
+ "cor_links": "rgb(20, 36, 59)",
+ "fontes_carregadas": [
+  "Archivo 100 900",
+  "Inter 100 900"
+ ]
+}

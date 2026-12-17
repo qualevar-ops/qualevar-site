@@ -1,0 +1,34 @@
+name: token-instagram
+# Diagnóstico das permissões do token do Instagram e renovação automática pelo mecanismo oficial da Meta
+# (refresh_access_token, +60 dias), duas vezes por mês. O token nunca aparece em logs nem em arquivos.
+on:
+  schedule:
+    - cron: '13 9 1,15 * *'
+  workflow_dispatch:
+    inputs:
+      acao: {description: 'diagnostico ou renovar', type: choice, options: [diagnostico, renovar], default: diagnostico}
+permissions: {contents: write}
+concurrency: {group: token-instagram, cancel-in-progress: false}
+jobs:
+  token:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - run: npm i --no-save libsodium-wrappers
+      - name: Token
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          GH_SECRETS_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
+        run: node scripts/social/token.mjs ${{ github.event_name == 'schedule' && 'renovar' || inputs.acao }}
+      - name: Gravar
+        run: |
+          git config user.name qualevar-bot
+          git config user.email qualevar-bot@users.noreply.github.com
+          git add content/social/acompanhamento/token.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Instagram: estado do token [CF-Pages-Skip]"
+          git pull -q --rebase -X theirs origin main && git push -q origin HEAD:main

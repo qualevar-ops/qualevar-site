@@ -1,0 +1,37 @@
+{
+ "linha": 3,
+ "slug": "lavadora-quantos-kg",
+ "data": "2026-12-21",
+ "hora": "12:00",
+ "serie": "Não compre antes de saber disso",
+ "fixar": false,
+ "titulo": "Quantos quilos?",
+ "base": "instagram/posts/lavadora-quantos-kg",
+ "arquivos": [
+  "slide-01.png",
+  "slide-02.png",
+  "slide-03.png",
+  "slide-04.png"
+ ],
+ "pin": "slide-01.png",
+ "capa": null,
+ "legendas": {
+  "instagram": "Quantos quilos de lavadora a sua casa precisa? 👕 A faixa prática pelo número de pessoas.\n\n🔗 Link na bio\n\n#qualevar #dicasdecompra #comprainteligente #comparativo #tecnologia #casa",
+  "facebook": "Quantos quilos de lavadora a sua casa precisa? 👕 A faixa prática pelo número de pessoas.\n\n👉 https://qualevar.com.br/lavadoras/escolher/?utm_source=facebook&utm_medium=social&utm_campaign=lavadora-quantos-kg",
+  "pinterest": {
+   "titulo": "Quantos quilos?",
+   "descricao": "Quantos quilos de lavadora a sua casa precisa? 👕 A faixa prática pelo número de pessoas.",
+   "link": "https://qualevar.com.br/lavadoras/escolher/?utm_source=pinterest&utm_medium=social&utm_campaign=lavadora-quantos-kg"
+  },
+  "youtube": {
+   "titulo": "Quantos quilos? #shorts",
+   "descricao": "Quantos quilos de lavadora a sua casa precisa? 👕 A faixa prática pelo número de pessoas.\n\nCompare no Qual Levar: https://qualevar.com.br/lavadoras/escolher/?utm_source=youtube&utm_medium=social&utm_campaign=lavadora-quantos-kg\n\n#qualevar #dicasdecompra #comprainteligente #comparativo #tecnologia #casa"
+  }
+ },
+ "status": {
+  "instagram": "pendente",
+  "facebook": "pendente",
+  "pinterest": "pendente"
+ },
+ "publicacoes": {}
+}

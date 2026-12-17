@@ -1,0 +1,300 @@
+{
+  "id": "televisores",
+  "nome": "Televisores",
+  "nome_singular": "TV",
+  "descricao": "Televisores por tamanho de tela, com consumo oficial e as características declaradas no registro.",
+  "atributos": [
+    {
+      "id": "marca",
+      "label": "Marca",
+      "tipo": "texto",
+      "obrigatorio": true,
+      "origem": "registro"
+    },
+    {
+      "id": "modelo_ui",
+      "label": "Modelo",
+      "tipo": "texto",
+      "obrigatorio": true,
+      "origem": "registro"
+    },
+    {
+      "id": "polegadas",
+      "label": "Tela",
+      "tipo": "numero",
+      "unidade": "polegadas",
+      "obrigatorio": true,
+      "min": 15,
+      "max": 110,
+      "origem": "oficial"
+    },
+    {
+      "id": "kwh_mes",
+      "label": "Consumo (Inmetro)",
+      "tipo": "numero",
+      "unidade": "kWh/mês",
+      "obrigatorio": true,
+      "min": 1,
+      "max": 120,
+      "melhor": "menor",
+      "origem": "oficial"
+    },
+    {
+      "id": "standby_w",
+      "label": "Consumo em espera",
+      "tipo": "numero",
+      "unidade": "W",
+      "origem": "oficial"
+    },
+    {
+      "id": "tensao",
+      "label": "Tensão",
+      "tipo": "texto",
+      "origem": "registro"
+    },
+    {
+      "id": "resolucao",
+      "label": "Resolução",
+      "tipo": "texto",
+      "origem": "declarado"
+    },
+    {
+      "id": "tecnologia",
+      "label": "Tecnologia da tela",
+      "tipo": "texto",
+      "origem": "declarado"
+    },
+    {
+      "id": "sistema",
+      "label": "Sistema",
+      "tipo": "texto",
+      "origem": "declarado"
+    },
+    {
+      "id": "tecnologia_fab",
+      "label": "Tecnologia da tela",
+      "tipo": "texto",
+      "origem": "fabricante"
+    },
+    {
+      "id": "resolucao_fab",
+      "label": "Resolução",
+      "tipo": "texto",
+      "origem": "fabricante"
+    },
+    {
+      "id": "taxa_nativa_hz",
+      "label": "Taxa de atualização nativa",
+      "tipo": "numero",
+      "unidade": "Hz",
+      "melhor": "maior",
+      "origem": "fabricante"
+    },
+    {
+      "id": "taxa_max_hz",
+      "label": "Taxa máxima (jogos/VRR)",
+      "tipo": "numero",
+      "unidade": "Hz",
+      "melhor": "maior",
+      "origem": "fabricante"
+    },
+    {
+      "id": "hdmi_qtd",
+      "label": "Entradas HDMI",
+      "tipo": "numero",
+      "melhor": "maior",
+      "origem": "fabricante"
+    },
+    {
+      "id": "hdmi_120",
+      "label": "HDMI com 4K a 120 Hz ou mais",
+      "tipo": "texto",
+      "origem": "fabricante"
+    },
+    {
+      "id": "vrr",
+      "label": "VRR (taxa variável para jogos)",
+      "tipo": "texto",
+      "origem": "fabricante"
+    },
+    {
+      "id": "allm",
+      "label": "Modo jogo automático (ALLM)",
+      "tipo": "texto",
+      "origem": "fabricante"
+    },
+    {
+      "id": "hdr10p",
+      "label": "HDR10+",
+      "tipo": "texto",
+      "origem": "fabricante"
+    },
+    {
+      "id": "dolby_vision",
+      "label": "Dolby Vision",
+      "tipo": "texto",
+      "origem": "fabricante"
+    },
+    {
+      "id": "dolby_atmos",
+      "label": "Dolby Atmos",
+      "tipo": "texto",
+      "origem": "fabricante"
+    },
+    {
+      "id": "som_w",
+      "label": "Potência de som",
+      "tipo": "numero",
+      "unidade": "W",
+      "melhor": "maior",
+      "origem": "fabricante"
+    },
+    {
+      "id": "sistema_fab",
+      "label": "Sistema operacional",
+      "tipo": "texto",
+      "origem": "fabricante"
+    },
+    {
+      "id": "classe",
+      "label": "Classe Inmetro",
+      "tipo": "texto",
+      "origem": "oficial"
+    },
+    {
+      "id": "brilho_hdr_nits",
+      "label": "Brilho em HDR (janela de 10%)",
+      "tipo": "numero",
+      "unidade": "nits",
+      "melhor": "maior",
+      "origem": "teste"
+    },
+    {
+      "id": "antirreflexo",
+      "label": "Tratamento antirreflexo",
+      "tipo": "texto",
+      "origem": "fabricante"
+    },
+    {
+      "id": "zonas_dimming",
+      "label": "Zonas de escurecimento local",
+      "tipo": "numero",
+      "melhor": "maior",
+      "origem": "fabricante"
+    },
+    {
+      "id": "painel",
+      "label": "Tipo de painel (VA, IPS, OLED)",
+      "tipo": "texto",
+      "origem": "fabricante"
+    }
+  ],
+  "validacoes": [],
+  "variantes": {
+    "chave": [
+      "marca",
+      "polegadas",
+      "kwh_mes"
+    ],
+    "exige_campos": [],
+    "prefixo_modelo_min": 6
+  },
+  "perfil": {
+    "icone": "tv",
+    "titulo": "TV {marca} {polegadas} polegadas {resolucao_tela}",
+    "grupo": {
+      "campos": [
+        "polegadas"
+      ]
+    },
+    "metrica": {
+      "campo": "kwh_mes",
+      "ordem": "asc",
+      "rotulo": "Consumo",
+      "unidade": "kWh/mês",
+      "explicacao": "consumo mensal de energia declarado ao Inmetro"
+    },
+    "desempate": [
+      [
+        "standby_w",
+        "asc"
+      ]
+    ],
+    "consumo_kwh_ano": {
+      "campo": "kwh_mes",
+      "fator": 12
+    },
+    "resumo": [
+      "polegadas",
+      "classe"
+    ],
+    "perguntas": [
+      {
+        "id": "pol",
+        "label": "Tamanho da tela",
+        "campo": "polegadas",
+        "faixas": [
+          [
+            0,
+            32,
+            "até 32\""
+          ],
+          [
+            32,
+            43,
+            "40 a 43\""
+          ],
+          [
+            43,
+            50,
+            "50\""
+          ],
+          [
+            50,
+            55,
+            "55\""
+          ],
+          [
+            55,
+            65,
+            "60 a 65\""
+          ],
+          [
+            65,
+            200,
+            "70\" ou mais"
+          ]
+        ]
+      }
+    ],
+    "termo_loja": "tv {marca} {polegadas} polegadas {modelo}"
+  },
+  "fontes": [
+    {
+      "id": "",
+      "nome": "Inmetro PBE",
+      "url": "",
+      "versao": "",
+      "data_referencia": "",
+      "coletado_em": "",
+      "metodo": "a definir"
+    }
+  ],
+  "afiliados": [
+    "amazon",
+    "mercadolivre",
+    "magalu"
+  ],
+  "quality_gate": {
+    "min_produtos_recomendaveis": 40,
+    "min_marcas": 8,
+    "exige_verificacao_deterministica": true,
+    "max_idade_fonte_dias": 120,
+    "max_inconsistencias_pct": 12,
+    "faixa_metrica": {
+      "min": 0.5,
+      "max": 3,
+      "grupo_minimo": 8
+    }
+  }
+}

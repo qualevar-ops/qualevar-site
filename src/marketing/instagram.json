@@ -1,0 +1,1768 @@
+{
+ "versao": 1,
+ "linha": "Linha visual 3: fotos reais e autorizadas, perguntas, comparações e pouco texto. Fatos de produto só do nome oficial do anúncio ou dos dados do site; sem preço na arte (preço muda).",
+ "hashtags_base": [
+  "#qualevar",
+  "#dicasdecompra",
+  "#comprainteligente",
+  "#comparativo",
+  "#tecnologia",
+  "#casa"
+ ],
+ "posts": [
+  {
+   "id": "fixo-1-o-que-e",
+   "fixado": true,
+   "formato": "carrossel",
+   "link": "/",
+   "legenda": "Muita opção, muita sigla, pouca clareza. O Qual Levar existe para isso: você conta como vai usar e a gente mostra os modelos que fazem sentido, lado a lado, explicando o porquê. A ordem não depende de comissão. 💛\n\nSalve este post e chame a gente quando estiver na dúvida.",
+   "slides": [
+    {
+     "tipo": "capa",
+     "foto": "compra-celular",
+     "selo": "Prazer, Qual Levar",
+     "titulo": "Na dúvida sobre *o que levar?*",
+     "texto": "A gente compara para você escolher melhor.",
+     "arraste": true
+    },
+    {
+     "tipo": "passos",
+     "titulo": "O que a gente faz",
+     "itens": [
+      [
+       "Entende o seu uso",
+       "Família de 4? Joga PS5? Sala clara?"
+      ],
+      [
+       "Compara os modelos",
+       "Lado a lado, com dados oficiais e fichas dos fabricantes"
+      ],
+      [
+       "Explica o porquê",
+       "O que vale a pena e o que é só marketing"
+      ]
+     ]
+    },
+    {
+     "tipo": "frase",
+     "fundo": "escuro",
+     "titulo": "Sem patrocínio *na ordem.*",
+     "texto": "Quando você compra por um link nosso, podemos ganhar uma comissão. Ela nunca muda a recomendação."
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Compare antes de comprar.",
+     "texto": "TVs, geladeiras, lavadoras, ar-condicionado e mais categorias chegando."
+    }
+   ]
+  },
+  {
+   "id": "fixo-2-como-ajudamos",
+   "fixado": true,
+   "formato": "carrossel",
+   "link": "/",
+   "legenda": "Escolher bem não é escolher o mais caro nem o que tem mais recursos. É escolher o que serve para o seu dia a dia. Veja como a gente ajuda 👉\n\nQual produto você está pesquisando agora? Conta aqui nos comentários.",
+   "slides": [
+    {
+     "tipo": "capa",
+     "foto": "sala-tv-clara",
+     "selo": "Como funciona",
+     "titulo": "O mais completo *nem sempre* é o melhor para você.",
+     "arraste": true
+    },
+    {
+     "tipo": "lista",
+     "titulo": "A gente olha para *o seu uso*",
+     "itens": [
+      "Quantas pessoas, que espaço, que rotina",
+      "O que é essencial no seu caso",
+      "O que parece importante, mas *não vale pagar a mais*",
+      "Três opções: a indicada, uma mais simples e uma superior"
+     ]
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Responda 3 perguntas, *veja os modelos.*",
+     "texto": "O assistente do site faz isso em menos de um minuto."
+    }
+   ]
+  },
+  {
+   "id": "fixo-3-como-comparar",
+   "fixado": true,
+   "formato": "carrossel",
+   "link": "/comparar/",
+   "legenda": "Passo a passo para comparar no Qual Levar: escolha a categoria, filtre pelo que importa e marque até 4 modelos para ver lado a lado. As diferenças aparecem destacadas. 🔍",
+   "slides": [
+    {
+     "tipo": "capa",
+     "foto": "sala-tv-moderna",
+     "selo": "Tutorial",
+     "titulo": "Como comparar *em 3 passos*",
+     "arraste": true
+    },
+    {
+     "tipo": "passos",
+     "titulo": "No qualevar.com.br",
+     "itens": [
+      [
+       "Escolha a categoria",
+       "Ou busque do seu jeito: \"tv pra jogar ps5\""
+      ],
+      [
+       "Filtre pelo que importa",
+       "Tamanho, tipo, capacidade, marca"
+      ],
+      [
+       "Marque e compare",
+       "Até 4 modelos lado a lado, com as diferenças em destaque"
+      ]
+     ]
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Bora comparar?",
+     "texto": "Link na bio."
+    }
+   ]
+  },
+  {
+   "id": "airfryer-qual-levaria",
+   "formato": "carrossel",
+   "link": "/",
+   "legenda": "Qual você levaria: dois cestos (5,2 L + 3,1 L) ou um cesto grande de 7,5 L? 🍟\n\nDois cestos ajudam a fazer o prato principal e o acompanhamento ao mesmo tempo. Um cesto grande dá conta de porções maiores de uma vez. Comenta 1 ou 2!",
+   "slides": [
+    {
+     "tipo": "duelo",
+     "titulo": "Qual você *levaria?*",
+     "a": {
+      "ean": "3045380026025",
+      "rotulo": "1",
+      "nome": "Arno Dual",
+      "det": "Dois cestos: 5,2 L + 3,1 L"
+     },
+     "b": {
+      "ean": "3045380025417",
+      "rotulo": "2",
+      "nome": "Arno Mega Digital",
+      "det": "Um cesto de 7,5 L, painel digital"
+     }
+    },
+    {
+     "tipo": "versus",
+     "a": {
+      "foto": "micro-ondas-cozinha",
+      "selo": "Dois cestos",
+      "nome": "Dual"
+     },
+     "b": {
+      "foto": "cozinha-geladeira-amarela",
+      "selo": "Cesto único",
+      "nome": "Grande"
+     },
+     "linhas": [
+      [
+       "Melhor para",
+       "Prato e acompanhamento juntos",
+       "Porções grandes de uma vez"
+      ],
+      [
+       "Atenção",
+       "Cada cesto é menor",
+       "Um alimento por vez"
+      ],
+      [
+       "Pergunte-se",
+       "Cozinho duas coisas juntas?",
+       "Faço muita quantidade?"
+      ]
+     ]
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Na dúvida? *A gente ajuda.*",
+     "texto": "Comenta 1 ou 2 e conta o motivo."
+    }
+   ],
+   "serie": "Qual você levaria?"
+  },
+  {
+   "id": "tv-3-erros",
+   "formato": "carrossel",
+   "link": "/televisores/",
+   "legenda": "Três erros que fazem muita gente se arrepender da TV nova. 📺 Salve para consultar na hora da compra.",
+   "slides": [
+    {
+     "tipo": "capa",
+     "foto": "sala-tv-minimal",
+     "selo": "Não compre antes de ler",
+     "titulo": "3 erros ao escolher *uma TV*",
+     "arraste": true
+    },
+    {
+     "tipo": "lista",
+     "foto": "sala-tv-clara",
+     "titulo": "Fuja destes erros",
+     "itens": [
+      "Escolher o tamanho sem medir a distância do sofá",
+      "Confiar em \"Hz efetivos\": o que vale é a *taxa nativa*",
+      "Pagar por 8K: quase não existe conteúdo"
+     ]
+    },
+    {
+     "tipo": "frase",
+     "fundo": "amarelo",
+     "titulo": "Regra rápida do tamanho",
+     "texto": "Distância em metros × 24 = tamanho confortável em polegadas.\nA 2,5 m: cerca de 60\"."
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Ache a TV certa *para a sua sala.*",
+     "texto": "Assistente com 3 perguntas no site."
+    }
+   ],
+   "serie": "Não compre antes de saber disso"
+  },
+  {
+   "id": "robo-quando-pagar-mais",
+   "formato": "carrossel",
+   "link": "/",
+   "legenda": "Robô aspirador: quando vale pagar mais? 🤖 A grande diferença entre os modelos de entrada e os intermediários costuma ser a navegação. Com mapeamento a laser, o robô sabe onde já limpou e não fica batendo à toa.\n\nVocê tem robô em casa? Ele se perde?",
+   "slides": [
+    {
+     "tipo": "duelo",
+     "titulo": "Quando vale *pagar mais?*",
+     "a": {
+      "ean": "7908222423818",
+      "rotulo": "Básico",
+      "nome": "KaBuM! smart K100",
+      "det": "Limpeza autônoma, *sem app*"
+     },
+     "b": {
+      "ean": "7908222428295",
+      "rotulo": "Superior",
+      "nome": "KaBuM! smart K800 Pro",
+      "det": "*Mapeamento a laser*, base autolimpante"
+     }
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Vale pagar mais *se você…*",
+     "itens": [
+      "Tem vários cômodos e portas",
+      "Quer programar pelo celular",
+      "Não quer esvaziar o depósito toda hora"
+     ]
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Casa pequena e um cômodo?",
+     "texto": "O básico pode resolver. Pense no seu uso antes de pagar mais."
+    }
+   ],
+   "serie": "Vale a diferença?"
+  },
+  {
+   "id": "oled-ou-miniled",
+   "formato": "carrossel",
+   "link": "/televisores/",
+   "legenda": "OLED ou Mini LED? Não existe vencedor absoluto: depende da luz da sua sala. 🌙☀️\n\nE na sua casa, a sala é clara ou escura?",
+   "slides": [
+    {
+     "tipo": "versus",
+     "a": {
+      "foto": "sala-tv-minimal",
+      "selo": "Sala escura",
+      "nome": "OLED"
+     },
+     "b": {
+      "foto": "sala-tv-clara",
+      "selo": "Sala clara",
+      "nome": "Mini LED"
+     },
+     "linhas": [
+      [
+       "Preto",
+       "Perfeito: cada ponto apaga",
+       "Muito bom, por zonas"
+      ],
+      [
+       "Brilho",
+       "Em geral, menor",
+       "Muito alto"
+      ],
+      [
+       "Ideal para",
+       "Filmes e séries à noite",
+       "Esporte e TV de dia"
+      ]
+     ]
+    },
+    {
+     "tipo": "frase",
+     "fundo": "escuro",
+     "titulo": "Sala clara? *Brilho vence.*\nSala escura? *Contraste vence.*"
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Veja as TVs *de cada tecnologia.*",
+     "texto": "Seleções \"OLED para sala escura\" e \"Mini LED para sala clara\" no site."
+    }
+   ],
+   "serie": "O melhor para cada perfil"
+  },
+  {
+   "id": "recursos-que-nao-precisa",
+   "formato": "carrossel",
+   "link": "/televisores/",
+   "legenda": "Recursos que parecem importantes, mas talvez você não precise. 💸 Economizar aqui pode liberar dinheiro para o que faz diferença de verdade (como o tamanho certo).",
+   "slides": [
+    {
+     "tipo": "capa",
+     "foto": "compra-celular",
+     "selo": "Economize",
+     "titulo": "Recursos que *talvez você não precise*",
+     "arraste": true
+    },
+    {
+     "tipo": "lista",
+     "icone": "x",
+     "titulo": "Na TV",
+     "itens": [
+      "8K: quase não há conteúdo",
+      "120 Hz, se você não joga nem vê esporte",
+      "Som \"premium\", se vai usar soundbar"
+     ]
+    },
+    {
+     "tipo": "lista",
+     "icone": "x",
+     "titulo": "Na geladeira",
+     "itens": [
+      "Wi-Fi e painel digital: conveniência, não conservação",
+      "Litros além do que a casa usa"
+     ]
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Pague pelo que *você vai usar.*",
+     "texto": "O site mostra o que não vale pagar a mais em cada caso."
+    }
+   ],
+   "serie": "Recursos que você talvez não precise"
+  },
+  {
+   "id": "notebook-8-ou-16",
+   "formato": "carrossel",
+   "link": "/",
+   "legenda": "Notebook para estudar e trabalhar: 8 GB ou 16 GB de RAM? 💻 Com 8 GB dá para o básico; com navegador cheio de abas, reuniões e planilhas juntas, 16 GB evita travadas.\n\nQuantas abas você deixa abertas? 😅",
+   "slides": [
+    {
+     "tipo": "duelo",
+     "titulo": "8 GB ou 16 GB *de RAM?*",
+     "a": {
+      "ean": "198156745156",
+      "rotulo": "8 GB",
+      "nome": "Lenovo IdeaPad Slim 3i",
+      "det": "Core i5 13420H · 512 GB · 15,3\""
+     },
+     "b": {
+      "ean": "4711474722379",
+      "rotulo": "16 GB",
+      "nome": "Acer Aspire 5",
+      "det": "Ryzen 5 5500U · 512 GB"
+     }
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Quando *16 GB* faz falta",
+     "itens": [
+      "Muitas abas e reuniões ao mesmo tempo",
+      "Planilhas grandes e edição de fotos",
+      "Querer o notebook por mais anos"
+     ]
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Mais memória *ou mais processador?*",
+     "texto": "Conta seu uso nos comentários que a gente responde."
+    }
+   ],
+   "serie": "Vale a diferença?"
+  },
+  {
+   "id": "cafeteira-filtro-ou-espresso",
+   "formato": "carrossel",
+   "link": "/",
+   "legenda": "Time do café coado ou do espresso? ☕ A de filtro faz várias xícaras de uma vez; a espresso com vaporizador faz cappuccino em casa, mas pede mais preparo.\n\nComenta: ☕ coado ou 🥛 cappuccino?",
+   "slides": [
+    {
+     "tipo": "duelo",
+     "titulo": "Coado ou *espresso?*",
+     "a": {
+      "ean": "3045386382750",
+      "rotulo": "Filtro",
+      "nome": "Arno Soleil",
+      "det": "Jarra de 1,25 L, corta-gotas"
+     },
+     "b": {
+      "ean": "3016661174865",
+      "rotulo": "Espresso",
+      "nome": "Arno Espresso Steam & Pump",
+      "det": "Com vaporizador de leite"
+     }
+    },
+    {
+     "tipo": "frase",
+     "fundo": "amarelo",
+     "titulo": "Café para a família toda? *Filtro.*\nCappuccino de cafeteria? *Espresso.*"
+    }
+   ],
+   "serie": "Qual você levaria?"
+  },
+  {
+   "id": "monitor-24-ou-27",
+   "formato": "carrossel",
+   "link": "/",
+   "legenda": "Mesmo modelo, dois tamanhos: 24\" ou 27\"? 🖥️ Na mesa pequena e jogando de perto, 24\" é confortável. Para trabalho com janelas lado a lado e mesa funda, 27\" ajuda.\n\nQual cabe na sua mesa?",
+   "slides": [
+    {
+     "tipo": "duelo",
+     "titulo": "24\" ou 27\"?",
+     "a": {
+      "ean": "7893299950780",
+      "rotulo": "24\"",
+      "nome": "LG UltraGear 24\"",
+      "det": "Full HD · 180 Hz"
+     },
+     "b": {
+      "ean": "7893299950797",
+      "rotulo": "27\"",
+      "nome": "LG UltraGear 27\"",
+      "det": "Full HD · 180 Hz"
+     }
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Antes de escolher",
+     "itens": [
+      "Meça a profundidade da mesa",
+      "Em 27\", Full HD fica menos nítido de perto",
+      "Jogos competitivos: muita gente prefere 24\""
+     ]
+    }
+   ],
+   "serie": "Qual você levaria?"
+  },
+  {
+   "id": "geladeira-familia-4",
+   "formato": "carrossel",
+   "link": "/geladeiras/",
+   "legenda": "Geladeira para uma família de 4: o que olhar antes de comprar. 🧊 Salve para usar no dia da compra!",
+   "slides": [
+    {
+     "tipo": "capa",
+     "foto": "cozinha-geladeira-inox",
+     "selo": "Família de 4",
+     "titulo": "Qual geladeira *levar?*",
+     "arraste": true
+    },
+    {
+     "tipo": "lista",
+     "titulo": "O que olhar",
+     "itens": [
+      "300 a 450 litros costumam atender",
+      "Frost free: nada de descongelar",
+      "Freezer embaixo (inverse) se você congela muito",
+      "Meça o espaço *e a porta* da cozinha"
+     ]
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Veja as indicadas *para família de 4.*",
+     "texto": "Seleção pronta no site."
+    }
+   ],
+   "serie": "O melhor para cada perfil"
+  },
+  {
+   "id": "ar-quantos-btus",
+   "formato": "carrossel",
+   "link": "/ar-condicionado/escolher/",
+   "serie": "Não compre antes de saber disso",
+   "legenda": "Quantos BTUs o seu cômodo precisa? ❄️ Ar fraco não vence o calor e ar grande demais custa mais sem necessidade. Faça a conta em 1 minuto no site.",
+   "slides": [
+    {
+     "tipo": "capa",
+     "foto": "ar-fachada",
+     "selo": "Antes de comprar",
+     "titulo": "Quantos BTUs *para o seu cômodo?*",
+     "arraste": true
+    },
+    {
+     "tipo": "lista",
+     "foto": "ar-fachada",
+     "titulo": "O que entra na conta",
+     "itens": [
+      "Área do cômodo em m²",
+      "Sol direto à tarde",
+      "Quantas pessoas ficam no ambiente",
+      "Aparelhos que esquentam, como TV e computador"
+     ]
+    },
+    {
+     "tipo": "frase",
+     "fundo": "amarelo",
+     "titulo": "Regra prática de um fabricante",
+     "texto": "600 BTU/h por m²\n+600 por pessoa a partir da segunda\n+600 por aparelho\n+1.000 se bate sol"
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Calcule o *seu* no site.",
+     "texto": "Usamos duas regras de fabricantes e mostramos os modelos certos."
+    }
+   ]
+  },
+  {
+   "id": "lava-e-seca-vale-a-pena",
+   "formato": "carrossel",
+   "link": "/lava-e-seca/",
+   "serie": "Recursos que você talvez não precise",
+   "legenda": "Lava e seca vale a pena? Depende de onde você seca a roupa. 👕 Salve para lembrar na hora da compra.",
+   "slides": [
+    {
+     "tipo": "capa",
+     "foto": "lavadora-frontal",
+     "selo": "Antes de comprar",
+     "titulo": "Lava e seca *vale a pena?*",
+     "arraste": true
+    },
+    {
+     "tipo": "lista",
+     "foto": "lavadora-frontal",
+     "titulo": "Faz sentido se você",
+     "itens": [
+      "Não tem varal nem área de serviço",
+      "Mora em lugar úmido",
+      "Precisa de roupa seca no mesmo dia"
+     ]
+    },
+    {
+     "tipo": "lista",
+     "foto": "lavadora-frontal",
+     "titulo": "Costuma não compensar se",
+     "itens": [
+      "Você tem varal",
+      "Quer gastar pouca energia: *secar consome bem mais*",
+      "Lava muita roupa de uma vez: a secagem aceita menos roupa que a lavagem"
+     ]
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Compare os modelos *lado a lado.*",
+     "texto": "Com os dados oficiais do Inmetro."
+    }
+   ]
+  },
+  {
+   "id": "ar-nome-da-linha",
+   "formato": "carrossel",
+   "link": "/ar-condicionado/marcas/",
+   "serie": "Mais caro é melhor?",
+   "legenda": "WindFree, Dual Inverter, Color Adapt… nome de linha é posicionamento comercial. O consumo aparece num número da etiqueta do Inmetro. ❄️",
+   "slides": [
+    {
+     "tipo": "capa",
+     "foto": "ar-fachada",
+     "selo": "Ar-condicionado",
+     "titulo": "Nome da linha *não é eficiência*",
+     "arraste": true
+    },
+    {
+     "tipo": "frase",
+     "fundo": "amarelo",
+     "titulo": "O número que importa",
+     "texto": "IDRS, na etiqueta do Inmetro.\nQuanto maior, menor o consumo no uso real."
+    },
+    {
+     "tipo": "lista",
+     "foto": "ar-fachada",
+     "titulo": "Como comparar",
+     "itens": [
+      "Primeiro, a capacidade certa para o cômodo",
+      "Depois, o IDRS entre modelos da *mesma capacidade*",
+      "Só então marca, linha e recursos"
+     ]
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Linhas de cada marca *comparadas pelo IDRS.*",
+     "texto": "No site, com a fonte de cada linha."
+    }
+   ]
+  },
+  {
+   "id": "ar-quente-ou-so-frio",
+   "formato": "carrossel",
+   "link": "/ar-condicionado/entenda/",
+   "serie": "Vale a diferença?",
+   "legenda": "Só frio ou quente e frio? ❄️🔥 Se o seu inverno pede aquecedor, essa diferença pode valer a pena. Salve para a hora da compra.",
+   "slides": [
+    {
+     "tipo": "capa",
+     "foto": "ar-fachada",
+     "selo": "Ar-condicionado",
+     "titulo": "Só frio ou *quente e frio?*",
+     "arraste": true
+    },
+    {
+     "tipo": "frase",
+     "fundo": "amarelo",
+     "titulo": "Como funciona",
+     "texto": "O quente e frio inverte o ciclo\ne aquece o ambiente no inverno."
+    },
+    {
+     "tipo": "lista",
+     "foto": "ar-fachada",
+     "titulo": "Vale a pena se",
+     "itens": [
+      "O inverno da sua cidade pede aquecedor",
+      "Você quer *um aparelho só* para o ano todo",
+      "Aquece com eficiência maior que a de um aquecedor elétrico comum"
+     ]
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Monte a sua pesquisa *em 1 minuto.*",
+     "texto": "O assistente pergunta se você quer aquecer."
+    }
+   ]
+  },
+  {
+   "id": "geladeira-frost-free",
+   "formato": "carrossel",
+   "link": "/geladeiras/escolher/",
+   "serie": "Recursos que você talvez não precise",
+   "legenda": "Frost Free ou degelo manual? 🧊 Um detalhe que muda a rotina da cozinha.",
+   "slides": [
+    {
+     "tipo": "capa",
+     "foto": "cozinha-geladeira-inox",
+     "selo": "Geladeira",
+     "titulo": "Frost Free ou *degelo manual?*",
+     "arraste": true
+    },
+    {
+     "tipo": "lista",
+     "foto": "geladeira-inox",
+     "titulo": "Frost Free",
+     "itens": [
+      "Não forma gelo nas paredes",
+      "Você *não precisa descongelar*"
+     ]
+    },
+    {
+     "tipo": "lista",
+     "foto": "cozinha-geladeira-amarela",
+     "titulo": "Degelo manual",
+     "itens": [
+      "Exige desligar e descongelar de tempos em tempos",
+      "Comum em modelos de uma porta e frigobares"
+     ]
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Ache a geladeira *para a sua casa.*",
+     "texto": "Pessoas, compras e freezer: 1 minuto no site."
+    }
+   ]
+  },
+  {
+   "id": "tv-para-videogame",
+   "formato": "carrossel",
+   "link": "/televisores/escolher/",
+   "serie": "O melhor para cada perfil",
+   "legenda": "Vai jogar no PS5 ou no Xbox Series X? 🎮 Confira estes 3 itens na ficha antes de comprar a TV.",
+   "slides": [
+    {
+     "tipo": "capa",
+     "foto": "sala-tv-moderna",
+     "selo": "TV para videogame",
+     "titulo": "3 itens que *o gamer confere*",
+     "arraste": true
+    },
+    {
+     "tipo": "lista",
+     "foto": "sala-tv-minimal",
+     "titulo": "Na ficha da TV",
+     "itens": [
+      "*120 Hz nativos*, não \"Hz efetivos\"",
+      "Entrada *HDMI 2.1* com 4K a 120 Hz",
+      "*VRR*: evita cortes na imagem quando o jogo oscila"
+     ]
+    },
+    {
+     "tipo": "frase",
+     "fundo": "amarelo",
+     "titulo": "Por quê",
+     "texto": "Alguns jogos rodam a 120 quadros por segundo em 4K.\nSem esses três itens, a TV não acompanha."
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Filtre só as TVs *que acompanham o console.*",
+     "texto": "Assistente com perguntas sobre o seu console."
+    }
+   ]
+  },
+  {
+   "id": "lavadora-quantos-kg",
+   "formato": "carrossel",
+   "link": "/lavadoras/escolher/",
+   "serie": "Não compre antes de saber disso",
+   "legenda": "Quantos quilos de lavadora a sua casa precisa? 👕 A faixa prática pelo número de pessoas.",
+   "slides": [
+    {
+     "tipo": "capa",
+     "foto": "lavadora-frontal",
+     "selo": "Lavadora",
+     "titulo": "Quantos *quilos?*",
+     "arraste": true
+    },
+    {
+     "tipo": "lista",
+     "foto": "lavadora-frontal",
+     "titulo": "Faixa prática",
+     "itens": [
+      "1 a 2 pessoas: *8 a 12 kg*",
+      "3 a 4 pessoas: *11 a 15 kg*",
+      "5 ou mais: *13 a 20 kg*"
+     ]
+    },
+    {
+     "tipo": "frase",
+     "fundo": "amarelo",
+     "titulo": "Ajuste fino",
+     "texto": "Lava tudo uma vez por semana? Some cerca de 2 kg.\nQuer lavar edredom em casa? 12 kg ou mais."
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Veja os modelos *na sua faixa.*",
+     "texto": "Com dados oficiais de água e energia."
+    }
+   ]
+  },
+  {
+   "id": "micro-ondas-quantos-litros",
+   "formato": "carrossel",
+   "link": "/micro-ondas/escolher/",
+   "serie": "Recursos que você talvez não precise",
+   "legenda": "Micro-ondas grande nem sempre é melhor. 🍽️ O tamanho certo depende do que você coloca dentro.",
+   "slides": [
+    {
+     "tipo": "capa",
+     "foto": "micro-ondas-bancada",
+     "selo": "Micro-ondas",
+     "titulo": "Quantos litros *você precisa?*",
+     "arraste": true
+    },
+    {
+     "tipo": "lista",
+     "foto": "micro-ondas-cozinha",
+     "titulo": "Regra prática",
+     "itens": [
+      "Esquentar pratos individuais: *20 a 25 L*",
+      "Travessas e família: *30 L ou mais*",
+      "Cozinhar receitas: vale *mais potência*"
+     ]
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Compare tamanho, potência *e eficiência.*",
+     "texto": "Dados oficiais do Inmetro."
+    }
+   ]
+  },
+  {
+   "id": "ar-calor-forte",
+   "formato": "carrossel",
+   "link": "/ar-condicionado/entenda/",
+   "serie": "Não compre antes de saber disso",
+   "legenda": "No calorão, o ar-condicionado rende menos. 🌡️ Veja o que conferir se o seu verão passa de 35 °C.",
+   "slides": [
+    {
+     "tipo": "capa",
+     "foto": "ar-fachada",
+     "selo": "Ar-condicionado",
+     "titulo": "No calor forte, *o ar rende menos*",
+     "arraste": true
+    },
+    {
+     "tipo": "frase",
+     "fundo": "amarelo",
+     "titulo": "O que acontece",
+     "texto": "A capacidade cai quando faz muito calor lá fora."
+    },
+    {
+     "tipo": "lista",
+     "foto": "ar-fachada",
+     "titulo": "O que fazer",
+     "itens": [
+      "Verão acima de 35 °C? Prefira modelos que *mantêm mais capacidade*",
+      "O Inmetro mede essa capacidade a 35 °C",
+      "Não compense só comprando BTUs a mais"
+     ]
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Veja quem *aguenta o calor.*",
+     "texto": "No site, com o dado do Inmetro."
+    }
+   ]
+  },
+  {
+   "id": "tv-siglas-nao-sao-degraus",
+   "formato": "carrossel",
+   "link": "/televisores/entenda/",
+   "serie": "Mais caro é melhor?",
+   "legenda": "LED, QLED, QNED, Mini LED, OLED… não é uma escada do pior para o melhor. 📺",
+   "slides": [
+    {
+     "tipo": "capa",
+     "foto": "sala-tv-clara",
+     "selo": "TV",
+     "titulo": "Essas siglas *não são degraus*",
+     "arraste": true
+    },
+    {
+     "tipo": "lista",
+     "foto": "sala-tv-moderna",
+     "titulo": "O que cada uma diz",
+     "itens": [
+      "LED e Mini LED: *a luz de fundo*",
+      "QLED e QNED: *uma camada de cor*",
+      "OLED: *outra tecnologia*, sem luz de fundo"
+     ]
+    },
+    {
+     "tipo": "frase",
+     "fundo": "amarelo",
+     "titulo": "Por isso",
+     "texto": "Uma TV pode ser Mini LED e QLED ao mesmo tempo.\nA tecnologia não garante o resultado."
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Entenda cada sigla *em 1 minuto.*",
+     "texto": "Explicação em três níveis no site."
+    }
+   ]
+  },
+  {
+   "id": "geladeira-estrelas-freezer",
+   "formato": "carrossel",
+   "link": "/geladeiras/entenda/",
+   "serie": "Não compre antes de saber disso",
+   "legenda": "O que significam as estrelas do freezer? ⭐ Faz diferença para quem congela comida por meses.",
+   "slides": [
+    {
+     "tipo": "capa",
+     "foto": "geladeira-inox",
+     "selo": "Geladeira",
+     "titulo": "As *estrelas do freezer*",
+     "arraste": true
+    },
+    {
+     "tipo": "frase",
+     "fundo": "amarelo",
+     "titulo": "Na prática",
+     "texto": "Três estrelas ou mais (-18 °C)\nconservam congelados por meses."
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Filtre pelo *freezer que você usa.*",
+     "texto": "O assistente pergunta quanto você congela."
+    }
+   ]
+  },
+  {
+   "id": "ar-127-ou-220",
+   "formato": "carrossel",
+   "link": "/ar-condicionado/escolher/",
+   "serie": "Não compre antes de saber disso",
+   "legenda": "Antes de escolher o ar, confira a tomada. 🔌",
+   "slides": [
+    {
+     "tipo": "capa",
+     "foto": "ar-fachada",
+     "selo": "Ar-condicionado",
+     "titulo": "127 V ou *220 V?*",
+     "arraste": true
+    },
+    {
+     "tipo": "lista",
+     "foto": "ar-fachada",
+     "titulo": "O que saber",
+     "itens": [
+      "O aparelho precisa da *mesma tensão da tomada*",
+      "A maioria dos modelos é 220 V",
+      "Em 127 V há poucas opções, quase sempre de baixa capacidade"
+     ]
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Filtre pela *sua tensão.*",
+     "texto": "E pela capacidade certa para o cômodo."
+    }
+   ]
+  }
+ ],
+ "reels": [
+  {
+   "id": "reel-oled-miniled",
+   "legenda": "OLED ou Mini LED? Depende da luz da sua sala. Salve e mande para quem vai trocar de TV. 📺",
+   "cenas": [
+    {
+     "foto": "sala-tv-minimal",
+     "texto": "OLED ou Mini LED?",
+     "fala": "O L E D ou Mini LED? Depende da sua sala."
+    },
+    {
+     "foto": "sala-tv-minimal",
+     "texto": "Sala escura: *OLED*",
+     "fala": "Sala escura e filmes à noite: O L E D. Cada ponto apaga sozinho."
+    },
+    {
+     "foto": "sala-tv-clara",
+     "texto": "Sala clara: *Mini LED*",
+     "fala": "Sala clara e esporte de dia: Mini LED, que brilha muito mais."
+    },
+    {
+     "foto": "compra-celular",
+     "texto": "Compare no *Qual Levar*",
+     "fala": "Compare os modelos no Qual Levar. Link na bio."
+    }
+   ],
+   "serie": "O melhor para cada perfil"
+  },
+  {
+   "id": "reel-3-erros-tv",
+   "legenda": "3 erros ao escolher TV. Qual você já cometeu? 😬",
+   "cenas": [
+    {
+     "foto": "sala-tv-moderna",
+     "texto": "3 erros ao comprar *TV*",
+     "fala": "Três erros que fazem você se arrepender da TV nova."
+    },
+    {
+     "foto": "sala-tv-clara",
+     "texto": "1. Não medir *a distância*",
+     "fala": "Um: escolher o tamanho sem medir a distância do sofá."
+    },
+    {
+     "foto": "sala-tv-minimal",
+     "texto": "2. Cair nos *Hz efetivos*",
+     "fala": "Dois: confiar em hertz efetivos. O que vale é a taxa nativa."
+    },
+    {
+     "foto": "sala-tv-moderna",
+     "texto": "3. Pagar por *8K*",
+     "fala": "Três: pagar por oito K. Quase não existe conteúdo."
+    },
+    {
+     "foto": "compra-celular",
+     "texto": "Acerte de primeira: *Qual Levar*",
+     "fala": "Acerte de primeira com o Qual Levar. Link na bio."
+    }
+   ],
+   "serie": "Não compre antes de saber disso"
+  },
+  {
+   "id": "reel-airfryer-tamanho",
+   "legenda": "Air fryer: dois cestos ou um grande? Comenta qual é a sua! 🍟",
+   "cenas": [
+    {
+     "ean": "3045380026025",
+     "texto": "Air fryer: *qual tamanho?*",
+     "fala": "Air fryer: dois cestos ou um cesto grande?"
+    },
+    {
+     "ean": "3045380026025",
+     "texto": "Dois cestos: *5,2 + 3,1 L*",
+     "fala": "Dois cestos fazem o prato e o acompanhamento ao mesmo tempo."
+    },
+    {
+     "ean": "3045380025417",
+     "texto": "Um cesto: *7,5 L*",
+     "fala": "Um cesto grande dá conta de porções maiores de uma vez."
+    },
+    {
+     "foto": "compra-celular",
+     "texto": "Escolha pelo *seu uso*",
+     "fala": "Escolha pelo seu uso. Compare no Qual Levar."
+    }
+   ],
+   "serie": "Qual você levaria?"
+  },
+  {
+   "id": "reel-robo-vale-a-pena",
+   "legenda": "Robô aspirador: o que muda quando você paga mais? 🤖",
+   "cenas": [
+    {
+     "ean": "7908222423818",
+     "texto": "Robô aspirador: *vale pagar mais?*",
+     "fala": "Robô aspirador: quando vale pagar mais?"
+    },
+    {
+     "ean": "7908222423818",
+     "texto": "Básico: *limpa sem mapa*",
+     "fala": "O básico limpa sozinho, mas sem mapa da casa."
+    },
+    {
+     "ean": "7908222428295",
+     "texto": "Superior: *mapeia a laser*",
+     "fala": "Com mapeamento a laser, ele sabe onde já limpou e não se perde."
+    },
+    {
+     "foto": "compra-celular",
+     "texto": "Muitos cômodos? *Vale.*",
+     "fala": "Casa com muitos cômodos? Vale a diferença. Compare no Qual Levar."
+    }
+   ],
+   "serie": "Vale a diferença?"
+  },
+  {
+   "id": "reel-120hz",
+   "legenda": "Você precisa mesmo de uma TV de 120 Hz? 🎮⚽",
+   "cenas": [
+    {
+     "foto": "sala-tv-moderna",
+     "texto": "Você precisa de *120 Hz?*",
+     "fala": "Você precisa mesmo de uma TV de cento e vinte hertz?"
+    },
+    {
+     "foto": "sala-tv-clara",
+     "texto": "PS5 ou Xbox Series: *sim*",
+     "fala": "Se joga no PS cinco ou no Xbox Series, sim."
+    },
+    {
+     "foto": "sala-tv-minimal",
+     "texto": "Novela e streaming: *60 Hz basta*",
+     "fala": "Para novela, notícia e streaming, sessenta hertz dá conta."
+    },
+    {
+     "foto": "compra-celular",
+     "texto": "Economize onde *não precisa*",
+     "fala": "Economize onde não precisa. Compare no Qual Levar."
+    }
+   ],
+   "serie": "Recursos que você talvez não precise"
+  },
+  {
+   "id": "reel-notebook-ram",
+   "legenda": "8 ou 16 GB de RAM no notebook? 💻",
+   "cenas": [
+    {
+     "ean": "198156745156",
+     "texto": "Notebook: *8 ou 16 GB?*",
+     "fala": "Notebook para estudar ou trabalhar: oito ou dezesseis gigas de memória?"
+    },
+    {
+     "ean": "198156745156",
+     "texto": "8 GB: *o básico*",
+     "fala": "Com oito, dá para o básico do dia a dia."
+    },
+    {
+     "ean": "4711474722379",
+     "texto": "16 GB: *sem travar*",
+     "fala": "Com muitas abas, reuniões e planilhas juntas, dezesseis evita travadas."
+    },
+    {
+     "foto": "compra-celular",
+     "texto": "Escolha pelo *seu uso*",
+     "fala": "Escolha pelo seu uso. Qual Levar, link na bio."
+    }
+   ],
+   "serie": "Vale a diferença?"
+  },
+  {
+   "id": "reel-ar-btus",
+   "link": "/ar-condicionado/escolher/",
+   "legenda": "Quantos BTUs? A conta tem quatro ingredientes. ❄️ Comenta a área do seu quarto!",
+   "serie": "Não compre antes de saber disso",
+   "cenas": [
+    {
+     "foto": "ar-fachada",
+     "texto": "Quantos *BTUs?*",
+     "fala": "Quantos BTUs o seu cômodo precisa?"
+    },
+    {
+     "foto": "ar-fachada",
+     "texto": "Área, sol, pessoas *e aparelhos*",
+     "fala": "A conta leva a área, o sol, as pessoas e os aparelhos que esquentam o ambiente."
+    },
+    {
+     "foto": "ar-fachada",
+     "texto": "Mais BTU *não é melhor*",
+     "fala": "Mais capacidade não é melhor. O ideal é a capacidade comercial logo acima da estimativa."
+    },
+    {
+     "foto": "compra-celular",
+     "texto": "Calcule no *Qual Levar*",
+     "fala": "Calcule em um minuto no Qual Levar."
+    }
+   ]
+  },
+  {
+   "id": "reel-lava-e-seca",
+   "link": "/lava-e-seca/",
+   "legenda": "Lava e seca: para quem vale e para quem não vale. 👕",
+   "serie": "Recursos que você talvez não precise",
+   "cenas": [
+    {
+     "foto": "lavadora-frontal",
+     "texto": "Lava e seca *vale a pena?*",
+     "fala": "Lava e seca vale a pena?"
+    },
+    {
+     "foto": "lavadora-frontal",
+     "texto": "Sem varal? *Faz sentido*",
+     "fala": "Para quem não tem varal ou mora em lugar úmido, faz sentido."
+    },
+    {
+     "foto": "lavadora-frontal",
+     "texto": "Secar *gasta bem mais*",
+     "fala": "Mas secar gasta bem mais energia, e a secagem aceita menos roupa que a lavagem."
+    },
+    {
+     "foto": "compra-celular",
+     "texto": "Compare no *Qual Levar*",
+     "fala": "Compare os modelos no Qual Levar."
+    }
+   ]
+  },
+  {
+   "id": "reel-tv-siglas",
+   "link": "/televisores/entenda/",
+   "legenda": "LED, QLED, Mini LED, OLED: não é escada! 📺",
+   "serie": "Mais caro é melhor?",
+   "cenas": [
+    {
+     "foto": "sala-tv-moderna",
+     "texto": "Essas siglas *não são degraus*",
+     "fala": "LED, QLED, Mini LED e OLED não são degraus de uma escada."
+    },
+    {
+     "foto": "sala-tv-clara",
+     "texto": "Luz de fundo *ou camada de cor*",
+     "fala": "Algumas falam da luz de fundo, outras de uma camada de cor. O OLED é outra tecnologia."
+    },
+    {
+     "foto": "sala-tv-minimal",
+     "texto": "O resultado *depende do modelo*",
+     "fala": "A tecnologia não garante o resultado. Depende de como cada modelo foi feito."
+    },
+    {
+     "foto": "compra-celular",
+     "texto": "Entenda no *Qual Levar*",
+     "fala": "Entenda cada sigla no Qual Levar."
+    }
+   ]
+  },
+  {
+   "id": "reel-geladeira-frost-free",
+   "link": "/geladeiras/escolher/",
+   "legenda": "Cansou de descongelar a geladeira? 🧊",
+   "serie": "Recursos que você talvez não precise",
+   "cenas": [
+    {
+     "foto": "cozinha-geladeira-inox",
+     "texto": "Frost Free *ou degelo manual?*",
+     "fala": "Frost Free ou degelo manual?"
+    },
+    {
+     "foto": "geladeira-inox",
+     "texto": "Frost Free: *sem gelo nas paredes*",
+     "fala": "A Frost Free não forma gelo nas paredes. Você não precisa descongelar."
+    },
+    {
+     "foto": "cozinha-geladeira-amarela",
+     "texto": "Manual: *descongelar de tempos em tempos*",
+     "fala": "No degelo manual, é preciso desligar e descongelar de tempos em tempos."
+    },
+    {
+     "foto": "compra-celular",
+     "texto": "Escolha no *Qual Levar*",
+     "fala": "Escolha a sua no Qual Levar."
+    }
+   ]
+  },
+  {
+   "id": "reel-tv-distancia",
+   "link": "/televisores/",
+   "capa": "Sua TV está do *tamanho certo*?",
+   "legenda": "Tamanho de TV não é gosto: é distância. Para 4K, uma faixa confortável fica entre tamanho÷33 e tamanho÷24 (em metros). Nas páginas de cada tamanho no site tem a conta pronta. 📺",
+   "hashtags": [
+    "#qualevar",
+    "#smarttv",
+    "#dicasdecompra",
+    "#casa",
+    "#televisao"
+   ],
+   "serie": "Antes de comprar",
+   "cenas": [
+    {
+     "foto": "sala-tv-clara",
+     "texto": "Sua TV está do *tamanho certo?*",
+     "fala": "Sua TV está do tamanho certo?",
+     "seg": 2.4
+    },
+    {
+     "foto": "sala-tv-moderna",
+     "texto": "Não é gosto. *É distância.*",
+     "fala": "Não é questão de gosto. É questão de distância.",
+     "seg": 2.4
+    },
+    {
+     "foto": "sala-tv-minimal",
+     "texto": "55\" 4K: sofá entre *1,7 e 2,3 m*",
+     "fala": "Uma TV quatro K de cinquenta e cinco polegadas fica confortável com o sofá entre um metro e setenta e dois metros e trinta.",
+     "seg": 3.2
+    },
+    {
+     "foto": "sala-tv-clara",
+     "texto": "Sofá mais longe? *Suba o tamanho*",
+     "fala": "Sofá mais longe? Vale subir o tamanho.",
+     "seg": 2.4
+    },
+    {
+     "foto": "compra-celular",
+     "texto": "A conta de cada tamanho está no *Qual Levar*",
+     "fala": "A conta de cada tamanho está no Qual Levar.",
+     "seg": 2.6
+    }
+   ]
+  },
+  {
+   "id": "reel-ar-inverter",
+   "link": "/ar-condicionado/",
+   "capa": "Inverter economiza *sempre*?",
+   "legenda": "O inverter ajusta a velocidade do compressor em vez de ficar liga-desliga. A economia aparece mais em quem usa o ar muitas horas por dia. Antes, acerte os BTUs para o seu cômodo. ❄️",
+   "hashtags": [
+    "#qualevar",
+    "#arcondicionado",
+    "#inverter",
+    "#economiadeenergia",
+    "#dicasdecompra"
+   ],
+   "serie": "Antes de comprar",
+   "cenas": [
+    {
+     "foto": "ar-parede",
+     "texto": "Inverter economiza *sempre?*",
+     "fala": "Ar-condicionado inverter economiza sempre?",
+     "seg": 2.4
+    },
+    {
+     "foto": "ar-fachada",
+     "texto": "Comum: *liga e desliga*",
+     "fala": "O modelo comum liga e desliga o compressor o tempo todo.",
+     "seg": 2.6
+    },
+    {
+     "foto": "ar-parede",
+     "texto": "Inverter: *ajusta a velocidade*",
+     "fala": "O inverter ajusta a velocidade e mantém a temperatura.",
+     "seg": 2.6
+    },
+    {
+     "foto": "ar-fachada",
+     "texto": "Usa muitas horas? *Aí compensa mais*",
+     "fala": "A diferença aparece mais para quem usa muitas horas por dia.",
+     "seg": 2.8
+    },
+    {
+     "foto": "compra-celular",
+     "texto": "Antes de tudo: *BTUs certos*",
+     "fala": "E antes de tudo, acerte os BTUs. Compare no Qual Levar.",
+     "seg": 2.6
+    }
+   ]
+  },
+  {
+   "id": "reel-tv-hdmi-games",
+   "link": "/televisores/",
+   "capa": "PS5 na TV nova? *Confira isto*",
+   "legenda": "Para jogar em 4K a 120 quadros por segundo, a TV precisa de taxa nativa de 120 Hz e entrada HDMI 2.1. \"Motion rate\" e números de marketing não são a mesma coisa. 🎮",
+   "hashtags": [
+    "#qualevar",
+    "#ps5",
+    "#xboxseries",
+    "#smarttv",
+    "#gamer"
+   ],
+   "serie": "Antes de comprar",
+   "cenas": [
+    {
+     "foto": "sala-tv-moderna",
+     "texto": "PS5 na TV nova? *Confira isto*",
+     "fala": "Vai ligar o PS cinco na TV nova? Confira isto.",
+     "seg": 2.4
+    },
+    {
+     "foto": "sala-tv-minimal",
+     "texto": "1. Taxa *nativa* de 120 Hz",
+     "fala": "Primeiro: taxa nativa de cento e vinte hertz.",
+     "seg": 2.4
+    },
+    {
+     "foto": "sala-tv-clara",
+     "texto": "2. Entrada *HDMI 2.1*",
+     "fala": "Segundo: entrada HDMI dois ponto um.",
+     "seg": 2.4
+    },
+    {
+     "foto": "sala-tv-moderna",
+     "texto": "\"Motion rate\" *não é taxa nativa*",
+     "fala": "Motion rate é número de marketing. Não é taxa nativa.",
+     "seg": 2.8
+    },
+    {
+     "foto": "compra-celular",
+     "texto": "Filtre por *120 Hz nativo* no Qual Levar",
+     "fala": "No Qual Levar dá para filtrar por cento e vinte hertz nativo.",
+     "seg": 2.6
+    }
+   ]
+  },
+  {
+   "id": "reel-geladeira-etiqueta",
+   "link": "/geladeiras/",
+   "capa": "Mesmo tamanho, *conta de luz diferente*",
+   "legenda": "Duas geladeiras do mesmo tamanho podem gastar bem diferente. A etiqueta do Inmetro mostra o consumo em kWh por mês: compare esse número, não só a letra da classe. 🧊",
+   "hashtags": [
+    "#qualevar",
+    "#geladeira",
+    "#contadeluz",
+    "#economiadeenergia",
+    "#casa"
+   ],
+   "serie": "Antes de comprar",
+   "cenas": [
+    {
+     "foto": "cozinha-geladeira-inox",
+     "texto": "Mesmo tamanho, *conta diferente*",
+     "fala": "Duas geladeiras do mesmo tamanho podem gastar bem diferente.",
+     "seg": 2.6
+    },
+    {
+     "foto": "geladeira-inox",
+     "texto": "Olhe a *etiqueta do Inmetro*",
+     "fala": "Olhe a etiqueta do Inmetro.",
+     "seg": 2.2
+    },
+    {
+     "foto": "cozinha-geladeira-amarela",
+     "texto": "O número que importa: *kWh/mês*",
+     "fala": "O número que importa é o consumo em quilowatt-hora por mês.",
+     "seg": 2.8
+    },
+    {
+     "foto": "geladeira-inox",
+     "texto": "Não só a *letra da classe*",
+     "fala": "Não compare só a letra da classe.",
+     "seg": 2.2
+    },
+    {
+     "foto": "compra-celular",
+     "texto": "Consumo lado a lado no *Qual Levar*",
+     "fala": "No Qual Levar o consumo aparece lado a lado.",
+     "seg": 2.6
+    }
+   ]
+  },
+  {
+   "id": "reel-micro-ondas-litros",
+   "link": "/micro-ondas/",
+   "capa": "20 ou 30 litros: *qual micro-ondas?*",
+   "legenda": "Antes dos litros, meça duas coisas: o espaço na bancada (com folga para ventilação, conforme o manual) e a travessa que você mais usa. O prato giratório precisa caber nela. 🍲",
+   "hashtags": [
+    "#qualevar",
+    "#microondas",
+    "#cozinha",
+    "#dicasdecompra",
+    "#casa"
+   ],
+   "serie": "Antes de comprar",
+   "cenas": [
+    {
+     "foto": "micro-ondas-bancada",
+     "texto": "20 ou 30 litros: *qual levar?*",
+     "fala": "Micro-ondas de vinte ou de trinta litros?",
+     "seg": 2.4
+    },
+    {
+     "foto": "micro-ondas-cozinha",
+     "texto": "Meça a *bancada* primeiro",
+     "fala": "Primeiro, meça a bancada, com a folga de ventilação do manual.",
+     "seg": 2.6
+    },
+    {
+     "foto": "micro-ondas-bancada",
+     "texto": "Sua travessa cabe no *prato giratório?*",
+     "fala": "Depois, veja se a sua travessa cabe no prato giratório.",
+     "seg": 2.6
+    },
+    {
+     "foto": "micro-ondas-cozinha",
+     "texto": "Só esquentar? *Menor resolve*",
+     "fala": "Se é só para esquentar, um menor resolve.",
+     "seg": 2.2
+    },
+    {
+     "foto": "compra-celular",
+     "texto": "Medidas e litros no *Qual Levar*",
+     "fala": "Medidas e litros de cada modelo estão no Qual Levar.",
+     "seg": 2.6
+    }
+   ]
+  },
+  {
+   "id": "reel-lavadora-kg",
+   "link": "/lavadoras/",
+   "capa": "Os kg da lavadora *não são o que parece*",
+   "legenda": "A capacidade em kg da lavadora se refere a roupa seca. Edredom e cobertor ocupam muito volume, por isso quem lava peças grandes em casa costuma precisar de mais capacidade. 👕",
+   "hashtags": [
+    "#qualevar",
+    "#lavadora",
+    "#maquinadelavar",
+    "#casa",
+    "#dicasdecompra"
+   ],
+   "serie": "Antes de comprar",
+   "cenas": [
+    {
+     "foto": "lavadora-frontal",
+     "texto": "Os kg da lavadora *não são o que parece*",
+     "fala": "Os quilos da lavadora não são o que parece.",
+     "seg": 2.6
+    },
+    {
+     "foto": "lavadora-frontal",
+     "texto": "Capacidade = *roupa seca*",
+     "fala": "A capacidade se refere a roupa seca.",
+     "seg": 2.2
+    },
+    {
+     "foto": "compra-celular",
+     "texto": "Edredom ocupa *muito volume*",
+     "fala": "Edredom e cobertor ocupam muito volume.",
+     "seg": 2.4
+    },
+    {
+     "foto": "lavadora-frontal",
+     "texto": "Lava peças grandes? *Suba a capacidade*",
+     "fala": "Se lava peças grandes em casa, suba a capacidade.",
+     "seg": 2.6
+    },
+    {
+     "foto": "compra-celular",
+     "texto": "Compare por kg no *Qual Levar*",
+     "fala": "Compare por capacidade no Qual Levar.",
+     "seg": 2.4
+    }
+   ]
+  },
+  {
+   "id": "reel-transparencia",
+   "link": "/",
+   "capa": "Por que não existe *\"a melhor TV\"* aqui",
+   "legenda": "No Qual Levar a ordem dos modelos vem dos dados e do seu uso. Quando você compra por um link, a loja pode nos pagar comissão, e isso não muda a posição de nenhum produto. Preço só aparece quando foi confirmado. 🔎",
+   "hashtags": [
+    "#qualevar",
+    "#comprainteligente",
+    "#dicasdecompra",
+    "#transparencia"
+   ],
+   "serie": "Como o Qual Levar funciona",
+   "cenas": [
+    {
+     "foto": "compra-celular",
+     "texto": "Por que não existe *\"a melhor TV\"*",
+     "fala": "Por que no Qual Levar não existe a melhor TV?",
+     "seg": 2.6
+    },
+    {
+     "foto": "sala-tv-clara",
+     "texto": "Existe a melhor *para o seu uso*",
+     "fala": "Existe a melhor para o seu uso.",
+     "seg": 2.2
+    },
+    {
+     "foto": "compra-celular",
+     "texto": "Comissão *não muda o ranking*",
+     "fala": "Se a loja paga comissão, isso não muda a posição de nenhum produto.",
+     "seg": 2.8
+    },
+    {
+     "foto": "sala-tv-minimal",
+     "texto": "Preço só *quando confirmado*",
+     "fala": "E preço só aparece quando foi confirmado.",
+     "seg": 2.4
+    },
+    {
+     "foto": "compra-celular",
+     "texto": "Na dúvida, *compare.*",
+     "fala": "Na dúvida, compare.",
+     "seg": 2.2
+    }
+   ]
+  }
+ ],
+ "destaques": [
+  {
+   "id": "comece-aqui",
+   "nome": "Comece aqui",
+   "fundo": "amarelo",
+   "svg": "<path d='M5 12l5 5L20 7'/>"
+  },
+  {
+   "id": "compare",
+   "nome": "Compare",
+   "fundo": "escuro",
+   "svg": "<rect x='3' y='5' width='7' height='14' rx='2'/><rect x='14' y='5' width='7' height='14' rx='2'/>"
+  },
+  {
+   "id": "tech",
+   "nome": "Tech",
+   "fundo": "amarelo",
+   "svg": "<rect x='3' y='5' width='18' height='12' rx='2'/><path d='M8 21h8M12 17v4'/>"
+  },
+  {
+   "id": "casa",
+   "nome": "Casa",
+   "fundo": "escuro",
+   "svg": "<path d='M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z'/>"
+  },
+  {
+   "id": "guias",
+   "nome": "Guias",
+   "fundo": "amarelo",
+   "svg": "<path d='M4 5h6a2 2 0 0 1 2 2v12a2 2 0 0 0-2-2H4zM20 5h-6a2 2 0 0 0-2 2v12a2 2 0 0 1 2-2h6z'/>"
+  },
+  {
+   "id": "sobre",
+   "nome": "Sobre",
+   "fundo": "escuro",
+   "svg": "<circle cx='12' cy='12' r='9'/><path d='M12 11v6M12 7.5v.5'/>"
+  }
+ ],
+ "series": [
+  {
+   "nome": "Qual você levaria?",
+   "dia": "quarta",
+   "formato": "carrossel duelo + enquete nos Stories"
+  },
+  {
+   "nome": "Vale a diferença?",
+   "dia": "terça",
+   "formato": "Reel ou carrossel: básico x superior"
+  },
+  {
+   "nome": "Não compre antes de saber disso",
+   "dia": "sexta",
+   "formato": "carrossel de erros/checklist"
+  },
+  {
+   "nome": "Mais caro é melhor?",
+   "dia": "quinzenal",
+   "formato": "carrossel: o que o preço a mais compra"
+  },
+  {
+   "nome": "O melhor para cada perfil",
+   "dia": "segunda",
+   "formato": "carrossel ou Reel por tipo de uso"
+  },
+  {
+   "nome": "Recursos que você talvez não precise",
+   "dia": "quinzenal",
+   "formato": "carrossel/Reel de economia"
+  },
+  {
+   "nome": "Achados da semana",
+   "dia": "sábado",
+   "formato": "carrossel com preço verificado, data da verificação e aviso de que pode mudar; só com oferta confirmada no feed do parceiro"
+  }
+ ],
+ "regras_preco": "Preço só com oferta confirmada no feed oficial do parceiro, exibindo data e hora da verificação e o aviso 'preço pode mudar; confira na loja'. Sem oferta confirmada, sem preço.",
+ "agenda": [
+  {
+   "data": "2026-12-07",
+   "hora": "00:00",
+   "id": "fixo-1-o-que-e"
+  },
+  {
+   "data": "2026-12-07",
+   "hora": "00:00",
+   "id": "fixo-2-como-ajudamos"
+  },
+  {
+   "data": "2026-12-07",
+   "hora": "00:00",
+   "id": "fixo-3-como-comparar"
+  },
+  {
+   "data": "2026-12-08",
+   "hora": "19:00",
+   "id": "reel-oled-miniled"
+  },
+  {
+   "data": "2026-12-09",
+   "hora": "12:00",
+   "id": "airfryer-qual-levaria"
+  },
+  {
+   "data": "2026-12-10",
+   "hora": "19:00",
+   "id": "ar-quantos-btus"
+  },
+  {
+   "data": "2026-12-11",
+   "hora": "12:00",
+   "id": "tv-3-erros"
+  },
+  {
+   "data": "2026-12-12",
+   "hora": "19:00",
+   "id": "reel-3-erros-tv"
+  },
+  {
+   "data": "2026-12-13",
+   "hora": "12:00",
+   "id": "ar-quente-ou-so-frio"
+  },
+  {
+   "data": "2026-12-13",
+   "hora": "19:00",
+   "id": "reel-ar-btus"
+  },
+  {
+   "data": "2026-12-14",
+   "hora": "12:00",
+   "id": "oled-ou-miniled"
+  },
+  {
+   "data": "2026-12-15",
+   "hora": "12:00",
+   "id": "lava-e-seca-vale-a-pena"
+  },
+  {
+   "data": "2026-12-15",
+   "hora": "19:00",
+   "id": "reel-tv-distancia"
+  },
+  {
+   "data": "2026-12-16",
+   "hora": "12:00",
+   "id": "ar-nome-da-linha"
+  },
+  {
+   "data": "2026-12-16",
+   "hora": "19:00",
+   "id": "reel-ar-inverter"
+  },
+  {
+   "data": "2026-12-17",
+   "hora": "12:00",
+   "id": "recursos-que-nao-precisa"
+  },
+  {
+   "data": "2026-12-17",
+   "hora": "19:00",
+   "id": "reel-120hz"
+  },
+  {
+   "data": "2026-12-18",
+   "hora": "12:00",
+   "id": "tv-para-videogame"
+  },
+  {
+   "data": "2026-12-18",
+   "hora": "19:00",
+   "id": "reel-tv-hdmi-games"
+  },
+  {
+   "data": "2026-12-19",
+   "hora": "12:00",
+   "id": "geladeira-frost-free"
+  },
+  {
+   "data": "2026-12-19",
+   "hora": "19:00",
+   "id": "reel-geladeira-etiqueta"
+  },
+  {
+   "data": "2026-12-20",
+   "hora": "19:00",
+   "id": "reel-transparencia"
+  },
+  {
+   "data": "2026-12-21",
+   "hora": "12:00",
+   "id": "lavadora-quantos-kg"
+  },
+  {
+   "data": "2026-12-22",
+   "hora": "12:00",
+   "id": "micro-ondas-quantos-litros"
+  },
+  {
+   "data": "2026-12-22",
+   "hora": "19:00",
+   "id": "reel-micro-ondas-litros"
+  },
+  {
+   "data": "2026-12-23",
+   "hora": "12:00",
+   "id": "ar-calor-forte"
+  },
+  {
+   "data": "2026-12-23",
+   "hora": "19:00",
+   "id": "reel-lavadora-kg"
+  },
+  {
+   "data": "2026-12-26",
+   "hora": "12:00",
+   "id": "tv-siglas-nao-sao-degraus"
+  },
+  {
+   "data": "2026-12-26",
+   "hora": "19:00",
+   "id": "reel-tv-siglas"
+  },
+  {
+   "data": "2026-12-27",
+   "hora": "12:00",
+   "id": "geladeira-estrelas-freezer"
+  },
+  {
+   "data": "2026-12-27",
+   "hora": "19:00",
+   "id": "reel-geladeira-frost-free"
+  },
+  {
+   "data": "2026-12-28",
+   "hora": "12:00",
+   "id": "geladeira-familia-4"
+  },
+  {
+   "data": "2026-12-29",
+   "hora": "12:00",
+   "id": "ar-127-ou-220"
+  },
+  {
+   "data": "2026-12-29",
+   "hora": "19:00",
+   "id": "reel-lava-e-seca"
+  }
+ ]
+}

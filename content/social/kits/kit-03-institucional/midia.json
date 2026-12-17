@@ -1,0 +1,151 @@
+{
+ "versao": 1,
+ "arquivos": {
+  "feed/01/slide-01.envio.1080.jpg": {
+   "sha256": "d3cb3c26780da2f27035a97de453da118af0b02108cf083c7bdc6ccfd133580e",
+   "bytes": 183493,
+   "mime": "image/jpeg",
+   "src_sha256": "f8c8ff115d84806df6badb5b623e16847553d80384319e4705deb8958d21fe95",
+   "w": 1080,
+   "h": 1350
+  },
+  "feed/01/slide-02.envio.1080.jpg": {
+   "sha256": "3e104f33ddc289f367f30f5275ab74e8536e01bb805ee4b10e7879b59d709b04",
+   "bytes": 188343,
+   "mime": "image/jpeg",
+   "src_sha256": "12ceeeb650e1ed0aadf1278631f9c733aa0a1cb110fc43aac3cc2dd19850ffab",
+   "w": 1080,
+   "h": 1350
+  },
+  "feed/01/slide-03.envio.1080.jpg": {
+   "sha256": "6897782d8362d33c03f880cefb05260960cbdad801feebff924a024e17971c3a",
+   "bytes": 216607,
+   "mime": "image/jpeg",
+   "src_sha256": "1d57c0b2b5adbfc40e4a2d4489541613ba1dab3c8f31fc058140e5a3c01798d6",
+   "w": 1080,
+   "h": 1350
+  },
+  "feed/01/slide-04.envio.1080.jpg": {
+   "sha256": "c704b32e98d6a7c57a56c59fb4d4f00a616b896c915c9c2e6f27e3cef3b5fbc5",
+   "bytes": 196234,
+   "mime": "image/jpeg",
+   "src_sha256": "62732ccd5c006919ca167de2b9ccba1ce89724528c8945f8e3761556bc12247f",
+   "w": 1080,
+   "h": 1350
+  },
+  "feed/01/slide-05.envio.1080.jpg": {
+   "sha256": "45f796e15b2f6912746b0d29b97381582efaddffe7fbe3155e9669453ac87a86",
+   "bytes": 165169,
+   "mime": "image/jpeg",
+   "src_sha256": "723ee36d5dbf312abdd0637177299527371279a68bcfb1aabea3ce47abe2b783",
+   "w": 1080,
+   "h": 1350
+  },
+  "feed/02/slide-01.envio.1080.jpg": {
+   "sha256": "8529b1a6a3553b1551d7af8e0003f4cfbe00158fe3608cb6d252addf74c0f4bb",
+   "bytes": 178902,
+   "mime": "image/jpeg",
+   "src_sha256": "fc935c329b82ad62418013ff39dd3547fd61807c4d5546aa8193fdd1becad4e3",
+   "w": 1080,
+   "h": 1350
+  },
+  "feed/02/slide-02.envio.1080.jpg": {
+   "sha256": "261186f1ad8c0f7e89bd0aaf6840ca376ac54d69b52761345c9a451be7a6d834",
+   "bytes": 178687,
+   "mime": "image/jpeg",
+   "src_sha256": "3981aa77a0ad9c94a2d1ccea2c61a8e870acbd27533003d55051268124b05560",
+   "w": 1080,
+   "h": 1350
+  },
+  "feed/02/slide-03.envio.1080.jpg": {
+   "sha256": "6fbea5e7f0a055832e5bd53d7223ddb4e1d35e8babc3fa8afe899d72584e3ef9",
+   "bytes": 182799,
+   "mime": "image/jpeg",
+   "src_sha256": "89f3c131844665e233593512ad69d9c4e6fbf03fd2f77b87e2d1124e363c7b5e",
+   "w": 1080,
+   "h": 1350
+  },
+  "feed/02/slide-04.envio.1080.jpg": {
+   "sha256": "1a44ac6bafc1f2b5a314834323d6386112ab6a8ac089ab2f248d4618b7d86c74",
+   "bytes": 206132,
+   "mime": "image/jpeg",
+   "src_sha256": "3e34392c70addd817c46130bddc7bb693ee5e13f2607689a53d25a5f04d185ad",
+   "w": 1080,
+   "h": 1350
+  },
+  "feed/02/slide-05.envio.1080.jpg": {
+   "sha256": "03557d06e4e7d433dea4d4ffcce3dcc97d3e47b3a59ad653f85d87747bc381fa",
+   "bytes": 197921,
+   "mime": "image/jpeg",
+   "src_sha256": "49f3d45da0d6c535c06f62c71efc94e6706a0f444272cc1a0a964256cbb4bda2",
+   "w": 1080,
+   "h": 1350
+  },
+  "feed/02/slide-06.envio.1080.jpg": {
+   "sha256": "062c4a585dbf21b61205341d5c1a5a30504304bd8f7c317ff93ae7abdc2a2683",
+   "bytes": 162319,
+   "mime": "image/jpeg",
+   "src_sha256": "c595ea05dc21a5085c6ec234c5059e13e69757b890236c1b652c2a5a5aa45d74",
+   "w": 1080,
+   "h": 1350
+  },
+  "feed/03/slide-01.envio.1080.jpg": {
+   "sha256": "ae041ff63118c6b42f39a5da62a5422bbec894e0e38d6ff392c54065c39ce02b",
+   "bytes": 175502,
+   "mime": "image/jpeg",
+   "src_sha256": "805e7ceaf13934862392125b335d4ee7536083519185932038f434a038f10c3f",
+   "w": 1080,
+   "h": 1350
+  },
+  "feed/03/slide-02.envio.1080.jpg": {
+   "sha256": "b475b01e9c5ac799997db546684fd333da772ed553db666347070dd4425f1adb",
+   "bytes": 203760,
+   "mime": "image/jpeg",
+   "src_sha256": "d8c3e1a1a39d55d460b5300c4aaf9bdb573b81bdf6e681c4a2003c30b9b965f1",
+   "w": 1080,
+   "h": 1350
+  },
+  "feed/03/slide-03.envio.1080.jpg": {
+   "sha256": "c70a0eec30caf7ba5cb5910e6f995874711864290b68b914879f7b48194405cd",
+   "bytes": 205213,
+   "mime": "image/jpeg",
+   "src_sha256": "0b1ae56d59a82565f276586f8148034ae4219ddf75b4a73820806af3f2bda076",
+   "w": 1080,
+   "h": 1350
+  },
+  "feed/03/slide-04.envio.1080.jpg": {
+   "sha256": "6b3eb015415a8890e19e567761ed8cc3cdf7d0b31e813b3640874d45581cd22d",
+   "bytes": 207576,
+   "mime": "image/jpeg",
+   "src_sha256": "ad39d1ba13bbf1e97316e9324fb3e21014082bd3f94b5248478de0f7f86a4ff2",
+   "w": 1080,
+   "h": 1350
+  },
+  "feed/03/slide-05.envio.1080.jpg": {
+   "sha256": "840771f47a88161a469503c0de825109e24244aa2f73ccaa367d34fd060f93ef",
+   "bytes": 172678,
+   "mime": "image/jpeg",
+   "src_sha256": "2e47dab0ac5b3cd67e1fdc4619de0b70c251248a019d330359f7d58d201a6313",
+   "w": 1080,
+   "h": 1350
+  }
+ },
+ "publicos": {
+  "feed/01/slide-01.envio.1080.jpg": "kits/kit-03-institucional/feed/01/slide-01.envio.1080.d3cb3c26780d.jpg",
+  "feed/01/slide-02.envio.1080.jpg": "kits/kit-03-institucional/feed/01/slide-02.envio.1080.3e104f33ddc2.jpg",
+  "feed/01/slide-03.envio.1080.jpg": "kits/kit-03-institucional/feed/01/slide-03.envio.1080.6897782d8362.jpg",
+  "feed/01/slide-04.envio.1080.jpg": "kits/kit-03-institucional/feed/01/slide-04.envio.1080.c704b32e98d6.jpg",
+  "feed/01/slide-05.envio.1080.jpg": "kits/kit-03-institucional/feed/01/slide-05.envio.1080.45f796e15b2f.jpg",
+  "feed/02/slide-01.envio.1080.jpg": "kits/kit-03-institucional/feed/02/slide-01.envio.1080.8529b1a6a355.jpg",
+  "feed/02/slide-02.envio.1080.jpg": "kits/kit-03-institucional/feed/02/slide-02.envio.1080.261186f1ad8c.jpg",
+  "feed/02/slide-03.envio.1080.jpg": "kits/kit-03-institucional/feed/02/slide-03.envio.1080.6fbea5e7f0a0.jpg",
+  "feed/02/slide-04.envio.1080.jpg": "kits/kit-03-institucional/feed/02/slide-04.envio.1080.1a44ac6bafc1.jpg",
+  "feed/02/slide-05.envio.1080.jpg": "kits/kit-03-institucional/feed/02/slide-05.envio.1080.03557d06e4e7.jpg",
+  "feed/02/slide-06.envio.1080.jpg": "kits/kit-03-institucional/feed/02/slide-06.envio.1080.062c4a585dbf.jpg",
+  "feed/03/slide-01.envio.1080.jpg": "kits/kit-03-institucional/feed/03/slide-01.envio.1080.ae041ff63118.jpg",
+  "feed/03/slide-02.envio.1080.jpg": "kits/kit-03-institucional/feed/03/slide-02.envio.1080.b475b01e9c5a.jpg",
+  "feed/03/slide-03.envio.1080.jpg": "kits/kit-03-institucional/feed/03/slide-03.envio.1080.c70a0eec30ca.jpg",
+  "feed/03/slide-04.envio.1080.jpg": "kits/kit-03-institucional/feed/03/slide-04.envio.1080.6b3eb015415a.jpg",
+  "feed/03/slide-05.envio.1080.jpg": "kits/kit-03-institucional/feed/03/slide-05.envio.1080.840771f47a88.jpg"
+ }
+}

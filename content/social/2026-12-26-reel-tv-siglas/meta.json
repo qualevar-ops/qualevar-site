@@ -1,0 +1,35 @@
+{
+ "linha": 3,
+ "slug": "reel-tv-siglas",
+ "data": "2026-12-26",
+ "hora": "19:00",
+ "serie": "Mais caro é melhor?",
+ "fixar": false,
+ "titulo": "Essas siglas não são degraus",
+ "base": "instagram/reels/reel-tv-siglas",
+ "arquivos": [
+  "reel.mp4",
+  "capa.jpg"
+ ],
+ "pin": null,
+ "capa": "capa.jpg",
+ "legendas": {
+  "instagram": "LED, QLED, Mini LED, OLED: não é escada! 📺\n\n🔗 Link na bio\n\n#qualevar #dicasdecompra #comprainteligente #comparativo #tecnologia #casa",
+  "facebook": "LED, QLED, Mini LED, OLED: não é escada! 📺\n\n👉 https://qualevar.com.br/televisores/entenda/?utm_source=facebook&utm_medium=social&utm_campaign=reel-tv-siglas",
+  "pinterest": {
+   "titulo": "Essas siglas não são degraus",
+   "descricao": "LED, QLED, Mini LED, OLED: não é escada! 📺",
+   "link": "https://qualevar.com.br/televisores/entenda/?utm_source=pinterest&utm_medium=social&utm_campaign=reel-tv-siglas"
+  },
+  "youtube": {
+   "titulo": "Essas siglas não são degraus #shorts",
+   "descricao": "LED, QLED, Mini LED, OLED: não é escada! 📺\n\nCompare no Qual Levar: https://qualevar.com.br/televisores/entenda/?utm_source=youtube&utm_medium=social&utm_campaign=reel-tv-siglas\n\n#qualevar #dicasdecompra #comprainteligente #comparativo #tecnologia #casa"
+  }
+ },
+ "status": {
+  "instagram": "pendente",
+  "facebook": "pendente",
+  "youtube": "pendente"
+ },
+ "publicacoes": {}
+}

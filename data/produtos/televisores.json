@@ -1,0 +1,3246 @@
+{
+ "categoria": "televisores",
+ "descricao": "Modelos à venda no site oficial do fabricante que podem não ter registro vigente no Inmetro. Características vêm de data/fabricantes.",
+ "produtos": [
+  {
+   "marca": "Samsung",
+   "modelo_ui": "MRN55R85HAGXZD",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=MRN55R85HAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "MRN65R85HAGXZD",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=MRN65R85HAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "MRN75R85HAGXZD",
+   "polegadas": 75,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=MRN75R85HAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "MRN85R95HAGXZD",
+   "polegadas": 85,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=MRN85R95HAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN100QN80FGXZD",
+   "polegadas": 100,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN100QN80FGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN115QN90FGXZD",
+   "polegadas": 115,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN115QN90FGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN43Q5FAAGXZD",
+   "polegadas": 43,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN43Q5FAAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN43QEF1AGXZD",
+   "polegadas": 43,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN43QEF1AGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN43QN90CAGXZD",
+   "polegadas": 43,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN43QN90CAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN43QN90DAGXZD",
+   "polegadas": 43,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN43QN90DAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN43QN90FAGXZD",
+   "polegadas": 43,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN43QN90FAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN50Q60CAGXZD",
+   "polegadas": 50,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN50Q60CAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN50Q60DAGXZD",
+   "polegadas": 50,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN50Q60DAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN50Q7FAAGXZD",
+   "polegadas": 50,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN50Q7FAAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN50QEF1AGXZD",
+   "polegadas": 50,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN50QEF1AGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN50QN90CAGXZD",
+   "polegadas": 50,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN50QN90CAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN50QN90DAGXZD",
+   "polegadas": 50,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN50QN90DAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN55Q60CAGXZD",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN55Q60CAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN55Q60DAGXZD",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN55Q60DAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN55Q65CAGXZD",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN55Q65CAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN55Q65DAGXZD",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN55Q65DAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN55Q70CAGXZD",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN55Q70CAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN55Q70DAGXZD",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN55Q70DAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN55Q7FAAGXZD",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN55Q7FAAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN55Q80CAGXZD",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN55Q80CAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN55Q8FAAGXZD",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN55Q8FAAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN55Q90TDGXZD",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN55Q90TDGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN55QEF1AGXZD",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN55QEF1AGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN55QN1EFAGXZD",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN55QN1EFAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN55QN70FAGXZD",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN55QN70FAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN55QN70HAGXZD",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN55QN70HAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN55QN85CAGXZD",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN55QN85CAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN55QN85DBGXZD",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN55QN85DBGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN55QN85FAGXZD",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN55QN85FAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN55QN90CAGXZD",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN55QN90CAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN55QN90DAGXZD",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN55QN90DAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN55QNX1DAGXZD",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN55QNX1DAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN55S85FAGXZD",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN55S85FAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN55S90CAGXZD",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN55S90CAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN55S90DAGXZD",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN55S90DAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN55S90FAGXZD",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN55S90FAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN65Q60CAGXZD",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN65Q60CAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN65Q60DAGXZD",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN65Q60DAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN65Q65CAGXZD",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN65Q65CAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN65Q65DAGXZD",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN65Q65DAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN65Q6FNAGXZD",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN65Q6FNAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN65Q70CAGXZD",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN65Q70CAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN65Q70DAGXZD",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN65Q70DAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN65Q7FAAGXZD",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN65Q7FAAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN65Q8FAAGXZD",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN65Q8FAAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN65QEF1AGXZD",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN65QEF1AGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN65QN1EFAGXZD",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN65QN1EFAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN65QN70FAGXZD",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN65QN70FAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN65QN70HAGXZD",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN65QN70HAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN65QN800CGXZD",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN65QN800CGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN65QN800DGXZD",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN65QN800DGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN65QN85CAGXZD",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN65QN85CAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN65QN85DBGXZD",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN65QN85DBGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN65QN85FAGXZD",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN65QN85FAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN65QN900FGXZD",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN65QN900FGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN65QN90CAGXZD",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN65QN90CAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN65QN90DAGXZD",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN65QN90DAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN65QNX1DAGXZD",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN65QNX1DAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN65S85FAGXZD",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN65S85FAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN65S90CAGXZD",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN65S90CAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN65S90FAGXZD",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN65S90FAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN65S95DAGXZD",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN65S95DAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN65S95FAGXZD",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN65S95FAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN65S95HAGXZD",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN65S95HAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN70Q65CAGXZD",
+   "polegadas": 70,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN70Q65CAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN70Q65DAGXZD",
+   "polegadas": 70,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN70Q65DAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN75Q60DAGXZD",
+   "polegadas": 75,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN75Q60DAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN75Q70CAGXZD",
+   "polegadas": 75,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN75Q70CAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN75Q70DAGXZD",
+   "polegadas": 75,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN75Q70DAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN75Q7FAAGXZD",
+   "polegadas": 75,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN75Q7FAAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN75QEF1AGXZD",
+   "polegadas": 75,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN75QEF1AGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN75QN70FAGXZD",
+   "polegadas": 75,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN75QN70FAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN75QN70HAGXZD",
+   "polegadas": 75,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN75QN70HAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN75QN800CGXZD",
+   "polegadas": 75,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN75QN800CGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN75QN800DGXZD",
+   "polegadas": 75,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN75QN800DGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN75QN85CAGXZD",
+   "polegadas": 75,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN75QN85CAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN75QN85DBGXZD",
+   "polegadas": 75,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN75QN85DBGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN75QN85FAGXZD",
+   "polegadas": 75,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN75QN85FAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN75QN900FGXZD",
+   "polegadas": 75,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN75QN900FGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN77S90CAGXZD",
+   "polegadas": 77,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN77S90CAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN77S90FAGXZD",
+   "polegadas": 77,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN77S90FAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN77S90HAGXZD",
+   "polegadas": 77,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN77S90HAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN85Q70CAGXZD",
+   "polegadas": 85,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN85Q70CAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN85Q70DAGXZD",
+   "polegadas": 85,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN85Q70DAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN85Q7FAAGXZD",
+   "polegadas": 85,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN85Q7FAAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN85QN70FAGXZD",
+   "polegadas": 85,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN85QN70FAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN85QN70HAGXZD",
+   "polegadas": 85,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN85QN70HAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN85QN800CGXZD",
+   "polegadas": 85,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN85QN800CGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN85QN800DGXZD",
+   "polegadas": 85,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN85QN800DGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN85QN85CAGXZD",
+   "polegadas": 85,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN85QN85CAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN85QN85DBGXZD",
+   "polegadas": 85,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN85QN85DBGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN85QN85FAGXZD",
+   "polegadas": 85,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN85QN85FAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN85QN900CGXZD",
+   "polegadas": 85,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN85QN900CGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN85QN900DGXZD",
+   "polegadas": 85,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN85QN900DGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN85QN990FGXZD",
+   "polegadas": 85,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN85QN990FGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN98Q7FAAGXZD",
+   "polegadas": 98,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN98Q7FAAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "QN98Q80CMGXZD",
+   "polegadas": 98,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=QN98Q80CMGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "UN100M90HGXZD",
+   "polegadas": 100,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=UN100M90HGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "UN32H5000FGXZD",
+   "polegadas": 32,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=UN32H5000FGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "UN43F6000FGXZD",
+   "polegadas": 43,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=UN43F6000FGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "UN43U8100FGXZD",
+   "polegadas": 43,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=UN43U8100FGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "UN43U8600FGXZD",
+   "polegadas": 43,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=UN43U8600FGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "UN50M75HAGXZD",
+   "polegadas": 50,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=UN50M75HAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "UN50U8000HGXZD",
+   "polegadas": 50,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=UN50U8000HGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "UN50U8100FGXZD",
+   "polegadas": 50,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=UN50U8100FGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "UN50U8600FGXZD",
+   "polegadas": 50,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=UN50U8600FGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "UN55M75HAGXZD",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=UN55M75HAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "UN55U8000HGXZD",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=UN55U8000HGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "UN55U8100FGXZD",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=UN55U8100FGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "UN55U8600FGXZD",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=UN55U8600FGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "UN58U8000HGXZD",
+   "polegadas": 58,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=UN58U8000HGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "UN58U8500FGXZD",
+   "polegadas": 58,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=UN58U8500FGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "UN65M75HAGXZD",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=UN65M75HAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "UN65U8000HGXZD",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=UN65U8000HGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "UN65U8100FGXZD",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=UN65U8100FGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "UN65U8600FGXZD",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=UN65U8600FGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "UN70U8000HGXZD",
+   "polegadas": 70,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=UN70U8000HGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "UN70U8500FGXZD",
+   "polegadas": 70,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=UN70U8500FGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "UN75M75HAGXZD",
+   "polegadas": 75,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=UN75M75HAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "UN75U8000HGXZD",
+   "polegadas": 75,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=UN75U8000HGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "UN75U8100FGXZD",
+   "polegadas": 75,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=UN75U8100FGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "UN75U8600FGXZD",
+   "polegadas": 75,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=UN75U8600FGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "UN85M75HAGXZD",
+   "polegadas": 85,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=UN85M75HAGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "UN85U8000HGXZD",
+   "polegadas": 85,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=UN85U8000HGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "UN85U8100FGXZD",
+   "polegadas": 85,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=UN85U8100FGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "UN85U8600FGXZD",
+   "polegadas": 85,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=UN85U8600FGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "Samsung",
+   "modelo_ui": "UN98U9500HGXZD",
+   "polegadas": 98,
+   "fonte": {
+    "id": "fabricante-samsung",
+    "nome": "Samsung Brasil — página oficial do produto",
+    "url": "https://www.samsung.com/br/search/?searchvalue=UN98U9500HGXZD",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "100QNED85BS",
+   "polegadas": 100,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/qned/100qned85bs/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "32LR600BPSA",
+   "polegadas": 32,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/smart-tvs/32lr600bpsa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "32LR650BPSA",
+   "polegadas": 32,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/smart-tvs/32lr650bpsa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "43LR6700PSA",
+   "polegadas": 43,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/smart-tvs/43lr6700psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "43NU850BPSA",
+   "polegadas": 43,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/nanocell/43nu850bpsa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "43QNED70ASA",
+   "polegadas": 43,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/qned/43qned70asa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "43QNED82ASG",
+   "polegadas": 43,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/qned/43qned82asg/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "43UA7500PSA",
+   "polegadas": 43,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/43ua7500psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "43UA8550PSA",
+   "polegadas": 43,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/43ua8550psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "43UR7800PSA",
+   "polegadas": 43,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/43ur7800psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "43UR7800PSB",
+   "polegadas": 43,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/43ur7800psb/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "43UT8000PSA",
+   "polegadas": 43,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/43ut8000psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "50NANO80ASA",
+   "polegadas": 50,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/nanocell/50nano80asa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "50NANO80TSA",
+   "polegadas": 50,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/nanocell/50nano80tsa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "50NU850BPSA",
+   "polegadas": 50,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/nanocell/50nu850bpsa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "50QNED70ASA",
+   "polegadas": 50,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/qned/50qned70asa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "50QNED70BSA",
+   "polegadas": 50,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/qned/50qned70bsa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "50QNED73ASA",
+   "polegadas": 50,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/qned/50qned73asa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "50QNED80SRA",
+   "polegadas": 50,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/qned/50qned80sra/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "50QNED82ASG",
+   "polegadas": 50,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/qned/50qned82asg/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "50QNED85TSA",
+   "polegadas": 50,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/qned/50qned85tsa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "50UA7500PSA",
+   "polegadas": 50,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/50ua7500psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "50UA8550PSA",
+   "polegadas": 50,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/50ua8550psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "50UR8750PSA",
+   "polegadas": 50,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/50ur8750psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "50UT8000PSA",
+   "polegadas": 50,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/50ut8000psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "55MRGB85BSC",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/mini-rgb-evo/55mrgb85bsc/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "55NANO80ASA",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/nanocell/55nano80asa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "55NANO80TSA",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/nanocell/55nano80tsa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "55NU850BPSA",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/nanocell/55nu850bpsa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "55QNED70ASA",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/qned/55qned70asa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "55QNED70BSA",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/qned/55qned70bsa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "55QNED73ASA",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/qned/55qned73asa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "55QNED75SRA",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/qned/55qned75sra/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "55QNED80ASA",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/qned/55qned80asa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "55QNED80BSG",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/qned/55qned80bsg/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "55QNED80SRA",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/qned/55qned80sra/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "55QNED80TSA",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/qned/55qned80tsa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "55QNED82ASG",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/qned/55qned82asg/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "55QNED85ASG",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/qned/55qned85asg/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "55QNED85TSA",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/qned/55qned85tsa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "55UA7500PSA",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/55ua7500psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "55UA8550PSA",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/55ua8550psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "55UR8750PSA",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/55ur8750psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "55UR9050PSJ",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/55ur9050psj/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "55UT8000PSA",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/55ut8000psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "55UT9050PSA",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/55ut9050psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "60UA8550PSA",
+   "polegadas": 60,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/60ua8550psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "65MRGB85BSC",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/mini-rgb-evo/65mrgb85bsc/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "65NANO80ASA",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/nanocell/65nano80asa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "65NANO80TSA",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/nanocell/65nano80tsa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "65NU850BPSA",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/nanocell/65nu850bpsa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "65QNED70ASA",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/qned/65qned70asa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "65QNED70BSA",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/qned/65qned70bsa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "65QNED73ASA",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/qned/65qned73asa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "65QNED75SRA",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/qned/65qned75sra/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "65QNED80ASA",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/qned/65qned80asa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "65QNED80BSG",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/qned/65qned80bsg/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "65QNED80SRA",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/qned/65qned80sra/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "65QNED80TSA",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/qned/65qned80tsa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "65QNED82ASG",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/qned/65qned82asg/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "65QNED85ASG",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/qned/65qned85asg/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "65QNED85SRA",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/qned/65qned85sra/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "65QNED85TSA",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/qned/65qned85tsa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "65QNED90TSA",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/qned/65qned90tsa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "65UA7500PSA",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/65ua7500psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "65UA8550PSA",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/65ua8550psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "65UR8750PSA",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/65ur8750psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "65UR9050PSJ",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/65ur9050psj/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "65UT8000PSA",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/65ut8000psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "65UT9050PSA",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/65ut9050psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "70NANO80TSA",
+   "polegadas": 70,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/nanocell/70nano80tsa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "70UR8750PSA",
+   "polegadas": 70,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/70ur8750psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "75MRGB85BSC",
+   "polegadas": 75,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/mini-rgb-evo/75mrgb85bsc/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "75NANO80ASA",
+   "polegadas": 75,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/nanocell/75nano80asa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "75NANO80TSA",
+   "polegadas": 75,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/nanocell/75nano80tsa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "75NU855BPSA",
+   "polegadas": 75,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/nanocell/75nu855bpsa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "75QNED70ASA",
+   "polegadas": 75,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/qned/75qned70asa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "75QNED70BSA",
+   "polegadas": 75,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/qned/75qned70bsa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "75QNED73ASA",
+   "polegadas": 75,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/qned/75qned73asa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "75QNED80BSG",
+   "polegadas": 75,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/qned/75qned80bsg/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "75QNED80SRA",
+   "polegadas": 75,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/qned/75qned80sra/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "75QNED82ASG",
+   "polegadas": 75,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/qned/75qned82asg/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "75QNED85ASG",
+   "polegadas": 75,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/qned/75qned85asg/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "75QNED85SRA",
+   "polegadas": 75,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/qned/75qned85sra/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "75QNED85TSA",
+   "polegadas": 75,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/qned/75qned85tsa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "75QNED90TSA",
+   "polegadas": 75,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/qned/75qned90tsa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "75UA8550PSA",
+   "polegadas": 75,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/75ua8550psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "75UR8750PSA",
+   "polegadas": 75,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/75ur8750psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "75UT8000PSA",
+   "polegadas": 75,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/75ut8000psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "85NU855BPSA",
+   "polegadas": 85,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/nanocell/85nu855bpsa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "85QNED70BSA",
+   "polegadas": 85,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/qned/85qned70bsa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "86MRGB85BSC",
+   "polegadas": 86,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/mini-rgb-evo/86mrgb85bsc/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "86NANO80ASA",
+   "polegadas": 86,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/nanocell/86nano80asa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "86QNED73ASA",
+   "polegadas": 86,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/qned/86qned73asa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "86QNED80SRA",
+   "polegadas": 86,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/qned/86qned80sra/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "86QNED82ASG",
+   "polegadas": 86,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/qned/86qned82asg/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "86QNED85TSA",
+   "polegadas": 86,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/qned/86qned85tsa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "86QNED90TSA",
+   "polegadas": 86,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/qned/86qned90tsa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "86UA8550PSA",
+   "polegadas": 86,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/86ua8550psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "86UR8750PSA",
+   "polegadas": 86,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/86ur8750psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "98QNED89TSA",
+   "polegadas": 98,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/qned/98qned89tsa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "98UT9050PSA",
+   "polegadas": 98,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/tv-uhd-4k/98ut9050psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "OLED42C4PSA",
+   "polegadas": 42,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/oled-evo/oled42c4psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "OLED42C5PSA",
+   "polegadas": 42,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/oled-evo/oled42c5psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "OLED42C6PSA",
+   "polegadas": 42,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/oled-evo/oled42c6psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "OLED48C4PSA",
+   "polegadas": 48,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/oled-evo/oled48c4psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "OLED48C5PSA",
+   "polegadas": 48,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/oled-evo/oled48c5psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "OLED48C6PSA",
+   "polegadas": 48,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/oled-evo/oled48c6psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "OLED55B3PSA",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/oled/oled55b3psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "OLED55B5PSA",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/oled/oled55b5psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "OLED55B6ESA",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/oled/oled55b6esa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "OLED55B6PSA",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/oled/oled55b6psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "OLED55C3PSA",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/oled-evo/oled55c3psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "OLED55C4PSA",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/oled-evo/oled55c4psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "OLED55C5PSA",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/oled-evo/oled55c5psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "OLED55C6PSA",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/oled-evo/oled55c6psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "OLED55G3PSA",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/oled-evo/oled55g3psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "OLED55G4PSA",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/oled-evo/oled55g4psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "OLED55G5PSA",
+   "polegadas": 55,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/oled-evo/oled55g5psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "OLED65B5PSA",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/oled/oled65b5psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "OLED65B6ESA",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/oled/oled65b6esa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "OLED65B6PSA",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/oled/oled65b6psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "OLED65C3PSA",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/oled-evo/oled65c3psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "OLED65C5PSA",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/oled-evo/oled65c5psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "OLED65C6PSA",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/oled-evo/oled65c6psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "OLED65G3PSA",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/oled-evo/oled65g3psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "OLED65G4PSA",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/oled-evo/oled65g4psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "OLED65G5PSA",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/oled-evo/oled65g5psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "OLED65G6PSA",
+   "polegadas": 65,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/oled-evo/oled65g6psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "OLED77B5PSA",
+   "polegadas": 77,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/oled/oled77b5psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "OLED77C4PSA",
+   "polegadas": 77,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/oled-evo/oled77c4psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "OLED77C5PSA",
+   "polegadas": 77,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/oled-evo/oled77c5psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "OLED77C6PSA",
+   "polegadas": 77,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/oled-evo/oled77c6psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "OLED77Z3PSA",
+   "polegadas": 77,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/oled-evo/oled77z3psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "OLED83C4PSA",
+   "polegadas": 83,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/oled-evo/oled83c4psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "OLED83C5PSA",
+   "polegadas": 83,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/oled-evo/oled83c5psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "OLED83C6PSA",
+   "polegadas": 83,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/oled-evo/oled83c6psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  },
+  {
+   "marca": "LG",
+   "modelo_ui": "OLED97G5PSA",
+   "polegadas": 97,
+   "fonte": {
+    "id": "fabricante-lg",
+    "nome": "LG Brasil — página oficial do produto",
+    "url": "https://www.lg.com/br/tvs-e-soundbars/oled-evo/oled97g5psa/",
+    "coletado_em": "2026-12-03",
+    "metodo": "lista de modelos do mapa do site do fabricante"
+   }
+  }
+ ]
+}

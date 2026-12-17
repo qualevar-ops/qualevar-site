@@ -1,0 +1,37 @@
+name: fontes
+# Atualiza semanalmente os dados abertos do PBE/Inmetro. O commit dispara o build no Cloudflare Pages,
+# que só publica se o quality gate e o portão de publicação aprovarem.
+on:
+  schedule:
+    - cron: "17 9 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  coleta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Baixar arquivos oficiais pela ponte em São Paulo
+        id: coleta
+        run: python3 scripts/coletar_pbe.py
+        continue-on-error: true
+      - name: Conferir ingestão e testes antes de gravar
+        run: |
+          pip install pytest -q
+          python3 -m pytest -q tests
+          python3 scripts/ingest_pbe.py --todas
+          git checkout -- categories
+      - name: Gravar no repositório
+        run: |
+          git config user.name "qualevar-bot"
+          git config user.email "qualevar-bot@users.noreply.github.com"
+          git add data/raw/pbe
+          git diff --cached --quiet || git commit -m "Dados abertos do PBE atualizados ($(date -u +%F)) [CF-Pages-Skip]" && git push
+      - name: Sinalizar falha parcial
+        if: steps.coleta.outcome == 'failure'
+        run: exit 1

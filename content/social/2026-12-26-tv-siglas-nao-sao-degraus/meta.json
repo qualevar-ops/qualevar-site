@@ -1,0 +1,37 @@
+{
+ "linha": 3,
+ "slug": "tv-siglas-nao-sao-degraus",
+ "data": "2026-12-26",
+ "hora": "12:00",
+ "serie": "Mais caro é melhor?",
+ "fixar": false,
+ "titulo": "Essas siglas não são degraus",
+ "base": "instagram/posts/tv-siglas-nao-sao-degraus",
+ "arquivos": [
+  "slide-01.png",
+  "slide-02.png",
+  "slide-03.png",
+  "slide-04.png"
+ ],
+ "pin": "slide-01.png",
+ "capa": null,
+ "legendas": {
+  "instagram": "LED, QLED, QNED, Mini LED, OLED… não é uma escada do pior para o melhor. 📺\n\n🔗 Link na bio\n\n#qualevar #dicasdecompra #comprainteligente #comparativo #tecnologia #casa",
+  "facebook": "LED, QLED, QNED, Mini LED, OLED… não é uma escada do pior para o melhor. 📺\n\n👉 https://qualevar.com.br/televisores/entenda/?utm_source=facebook&utm_medium=social&utm_campaign=tv-siglas-nao-sao-degraus",
+  "pinterest": {
+   "titulo": "Essas siglas não são degraus",
+   "descricao": "LED, QLED, QNED, Mini LED, OLED… não é uma escada do pior para o melhor. 📺",
+   "link": "https://qualevar.com.br/televisores/entenda/?utm_source=pinterest&utm_medium=social&utm_campaign=tv-siglas-nao-sao-degraus"
+  },
+  "youtube": {
+   "titulo": "Essas siglas não são degraus #shorts",
+   "descricao": "LED, QLED, QNED, Mini LED, OLED… não é uma escada do pior para o melhor. 📺\n\nCompare no Qual Levar: https://qualevar.com.br/televisores/entenda/?utm_source=youtube&utm_medium=social&utm_campaign=tv-siglas-nao-sao-degraus\n\n#qualevar #dicasdecompra #comprainteligente #comparativo #tecnologia #casa"
+  }
+ },
+ "status": {
+  "instagram": "pendente",
+  "facebook": "pendente",
+  "pinterest": "pendente"
+ },
+ "publicacoes": {}
+}

@@ -1,0 +1,42 @@
+{
+ "linha": 3,
+ "slug": "reel-oled-miniled",
+ "data": "2026-12-08",
+ "hora": "19:00",
+ "serie": "O melhor para cada perfil",
+ "fixar": false,
+ "titulo": "OLED ou Mini LED?",
+ "base": "instagram/reels/reel-oled-miniled",
+ "arquivos": [
+  "reel.mp4",
+  "capa.jpg"
+ ],
+ "pin": null,
+ "capa": "capa.jpg",
+ "legendas": {
+  "instagram": "OLED ou Mini LED? Depende da luz da sua sala. Salve e mande para quem vai trocar de TV. 📺\n\n🔗 Link na bio\n\n#qualevar #dicasdecompra #comprainteligente #comparativo #tecnologia #casa",
+  "facebook": "OLED ou Mini LED? Depende da luz da sua sala. Salve e mande para quem vai trocar de TV. 📺\n\n👉 https://qualevar.com.br/?utm_source=facebook&utm_medium=social&utm_campaign=reel-oled-miniled",
+  "pinterest": {
+   "titulo": "OLED ou Mini LED?",
+   "descricao": "OLED ou Mini LED? Depende da luz da sua sala. Salve e mande para quem vai trocar de TV. 📺",
+   "link": "https://qualevar.com.br/?utm_source=pinterest&utm_medium=social&utm_campaign=reel-oled-miniled"
+  },
+  "youtube": {
+   "titulo": "OLED ou Mini LED? #shorts",
+   "descricao": "OLED ou Mini LED? Depende da luz da sua sala. Salve e mande para quem vai trocar de TV. 📺\n\nCompare no Qual Levar: https://qualevar.com.br/?utm_source=youtube&utm_medium=social&utm_campaign=reel-oled-miniled\n\n#qualevar #dicasdecompra #comprainteligente #comparativo #tecnologia #casa"
+  }
+ },
+ "status": {
+  "instagram": "publicado",
+  "facebook": "aguardando_credencial",
+  "youtube": "aguardando_credencial"
+ },
+ "publicacoes": {
+  "instagram": {
+   "id": "18136525717839546",
+   "link": "https://www.instagram.com/reel/DgtGPVfhXKa/",
+   "story": null,
+   "em": "2026-12-08T22:40:21.177Z"
+  }
+ }
+}

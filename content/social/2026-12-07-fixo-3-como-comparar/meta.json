@@ -1,0 +1,42 @@
+{
+ "linha": 3,
+ "slug": "fixo-3-como-comparar",
+ "data": "2026-12-07",
+ "hora": "00:00",
+ "serie": null,
+ "fixar": true,
+ "titulo": "Como comparar em 3 passos",
+ "base": "instagram/posts/fixo-3-como-comparar",
+ "arquivos": [
+  "slide-01.png",
+  "slide-02.png",
+  "slide-03.png"
+ ],
+ "pin": "slide-01.png",
+ "capa": null,
+ "legendas": {
+  "instagram": "Passo a passo para comparar no Qual Levar: escolha a categoria, filtre pelo que importa e marque até 4 modelos para ver lado a lado. As diferenças aparecem destacadas. 🔍\n\n🔗 Link na bio\n\n#qualevar #dicasdecompra #comprainteligente #comparativo #tecnologia #casa",
+  "facebook": "Passo a passo para comparar no Qual Levar: escolha a categoria, filtre pelo que importa e marque até 4 modelos para ver lado a lado. As diferenças aparecem destacadas. 🔍\n\n👉 https://qualevar.com.br/comparar/?utm_source=facebook&utm_medium=social&utm_campaign=fixo-3-como-comparar",
+  "pinterest": {
+   "titulo": "Como comparar em 3 passos",
+   "descricao": "Passo a passo para comparar no Qual Levar: escolha a categoria, filtre pelo que importa e marque até 4 modelos para ver lado a lado. As diferenças aparecem destacadas. 🔍",
+   "link": "https://qualevar.com.br/comparar/?utm_source=pinterest&utm_medium=social&utm_campaign=fixo-3-como-comparar"
+  },
+  "youtube": {
+   "titulo": "Como comparar em 3 passos #shorts",
+   "descricao": "Passo a passo para comparar no Qual Levar: escolha a categoria, filtre pelo que importa e marque até 4 modelos para ver lado a lado. As diferenças aparecem destacadas. 🔍\n\nCompare no Qual Levar: https://qualevar.com.br/comparar/?utm_source=youtube&utm_medium=social&utm_campaign=fixo-3-como-comparar\n\n#qualevar #dicasdecompra #comprainteligente #comparativo #tecnologia #casa"
+  }
+ },
+ "status": {
+  "instagram": "publicado",
+  "facebook": "aguardando_credencial",
+  "pinterest": "aguardando_credencial"
+ },
+ "publicacoes": {
+  "instagram": {
+   "id": "18104268296688450",
+   "link": "https://www.instagram.com/p/Dgqu-ztFzK8/",
+   "em": "2026-12-08T00:38:11.590Z"
+  }
+ }
+}

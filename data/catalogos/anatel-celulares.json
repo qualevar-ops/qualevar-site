@@ -1,0 +1,6663 @@
+{
+"fonte": "Anatel, produtos homologados (dados abertos)",
+"url": "https://www.anatel.gov.br/dadosabertos/paineis_de_dados/certificacao_de_produtos/produtos_certificados.zip",
+"coletado_em": "2026-12-10",
+"registros": [
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "2511FPC34G",
+"nome_comercial": "POCO X8 Pro 5G",
+"homologacao": "087792509185",
+"data": "19/02/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2605-5",
+"nome_comercial": "motorola edge 70 fusion, motorola edge 70 fusion plus",
+"homologacao": "082002500330",
+"data": "24/09/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "SKY Phone LLC",
+"modelo": "SKY 5.0W",
+"nome_comercial": null,
+"homologacao": "002861600782",
+"data": "16/04/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "SHENZHEN SWELL QIYE TECHNOLOGY COMPANY LIMITED",
+"modelo": "FOXPro",
+"nome_comercial": "Handheld rugged terminal",
+"homologacao": "015852409553",
+"data": "14/03/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Apple Inc.",
+"modelo": "A2218",
+"nome_comercial": "IPhone 11 Pro Max",
+"homologacao": "056851901993",
+"data": "05/09/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "GRUPO MULTILASER S.A.",
+"modelo": "S098",
+"nome_comercial": "ZAPP",
+"homologacao": "020681903111",
+"data": "16/09/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Lu Zhou Chi Teng Technology Co.,  LTD",
+"modelo": "Celular BCE01",
+"nome_comercial": "BCE01, PCE01",
+"homologacao": "029921912163",
+"data": "30/06/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Lu Zhou Chi Teng Technology Co.,  LTD",
+"modelo": "Celular PCE01",
+"nome_comercial": "BCE01, PCE01",
+"homologacao": "029921912163",
+"data": "30/06/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2061-3",
+"nome_comercial": "Motorola Edge Plus",
+"homologacao": "003792000330",
+"data": "11/02/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "POSITIVO TECNOLOGIA S.A.",
+"modelo": "S509N",
+"nome_comercial": "Twist 4 Fit, Twist 4",
+"homologacao": "154282003589",
+"data": "29/12/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-N986B/DS",
+"nome_comercial": "Galaxy note 20 Ultra 5G",
+"homologacao": "085712000953",
+"data": "01/04/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "GRUPO MULTILASER S.A.",
+"modelo": "S134",
+"nome_comercial": ", Up Play 3G",
+"homologacao": "069282003111",
+"data": "05/04/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-G991B/DS",
+"nome_comercial": "Galaxy S21 5G",
+"homologacao": "167602000953",
+"data": "05/04/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-A326B/DS",
+"nome_comercial": null,
+"homologacao": "174352000953",
+"data": "30/03/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "PACIFIC INDUSTRIA E COMERCIO LTDA",
+"modelo": "GFP-205P",
+"nome_comercial": "VIBE.205P, VIBE.205D",
+"homologacao": "182492012511",
+"data": "30/05/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "PACIFIC INDUSTRIA E COMERCIO LTDA",
+"modelo": "GFP-205D",
+"nome_comercial": "VIBE.205P, VIBE.205D",
+"homologacao": "182492012511",
+"data": "30/05/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "GRUPO MULTILASER S.A.",
+"modelo": "S140",
+"nome_comercial": "Flip Vita 3G",
+"homologacao": "018932103111",
+"data": "16/02/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "M2101K6G",
+"nome_comercial": "Redmi Note 10 Pro, Redmi Note 10 Pro",
+"homologacao": "030572109185",
+"data": "23/03/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "M2101K6R",
+"nome_comercial": "Redmi Note 10 Pro, Redmi Note 10 Pro",
+"homologacao": "030572109185",
+"data": "23/03/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Zebra Technologies Corporation",
+"modelo": "EC55BK",
+"nome_comercial": "EC55",
+"homologacao": "061042108726",
+"data": "14/08/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2225-1",
+"nome_comercial": "moto g82 5G",
+"homologacao": "040032200330",
+"data": "03/12/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2149-1",
+"nome_comercial": "Motorola Moto G50 5G",
+"homologacao": "071302100330",
+"data": "20/05/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2139-2",
+"nome_comercial": "Motorola Edge 20 Lite",
+"homologacao": "086862100330",
+"data": "12/05/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-G990E/DS",
+"nome_comercial": null,
+"homologacao": "086952100953",
+"data": "09/05/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2169-1",
+"nome_comercial": "Moto G71",
+"homologacao": "124652100330",
+"data": "06/04/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TECNO MOBILE LIMITED",
+"modelo": "X6730B",
+"nome_comercial": null,
+"homologacao": "020702613713",
+"data": "13/04/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Pepperl+Fuchs SE",
+"modelo": "Ex-Handy 10",
+"nome_comercial": null,
+"homologacao": "136062006150",
+"data": "09/11/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-A035M/DS",
+"nome_comercial": null,
+"homologacao": "152882100953",
+"data": "16/06/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-S906E/DS",
+"nome_comercial": null,
+"homologacao": "162172100953",
+"data": "07/07/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-S901E/DS",
+"nome_comercial": null,
+"homologacao": "162182100953",
+"data": "21/06/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Huawei Technologies Co. Ltd",
+"modelo": "JAD-LX9",
+"nome_comercial": null,
+"homologacao": "177822103257",
+"data": "29/01/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-A336M/DSN",
+"nome_comercial": null,
+"homologacao": "184032100953",
+"data": "19/09/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-A536E/DS",
+"nome_comercial": null,
+"homologacao": "190432100953",
+"data": "19/09/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX3511",
+"nome_comercial": "(realme C35)",
+"homologacao": "192132113366",
+"data": "07/03/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2523-2",
+"nome_comercial": ", , moto g15, moto g05",
+"homologacao": "082682400330",
+"data": "04/12/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-N981B/DS",
+"nome_comercial": "Galaxy Note 20 5G",
+"homologacao": "085702000953",
+"data": "05/04/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-F721B",
+"nome_comercial": null,
+"homologacao": "086572200953",
+"data": "08/10/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "24095PCADG",
+"nome_comercial": "Redmi Note 14 Pro 5G, POCO X7 5G",
+"homologacao": "086532409185",
+"data": "03/04/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "24090RA29G",
+"nome_comercial": "Redmi Note 14 Pro 5G, POCO X7 5G",
+"homologacao": "086532409185",
+"data": "03/04/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-A226BR/DSN",
+"nome_comercial": null,
+"homologacao": "004312200953",
+"data": "09/03/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "25078PC3EG",
+"nome_comercial": ",",
+"homologacao": "034212509185",
+"data": "11/08/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "2602BPC18G",
+"nome_comercial": null,
+"homologacao": "039142609185",
+"data": "20/05/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-M336B/DS",
+"nome_comercial": null,
+"homologacao": "032742200953",
+"data": "06/05/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "220333QL",
+"nome_comercial": "Redmi 10C, Redmi 10C",
+"homologacao": "033742209185",
+"data": "06/02/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "220333QAG",
+"nome_comercial": "Redmi 10C, Redmi 10C",
+"homologacao": "033742209185",
+"data": "06/02/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-A136M/DS",
+"nome_comercial": null,
+"homologacao": "051152200953",
+"data": "09/05/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-A045M/DS",
+"nome_comercial": null,
+"homologacao": "077572200953",
+"data": "20/07/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TECNO MOBILE LIMITED",
+"modelo": "KG5K",
+"nome_comercial": null,
+"homologacao": "093672213713",
+"data": "04/10/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Apple Inc.",
+"modelo": "A2886",
+"nome_comercial": "iPhone 14 Plus",
+"homologacao": "109872201993",
+"data": "07/12/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TECNO MOBILE LIMITED",
+"modelo": "LG6n",
+"nome_comercial": "Pova Neo 2",
+"homologacao": "112152213713",
+"data": "09/01/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "BLU PRODUCTS, Inc.",
+"modelo": "B9",
+"nome_comercial": null,
+"homologacao": "130132206887",
+"data": "10/10/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX3690",
+"nome_comercial": "Realme C30s",
+"homologacao": "142732213366",
+"data": "02/02/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TCL Communication LTD",
+"modelo": "T771H",
+"nome_comercial": "TCL 40 R 5G",
+"homologacao": "147632207600",
+"data": "17/02/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TCL Communication LTD",
+"modelo": "T506A",
+"nome_comercial": "TCL 405",
+"homologacao": "147642207600",
+"data": "17/02/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Apple Inc.",
+"modelo": "A2633",
+"nome_comercial": "iPhone 13",
+"homologacao": "112722101993",
+"data": "24/09/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-M536B/DSN",
+"nome_comercial": null,
+"homologacao": "030722200953",
+"data": "05/05/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "POSITIVO TECNOLOGIA S.A.",
+"modelo": "P26 4G",
+"nome_comercial": "POSITIVO P26 4G",
+"homologacao": "045212403589",
+"data": "07/12/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-S918B/DS",
+"nome_comercial": null,
+"homologacao": "171532200953",
+"data": "15/06/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "22041219G",
+"nome_comercial": "POCO M4 5G, Redmi 10 5G",
+"homologacao": "051172214550",
+"data": "15/12/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Apple Inc.",
+"modelo": "A2105",
+"nome_comercial": "iPhone Xr",
+"homologacao": "050391801993",
+"data": "05/09/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "HMD Global Oy",
+"modelo": "TA-1465",
+"nome_comercial": "NOKIA 105",
+"homologacao": "040482213411",
+"data": "31/10/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2333-4",
+"nome_comercial": "moto g23",
+"homologacao": "180732200330",
+"data": "03/07/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Panasonic Connect Co., Ltd",
+"modelo": "FZ-N1EF",
+"nome_comercial": "FZ-N1",
+"homologacao": "092821905473",
+"data": "21/12/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Bluebird Inc",
+"modelo": "CF550",
+"nome_comercial": null,
+"homologacao": "202732204270",
+"data": "24/01/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-M146B/DSN",
+"nome_comercial": null,
+"homologacao": "203612200953",
+"data": "14/07/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-A145MB/DS",
+"nome_comercial": ",",
+"homologacao": "208152200953",
+"data": "09/05/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-A145M/DS",
+"nome_comercial": ",",
+"homologacao": "208152200953",
+"data": "09/05/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Apple Inc.",
+"modelo": "A1905",
+"nome_comercial": "iPhone 8",
+"homologacao": "051491701993",
+"data": "06/08/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "2210129SG",
+"nome_comercial": "Xiaomi 13 Lite,",
+"homologacao": "217582209185",
+"data": "10/08/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "2212ARNC4L",
+"nome_comercial": "Redmi 12C, Redmi 12C, POCO C55",
+"homologacao": "217622209185",
+"data": "09/02/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "22120RN86G",
+"nome_comercial": "Redmi 12C, Redmi 12C, POCO C55",
+"homologacao": "217622209185",
+"data": "09/02/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "22127PC95G",
+"nome_comercial": "Redmi 12C, Redmi 12C, POCO C55",
+"homologacao": "217622209185",
+"data": "09/02/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "HMD Global Oy",
+"modelo": "TA-1424",
+"nome_comercial": "Nokia C21 Plus",
+"homologacao": "046072213411",
+"data": "18/01/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Apple Inc.",
+"modelo": "A1687",
+"nome_comercial": "iPhone 6s plus",
+"homologacao": "034561501993",
+"data": "24/01/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Apple Inc.",
+"modelo": "A1457",
+"nome_comercial": "iPhone 5s",
+"homologacao": "030301301993",
+"data": "02/02/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2245-1",
+"nome_comercial": "Motorola Edge 30 Neo",
+"homologacao": "106272200330",
+"data": "08/07/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2321-1",
+"nome_comercial": "motorola razr 40 ultra",
+"homologacao": "027332300330",
+"data": "04/11/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Trimble Inc.",
+"modelo": "TDC650",
+"nome_comercial": "TDC650, SP30",
+"homologacao": "030252306140",
+"data": "12/05/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "INFINIX MOBILITY LIMITED",
+"modelo": "X666B",
+"nome_comercial": "HOT 20 5G",
+"homologacao": "031122315156",
+"data": "18/04/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "GRUPO MULTILASER S.A.",
+"modelo": "S173",
+"nome_comercial": "Multi F 2, P9173 Multilaser F 2, P9173 Multi F 2",
+"homologacao": "101462203111",
+"data": "20/03/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "INFINIX MOBILITY LIMITED",
+"modelo": "X669C",
+"nome_comercial": "Smart 7, HOT 30i",
+"homologacao": "051362315156",
+"data": "10/04/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "INFINIX MOBILITY LIMITED",
+"modelo": "X6515",
+"nome_comercial": "Smart 7, HOT 30i",
+"homologacao": "051362315156",
+"data": "10/04/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX3830",
+"nome_comercial": null,
+"homologacao": "065732313366",
+"data": "12/06/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Asustek Computer Inc.",
+"modelo": "ASUS_AI2205_D",
+"nome_comercial": "ROG Phone 7, ROG Phone 7 PRO",
+"homologacao": "066702303109",
+"data": "19/06/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Asustek Computer Inc.",
+"modelo": "ASUS_AI2205_C",
+"nome_comercial": "ROG Phone 7, ROG Phone 7 PRO",
+"homologacao": "066702303109",
+"data": "19/06/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2347-1",
+"nome_comercial": "moto g84 5G",
+"homologacao": "117072300330",
+"data": "04/07/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2307-1",
+"nome_comercial": "motorola edge 40 neo",
+"homologacao": "117602300330",
+"data": "11/08/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "i.safe MOBILE GmbH",
+"modelo": "M120A01",
+"nome_comercial": "IS120.1 / IS120.2",
+"homologacao": "119452311868",
+"data": "18/08/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TCL Communication LTD",
+"modelo": "T507J",
+"nome_comercial": "TCL 408",
+"homologacao": "138872307600",
+"data": "18/08/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-X115",
+"nome_comercial": null,
+"homologacao": "144572300953",
+"data": "11/06/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TCL Communication LTD",
+"modelo": "T612B",
+"nome_comercial": null,
+"homologacao": "147722307600",
+"data": "06/11/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "HMD Global Oy",
+"modelo": "TA-1563",
+"nome_comercial": "Nokia 110 4G",
+"homologacao": "149922313411",
+"data": "20/10/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Shenzhen KEP Technology CO., LTD",
+"modelo": "DKT651",
+"nome_comercial": ", , , ,",
+"homologacao": "152612315260",
+"data": "13/09/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Shenzhen KEP Technology CO., LTD",
+"modelo": "DKS1",
+"nome_comercial": ", , , ,",
+"homologacao": "152612315260",
+"data": "13/09/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Shenzhen KEP Technology CO., LTD",
+"modelo": "DKM651-4G",
+"nome_comercial": ", , , ,",
+"homologacao": "152612315260",
+"data": "13/09/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Shenzhen KEP Technology CO., LTD",
+"modelo": "DKM651",
+"nome_comercial": ", , , ,",
+"homologacao": "152612315260",
+"data": "13/09/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Shenzhen KEP Technology CO., LTD",
+"modelo": "DKM652",
+"nome_comercial": ", , , ,",
+"homologacao": "152612315260",
+"data": "13/09/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "M2006C3LG",
+"nome_comercial": "Redmi 9A",
+"homologacao": "099532009185",
+"data": "19/09/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "23100RN82L",
+"nome_comercial": "Redmi 13C, POCO C65, Redmi 13C",
+"homologacao": "175342314550",
+"data": "10/05/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "2310FPCA4G",
+"nome_comercial": "Redmi 13C, POCO C65, Redmi 13C",
+"homologacao": "175342314550",
+"data": "10/05/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "23106RN0DA",
+"nome_comercial": "Redmi 13C, POCO C65, Redmi 13C",
+"homologacao": "175342314550",
+"data": "10/05/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2421-6",
+"nome_comercial": "moto g04s",
+"homologacao": "032192400330",
+"data": "20/07/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-S928B/DS",
+"nome_comercial": "Galaxy S24 Ultra",
+"homologacao": "206372300953",
+"data": "09/05/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2621-3",
+"nome_comercial": "Moto g67, Moto g77",
+"homologacao": "065862500330",
+"data": "14/04/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX3785",
+"nome_comercial": null,
+"homologacao": "215092313366",
+"data": "14/12/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX3760",
+"nome_comercial": null,
+"homologacao": "215602313366",
+"data": "14/12/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX3867",
+"nome_comercial": null,
+"homologacao": "217152313366",
+"data": "14/03/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-M556B/DS",
+"nome_comercial": null,
+"homologacao": "228762300953",
+"data": "27/02/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2363-1",
+"nome_comercial": ", moto g34 5G",
+"homologacao": "203412300330",
+"data": "29/12/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-A356E/DS",
+"nome_comercial": null,
+"homologacao": "235482300953",
+"data": "26/02/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-M156B/DSN",
+"nome_comercial": null,
+"homologacao": "238752300953",
+"data": "27/02/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Honeywell International Inc.",
+"modelo": "EDA5S-1",
+"nome_comercial": "ScanPal EDA5S",
+"homologacao": "001342206583",
+"data": "28/12/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Shenzhen Chainway Information Technology Co., Ltd.",
+"modelo": "C66",
+"nome_comercial": null,
+"homologacao": "239322311116",
+"data": "10/07/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Honor Device Co., Ltd",
+"modelo": "WDY-LX3",
+"nome_comercial": null,
+"homologacao": "001172415801",
+"data": "14/03/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "22041219PG",
+"nome_comercial": "POCO M4 5G, Redmi 10 5G",
+"homologacao": "051172214550",
+"data": "15/12/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Philips Electronics Hong Kong Ltd.",
+"modelo": "Teste SCH 4",
+"nome_comercial": "Teste SCH 4, Teste SCH 5",
+"homologacao": "022232409726",
+"data": "07/02/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Philips Electronics Hong Kong Ltd.",
+"modelo": "Teste SCH 5",
+"nome_comercial": "Teste SCH 4, Teste SCH 5",
+"homologacao": "022232409726",
+"data": "07/02/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX3910",
+"nome_comercial": null,
+"homologacao": "027862413366",
+"data": "07/05/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2401-1",
+"nome_comercial": ", motorola edge 50 ultr",
+"homologacao": "038502400330",
+"data": "21/07/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "2201117TL",
+"nome_comercial": "Redmi Note 11, Redmi Note 11",
+"homologacao": "007982209185",
+"data": "19/03/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "2201117TG",
+"nome_comercial": "Redmi Note 11, Redmi Note 11",
+"homologacao": "007982209185",
+"data": "19/03/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "HMD Global Oy",
+"modelo": "TA-1382",
+"nome_comercial": "NOKIA C01 Plus, NOKIA C01 Plus",
+"homologacao": "038952113411",
+"data": "11/04/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "HMD Global Oy",
+"modelo": "TA-1383",
+"nome_comercial": "NOKIA C01 Plus, NOKIA C01 Plus",
+"homologacao": "038952113411",
+"data": "11/04/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2535-1",
+"nome_comercial": "Motorola Moto G06",
+"homologacao": "031172500330",
+"data": "03/12/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX3939",
+"nome_comercial": null,
+"homologacao": "056572413366",
+"data": "19/03/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Guangdong OPPO Mobile  Telecommunications Co., Ltd",
+"modelo": "CPH2637",
+"nome_comercial": "OPPO Reno12 F 5G",
+"homologacao": "056642414862",
+"data": "09/07/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-F956B/DS",
+"nome_comercial": null,
+"homologacao": "057832400953",
+"data": "06/06/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "HMD Global Oy",
+"modelo": "TA-1632",
+"nome_comercial": null,
+"homologacao": "059232413411",
+"data": "22/07/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Guangdong OPPO Mobile  Telecommunications Co., Ltd",
+"modelo": "CPH2625",
+"nome_comercial": "OPPO Reno12 5G",
+"homologacao": "064752414862",
+"data": "19/07/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Apple Inc.",
+"modelo": "A3296",
+"nome_comercial": null,
+"homologacao": "068102401993",
+"data": "18/09/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2433-1",
+"nome_comercial": ", , moto g35 5G, moto g35 5G",
+"homologacao": "071042400330",
+"data": "07/12/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2433-2",
+"nome_comercial": ", , moto g35 5G, moto g35 5G",
+"homologacao": "071042400330",
+"data": "07/12/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "ITEL MOBILE LIMITED",
+"modelo": "A667LP",
+"nome_comercial": "A50",
+"homologacao": "071202416964",
+"data": "18/09/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Shenzhen Huafurui Technology Co., Ltd",
+"modelo": "A20",
+"nome_comercial": "CUBOT A20",
+"homologacao": "082072417111",
+"data": "17/12/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2621-5",
+"nome_comercial": "moto g max",
+"homologacao": "088092500330",
+"data": "19/10/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "22041219NY",
+"nome_comercial": "Redmi 10 5G",
+"homologacao": "051192214550",
+"data": "14/08/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "GRUPO MULTILASER S.A.",
+"modelo": "S146",
+"nome_comercial": "Multilaser E lite 2",
+"homologacao": "047452103111",
+"data": "20/09/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "HMD Global Oy",
+"modelo": "TA-1600",
+"nome_comercial": null,
+"homologacao": "079362413411",
+"data": "10/12/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "HMD Global Oy",
+"modelo": "TA-1640",
+"nome_comercial": "HMD Fusion",
+"homologacao": "083962413411",
+"data": "10/12/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "INFINIX MOBILITY LIMITED",
+"modelo": "X6532",
+"nome_comercial": "SMART 9",
+"homologacao": "084332415156",
+"data": "06/11/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "INFINIX MOBILITY LIMITED",
+"modelo": "X6532C",
+"nome_comercial": "SMART 9 HD",
+"homologacao": "084482415156",
+"data": "08/11/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "INFINIX MOBILITY LIMITED",
+"modelo": "X6531",
+"nome_comercial": "HOT 50i",
+"homologacao": "084502415156",
+"data": "16/12/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TECNO MOBILE LIMITED",
+"modelo": "KL8h",
+"nome_comercial": "TECNO SPARK 30C 5G",
+"homologacao": "084572413713",
+"data": "10/12/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "HMD Global Oy",
+"modelo": "TA-1681",
+"nome_comercial": "HMD Barbie Phone",
+"homologacao": "088922413411",
+"data": "05/12/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX3941",
+"nome_comercial": null,
+"homologacao": "089642413366",
+"data": "05/12/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "INVENTUS GROUP LTD",
+"modelo": "CT1",
+"nome_comercial": null,
+"homologacao": "091752416682",
+"data": "11/11/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Honor Device Co., Ltd",
+"modelo": "ALT-LX2",
+"nome_comercial": null,
+"homologacao": "092092415801",
+"data": "21/11/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2159-1",
+"nome_comercial": "moto e40, moto e30",
+"homologacao": "091942100330",
+"data": "14/11/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2159-2",
+"nome_comercial": "moto e40, moto e30",
+"homologacao": "091942100330",
+"data": "14/11/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "25118PC98G",
+"nome_comercial": "POCO M8 5G , Redmi note 15 5G",
+"homologacao": "062752509185",
+"data": "09/06/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "25080RABDG",
+"nome_comercial": null,
+"homologacao": "062732509185",
+"data": "09/12/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "25098RA98G",
+"nome_comercial": "POCO M8 5G , Redmi note 15 5G",
+"homologacao": "062752509185",
+"data": "09/06/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "GRUPO MULTILASER S.A.",
+"modelo": "S135",
+"nome_comercial": "UP MAX",
+"homologacao": "081702003111",
+"data": "14/11/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX5020",
+"nome_comercial": null,
+"homologacao": "109262413366",
+"data": "24/04/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "2412DPC0AG",
+"nome_comercial": "POCO X7 Pro 5G",
+"homologacao": "109372414550",
+"data": "03/09/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2553-1",
+"nome_comercial": "motorola razr 60",
+"homologacao": "110132400330",
+"data": "21/11/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2529-1",
+"nome_comercial": "moto g56 5G",
+"homologacao": "000732500330",
+"data": "18/08/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-A066M/DS",
+"nome_comercial": null,
+"homologacao": "111372400953",
+"data": "29/01/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "24116RACCG",
+"nome_comercial": "Redmi Note 14 Pro 4G",
+"homologacao": "111592409185",
+"data": "21/07/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX5070",
+"nome_comercial": null,
+"homologacao": "111982413366",
+"data": "02/04/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2605-3",
+"nome_comercial": "motorola edge 70 fusion, motorola edge 70 fusion plus",
+"homologacao": "082002500330",
+"data": "24/09/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "2502FRA65G",
+"nome_comercial": null,
+"homologacao": "012002509185",
+"data": "19/03/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TCL Communication LTD",
+"modelo": "T521D",
+"nome_comercial": null,
+"homologacao": "012432507600",
+"data": "06/06/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Honeywell International Inc.",
+"modelo": "CT37X1N",
+"nome_comercial": null,
+"homologacao": "012682501654",
+"data": "16/06/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX3963",
+"nome_comercial": null,
+"homologacao": "016532513366",
+"data": "14/05/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-F761B",
+"nome_comercial": null,
+"homologacao": "017172500953",
+"data": "29/05/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "ITEL MOBILE LIMITED",
+"modelo": "P673L",
+"nome_comercial": "Power 70",
+"homologacao": "018922516964",
+"data": "24/04/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Honeywell International Inc.",
+"modelo": "CT32X1",
+"nome_comercial": null,
+"homologacao": "019572501654",
+"data": "20/01/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Pepperl+Fuchs SE",
+"modelo": "Tab-Ex 05 DZ2",
+"nome_comercial": ",",
+"homologacao": "022862506150",
+"data": "30/06/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Pepperl+Fuchs SE",
+"modelo": "Tab-Ex 05 DZ1",
+"nome_comercial": ",",
+"homologacao": "022862506150",
+"data": "30/06/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-F966B/DS",
+"nome_comercial": null,
+"homologacao": "024532500953",
+"data": "29/05/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX5303",
+"nome_comercial": null,
+"homologacao": "025152513366",
+"data": "02/02/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Vivo Mobile Communication Co., Ltd",
+"modelo": "V2459",
+"nome_comercial": "JOVI Y29s 5G",
+"homologacao": "025592517361",
+"data": "27/06/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Honeywell International Inc.",
+"modelo": "CT40P-L1N",
+"nome_comercial": "CT40 XP",
+"homologacao": "041232306583",
+"data": "30/04/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-A175F/DS",
+"nome_comercial": null,
+"homologacao": "030872500953",
+"data": "03/09/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Hytera Communications Corporation Ltd.",
+"modelo": "pnc560",
+"nome_comercial": null,
+"homologacao": "195552206807",
+"data": "08/05/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Umi Smart (Hongkong) Limited",
+"modelo": "Note 90A",
+"nome_comercial": "UMIDIGI Note 90A",
+"homologacao": "032652517834",
+"data": "03/11/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2509-1",
+"nome_comercial": "Motorola edge 60 neo",
+"homologacao": "034282500330",
+"data": "29/12/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Apple Inc.",
+"modelo": "A3523",
+"nome_comercial": "iPhone 17 Pro",
+"homologacao": "036332501993",
+"data": "03/12/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Apple Inc.",
+"modelo": "A3520",
+"nome_comercial": "iPhone 17",
+"homologacao": "036812501993",
+"data": "15/09/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "INFINIX MOBILITY LIMITED",
+"modelo": "X6881",
+"nome_comercial": "HOT 50 Pro",
+"homologacao": "084432415156",
+"data": "02/12/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TECNO MOBILE LIMITED",
+"modelo": "CL7",
+"nome_comercial": "TECNO CAMON 30 5G",
+"homologacao": "084582413713",
+"data": "24/06/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "INFINIX MOBILITY LIMITED",
+"modelo": "X6882",
+"nome_comercial": "HOT 50",
+"homologacao": "084542415156",
+"data": "16/12/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TECNO MOBILE LIMITED",
+"modelo": "KM5",
+"nome_comercial": "TECNO SPARK 40",
+"homologacao": "040732513713",
+"data": "03/09/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TECNO MOBILE LIMITED",
+"modelo": "KM7",
+"nome_comercial": "TECNO SPARK 40 Pro+",
+"homologacao": "040762513713",
+"data": "25/08/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "INFINIX MOBILITY LIMITED",
+"modelo": "X6725",
+"nome_comercial": "Smart 10",
+"homologacao": "043472515156",
+"data": "19/11/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Huawei Technologies Co. Ltd",
+"modelo": "LMU-LX9",
+"nome_comercial": "HUAWEI Pura 80 Pro, HUAWEI Pura 80 Ultra",
+"homologacao": "043632503257",
+"data": "19/09/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Huawei Technologies Co. Ltd",
+"modelo": "LMR-LX9",
+"nome_comercial": "HUAWEI Pura 80 Pro, HUAWEI Pura 80 Ultra",
+"homologacao": "043632503257",
+"data": "19/09/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Shenzhen Huafurui Technology Co., Ltd",
+"modelo": "KINGKONG ES 3",
+"nome_comercial": "CUBOT KINGKONG ES 3",
+"homologacao": "045522517111",
+"data": "09/12/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "POSITIVO TECNOLOGIA S.A.",
+"modelo": "S533",
+"nome_comercial": "Twist 3 Pro, Twist 3",
+"homologacao": "077301803589",
+"data": "29/08/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "POSITIVO TECNOLOGIA S.A.",
+"modelo": "S513",
+"nome_comercial": "Twist 3 Pro, Twist 3",
+"homologacao": "077301803589",
+"data": "29/08/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2621-1",
+"nome_comercial": "Moto g67, Moto g77",
+"homologacao": "065862500330",
+"data": "14/04/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "INFINIX MOBILITY LIMITED",
+"modelo": "X6873",
+"nome_comercial": "GT 30 Pro",
+"homologacao": "057292515156",
+"data": "21/11/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "INFINIX MOBILITY LIMITED",
+"modelo": "X6728",
+"nome_comercial": "HOT 60i",
+"homologacao": "057372515156",
+"data": "26/09/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "POSITIVO TECNOLOGIA S.A.",
+"modelo": "P51",
+"nome_comercial": "POSITIVO P51",
+"homologacao": "099872303589",
+"data": "03/07/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Apple Inc.",
+"modelo": "A2638",
+"nome_comercial": "iPhone 13 Pro",
+"homologacao": "112732101993",
+"data": "24/09/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Juniper Systems, Inc",
+"modelo": "FC-700",
+"nome_comercial": ", , archer4",
+"homologacao": "062162517172",
+"data": "20/01/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Juniper Systems, Inc",
+"modelo": "SHC700",
+"nome_comercial": ", , archer4",
+"homologacao": "062162517172",
+"data": "20/01/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Juniper Systems, Inc",
+"modelo": "AR4",
+"nome_comercial": ", , archer4",
+"homologacao": "062162517172",
+"data": "20/01/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TCL Communication LTD",
+"modelo": "A601N",
+"nome_comercial": null,
+"homologacao": "063232507600",
+"data": "15/01/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX5253",
+"nome_comercial": null,
+"homologacao": "068242513366",
+"data": "12/12/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2655-1",
+"nome_comercial": "motorola razr 70 ultra",
+"homologacao": "070682500330",
+"data": "24/06/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-A576B/DS",
+"nome_comercial": null,
+"homologacao": "073162500953",
+"data": "19/02/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Guangdong OPPO Mobile  Telecommunications Co., Ltd",
+"modelo": "CPH2781",
+"nome_comercial": null,
+"homologacao": "079312514862",
+"data": "03/03/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Guangdong OPPO Mobile  Telecommunications Co., Ltd",
+"modelo": "CPH2815",
+"nome_comercial": ",",
+"homologacao": "079352514862",
+"data": "05/03/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Guangdong OPPO Mobile  Telecommunications Co., Ltd",
+"modelo": "CPH2817",
+"nome_comercial": ",",
+"homologacao": "079352514862",
+"data": "05/03/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Guangdong OPPO Mobile  Telecommunications Co., Ltd",
+"modelo": "CPH2819",
+"nome_comercial": null,
+"homologacao": "079692514862",
+"data": "21/01/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "25100RA69G",
+"nome_comercial": null,
+"homologacao": "080292509185",
+"data": "19/02/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Apple Inc.",
+"modelo": "A3634",
+"nome_comercial": "iPhone 17e",
+"homologacao": "081692501993",
+"data": "03/12/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Guangdong OPPO Mobile  Telecommunications Co., Ltd",
+"modelo": "CPH2791",
+"nome_comercial": null,
+"homologacao": "082112514862",
+"data": "28/04/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Guangdong OPPO Mobile  Telecommunications Co., Ltd",
+"modelo": "CPH2789",
+"nome_comercial": null,
+"homologacao": "084372514862",
+"data": "23/02/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2607-1",
+"nome_comercial": "edge 70 pro",
+"homologacao": "088222500330",
+"data": "24/06/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "INFINIX MOBILITY LIMITED",
+"modelo": "X6878",
+"nome_comercial": "NOTE 60 Pro",
+"homologacao": "089962515156",
+"data": "08/04/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX5107",
+"nome_comercial": null,
+"homologacao": "001412613366",
+"data": "23/03/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Huawei Technologies Co. Ltd",
+"modelo": "Sagittarius-L29E",
+"nome_comercial": null,
+"homologacao": "001432603257",
+"data": "12/03/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Guangdong OPPO Mobile  Telecommunications Co., Ltd",
+"modelo": "CPH2891",
+"nome_comercial": null,
+"homologacao": "007432614862",
+"data": "23/03/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Apple Inc.",
+"modelo": "A2215",
+"nome_comercial": "iPhone 11 Pro",
+"homologacao": "056841901993",
+"data": "12/12/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "ZTE Corporation",
+"modelo": "Z2577",
+"nome_comercial": "Nubia V80 Max",
+"homologacao": "010292601914",
+"data": "08/07/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Apple Inc.",
+"modelo": "A2403",
+"nome_comercial": "iPhone 12",
+"homologacao": "129962001993",
+"data": "07/12/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Apple Inc.",
+"modelo": "A2411",
+"nome_comercial": "iPhone 12 Pro Max",
+"homologacao": "129992001993",
+"data": "07/12/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Shenzhen Gotron Electronic CO.,LTD.",
+"modelo": "Note 20 Pro",
+"nome_comercial": null,
+"homologacao": "018712614213",
+"data": "10/04/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-A276B/DS",
+"nome_comercial": null,
+"homologacao": "019282600953",
+"data": "16/06/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Vivo Mobile Communication Co., Ltd",
+"modelo": "J2505",
+"nome_comercial": null,
+"homologacao": "024432617361",
+"data": "20/05/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Honeywell International Inc.",
+"modelo": "CT30PL1N",
+"nome_comercial": "CT30 XP",
+"homologacao": "095762206583",
+"data": "22/07/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Hytera Communications Corporation Ltd.",
+"modelo": "PTC680 FxB1",
+"nome_comercial": null,
+"homologacao": "038822006807",
+"data": "11/05/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "INFINIX MOBILITY LIMITED",
+"modelo": "X6840",
+"nome_comercial": "SMART 20",
+"homologacao": "028182615156",
+"data": "23/04/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "INFINIX MOBILITY LIMITED",
+"modelo": "X6895",
+"nome_comercial": "Hot 70, Hot 70",
+"homologacao": "031212615156",
+"data": "22/05/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "INFINIX MOBILITY LIMITED",
+"modelo": "X6895B",
+"nome_comercial": "Hot 70, Hot 70",
+"homologacao": "031212615156",
+"data": "22/05/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Guangdong OPPO Mobile  Telecommunications Co., Ltd",
+"modelo": "CPH2865",
+"nome_comercial": null,
+"homologacao": "031892614862",
+"data": "26/06/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-A085M/DS",
+"nome_comercial": null,
+"homologacao": "047592600953",
+"data": "17/08/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-A185G/DS",
+"nome_comercial": null,
+"homologacao": "048272600953",
+"data": "09/09/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Shenzhen Gotron Electronic CO.,LTD.",
+"modelo": "Armor X13",
+"nome_comercial": null,
+"homologacao": "048512614213",
+"data": "21/07/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Shenzhen Gotron Electronic CO.,LTD.",
+"modelo": "Armor X31",
+"nome_comercial": ",",
+"homologacao": "048552614213",
+"data": "24/06/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Shenzhen Gotron Electronic CO.,LTD.",
+"modelo": "Armor X32",
+"nome_comercial": ",",
+"homologacao": "048552614213",
+"data": "24/06/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Hytera Communications Corporation Ltd.",
+"modelo": "PNC380",
+"nome_comercial": null,
+"homologacao": "068322006807",
+"data": "01/09/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX3943",
+"nome_comercial": null,
+"homologacao": "098122413366",
+"data": "17/02/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TECNO MOBILE LIMITED",
+"modelo": "KN3",
+"nome_comercial": "TECNO SPARK Go 3",
+"homologacao": "052562613713",
+"data": "21/07/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Guangdong OPPO Mobile  Telecommunications Co., Ltd",
+"modelo": "CPH2931",
+"nome_comercial": null,
+"homologacao": "058712614862",
+"data": "20/08/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Guangdong OPPO Mobile  Telecommunications Co., Ltd",
+"modelo": "CPH2913",
+"nome_comercial": null,
+"homologacao": "058722614862",
+"data": "15/09/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2625-11",
+"nome_comercial": null,
+"homologacao": "059492600330",
+"data": "17/08/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2625-13",
+"nome_comercial": null,
+"homologacao": "059522600330",
+"data": "17/08/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TECNO MOBILE LIMITED",
+"modelo": "LK6",
+"nome_comercial": "TECNO POVA 8 5G",
+"homologacao": "063612613713",
+"data": "17/08/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TCL Communication LTD",
+"modelo": "T852K",
+"nome_comercial": "TCL P80 PRO",
+"homologacao": "063822607600",
+"data": "07/10/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "INFINIX MOBILITY LIMITED",
+"modelo": "X6896",
+"nome_comercial": null,
+"homologacao": "064692615156",
+"data": "18/08/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "M2102J20SG",
+"nome_comercial": "Poco X3 Pro,",
+"homologacao": "031612109185",
+"data": "20/05/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "URANYX INDUSTRIES LIMITED",
+"modelo": "USM003",
+"nome_comercial": "c17, hyper 7s, A17, A18, x26, flat 3c, marine, wave, bl7000, lagenio, pl, c66, c67, cl, c69, c71, c72, f112",
+"homologacao": "071972618234",
+"data": "18/08/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Seuic Technologies Co., Ltd.",
+"modelo": "AUTOID Q9",
+"nome_comercial": null,
+"homologacao": "010012310963",
+"data": "03/12/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Trimble Inc.",
+"modelo": "MobileMapper60_2",
+"nome_comercial": ",",
+"homologacao": "180762206140",
+"data": "02/12/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Vivo Mobile Communication Co., Ltd",
+"modelo": "J2608",
+"nome_comercial": null,
+"homologacao": "076832617361",
+"data": "07/10/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "GRUPO MULTILASER S.A.",
+"modelo": "VITA 4G",
+"nome_comercial": null,
+"homologacao": "173462303111",
+"data": "03/12/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "22101320G",
+"nome_comercial": "POCO X5 PRO 5G, POCO X5 PRO 5G",
+"homologacao": "001472314550",
+"data": "03/03/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "2201123G",
+"nome_comercial": "POCO X5 PRO 5G, POCO X5 PRO 5G",
+"homologacao": "001472314550",
+"data": "03/03/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2651-1",
+"nome_comercial": "motorola razr fold",
+"homologacao": "083372500330",
+"data": "24/06/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2421-1",
+"nome_comercial": ", moto g04",
+"homologacao": "205312300330",
+"data": "05/03/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2429-1",
+"nome_comercial": "motorola edge 50 fusion",
+"homologacao": "033452400330",
+"data": "08/05/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2451-3",
+"nome_comercial": "Motorola razr 50 ultra",
+"homologacao": "038552400330",
+"data": "21/07/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2341-1",
+"nome_comercial": "Motorola moto g14",
+"homologacao": "093622300330",
+"data": "06/12/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2507-1",
+"nome_comercial": "motorola edge 60 pro",
+"homologacao": "111082400330",
+"data": "15/09/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2427-1",
+"nome_comercial": "Moto g85 5G,",
+"homologacao": "060322400330",
+"data": "20/07/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2155-1",
+"nome_comercial": "Motorola Moto E 20",
+"homologacao": "091932100330",
+"data": "05/04/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2143-1",
+"nome_comercial": "Motorola Edge 20",
+"homologacao": "081992100330",
+"data": "10/05/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2075-3",
+"nome_comercial": "Motorola Moto G 5G Plus",
+"homologacao": "115312000330",
+"data": "10/05/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2053-5",
+"nome_comercial": "Moto E E6i",
+"homologacao": "178752000330",
+"data": "06/01/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2309-2",
+"nome_comercial": "ThinkPhone by Motorola",
+"homologacao": "180192200330",
+"data": "04/07/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2603-2",
+"nome_comercial": "motorola signature",
+"homologacao": "067622500330",
+"data": "09/06/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-F971B",
+"nome_comercial": null,
+"homologacao": "021432600953",
+"data": "24/06/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-A376B/DS",
+"nome_comercial": null,
+"homologacao": "090452500953",
+"data": "05/03/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-A135M/DS",
+"nome_comercial": null,
+"homologacao": "004322200953",
+"data": "19/09/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-M135M/DS",
+"nome_comercial": null,
+"homologacao": "032322200953",
+"data": "09/05/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-A528B/DS",
+"nome_comercial": null,
+"homologacao": "110482100953",
+"data": "30/05/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-F711B",
+"nome_comercial": null,
+"homologacao": "086972100953",
+"data": "28/04/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-A245M/DSN",
+"nome_comercial": null,
+"homologacao": "006622300953",
+"data": "13/07/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-A546E/DS",
+"nome_comercial": null,
+"homologacao": "219892200953",
+"data": "14/07/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-M346B/DS",
+"nome_comercial": null,
+"homologacao": "095832300953",
+"data": "22/06/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-A055M/DS",
+"nome_comercial": null,
+"homologacao": "139722300953",
+"data": "11/06/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-A057M/DS",
+"nome_comercial": "Galaxy A05s",
+"homologacao": "184262300953",
+"data": "16/05/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-F741B",
+"nome_comercial": null,
+"homologacao": "047712400953",
+"data": "16/05/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-A166M/DS",
+"nome_comercial": null,
+"homologacao": "068092400953",
+"data": "07/10/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-A165M/DS",
+"nome_comercial": null,
+"homologacao": "068682400953",
+"data": "03/10/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-A065M/DS",
+"nome_comercial": null,
+"homologacao": "063502400953",
+"data": "01/07/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-F766B",
+"nome_comercial": null,
+"homologacao": "017192500953",
+"data": "23/06/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "2602DPT53G",
+"nome_comercial": null,
+"homologacao": "006292609185",
+"data": "08/05/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Apple Inc.",
+"modelo": "A3714",
+"nome_comercial": null,
+"homologacao": "053532601993",
+"data": "10/09/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Apple Inc.",
+"modelo": "A2890",
+"nome_comercial": "iPhone 14 Pro",
+"homologacao": "111142201993",
+"data": "09/05/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Apple Inc.",
+"modelo": "A2894",
+"nome_comercial": "iPhone 14 Pro Max",
+"homologacao": "111172201993",
+"data": "19/09/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Apple Inc.",
+"modelo": "A3290",
+"nome_comercial": "iPhone 16 Plus",
+"homologacao": "068432401993",
+"data": "07/12/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TECNO MOBILE LIMITED",
+"modelo": "KL4h",
+"nome_comercial": "TECNO SPARK Go 1S",
+"homologacao": "066632513713",
+"data": "26/01/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TCL Communication LTD",
+"modelo": "T509K",
+"nome_comercial": null,
+"homologacao": "052472407600",
+"data": "29/10/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Zebra Technologies Corporation",
+"modelo": "TCW01G",
+"nome_comercial": "TC201",
+"homologacao": "052532608726",
+"data": "17/08/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-F731B",
+"nome_comercial": null,
+"homologacao": "080102300953",
+"data": "30/06/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "i.safe MOBILE GmbH",
+"modelo": "M53A01",
+"nome_comercial": "IS530.2, IS530.M1, IS530.RG, IS530.1",
+"homologacao": "119402311868",
+"data": "21/07/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TECNO MOBILE LIMITED",
+"modelo": "LH7n",
+"nome_comercial": "POVA 5",
+"homologacao": "051062313713",
+"data": "14/03/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TECNO MOBILE LIMITED",
+"modelo": "BG6",
+"nome_comercial": "Spark GO 2024",
+"homologacao": "233922313713",
+"data": "04/03/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "POSITIVO TECNOLOGIA S.A.",
+"modelo": "P28B",
+"nome_comercial": "P28",
+"homologacao": "083131703589",
+"data": "13/11/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TCL Communication LTD",
+"modelo": "T312E",
+"nome_comercial": null,
+"homologacao": "049612407600",
+"data": "05/06/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX5367",
+"nome_comercial": null,
+"homologacao": "034172613366",
+"data": "01/06/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX5388",
+"nome_comercial": null,
+"homologacao": "090732513366",
+"data": "23/01/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX3840",
+"nome_comercial": null,
+"homologacao": "206152313366",
+"data": "24/01/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX3999",
+"nome_comercial": null,
+"homologacao": "002852413366",
+"data": "13/05/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX3851",
+"nome_comercial": null,
+"homologacao": "035972413366",
+"data": "03/06/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX5555",
+"nome_comercial": null,
+"homologacao": "049362513366",
+"data": "21/10/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "HMD Global Oy",
+"modelo": "TA-1421",
+"nome_comercial": "Nokia G11 Plus",
+"homologacao": "046052213411",
+"data": "20/01/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "HMD Global Oy",
+"modelo": "TA-1667",
+"nome_comercial": "Nokia 110 4G, Nokia 105 4G",
+"homologacao": "001122513411",
+"data": "19/03/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "HMD Global Oy",
+"modelo": "TA-1659",
+"nome_comercial": "Nokia 110 4G, Nokia 105 4G",
+"homologacao": "001122513411",
+"data": "19/03/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "2109119DG",
+"nome_comercial": null,
+"homologacao": "113482109185",
+"data": "20/05/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "2201116PG",
+"nome_comercial": ",",
+"homologacao": "021402209185",
+"data": "10/04/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "2201116SG",
+"nome_comercial": ",",
+"homologacao": "021402209185",
+"data": "10/04/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Honeywell International Inc.",
+"modelo": "CT47X1N",
+"nome_comercial": null,
+"homologacao": "073462401654",
+"data": "04/12/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "ZTE Corporation",
+"modelo": "Blade A35",
+"nome_comercial": ",",
+"homologacao": "079702401914",
+"data": "24/12/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "ZTE Corporation",
+"modelo": "Blade A55",
+"nome_comercial": ",",
+"homologacao": "079702401914",
+"data": "24/12/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "ZTE Corporation",
+"modelo": "ZTE V50 DESIGN",
+"nome_comercial": "Blade V50 Design",
+"homologacao": "187262301914",
+"data": "05/02/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Eastern Communications Co., Ltd",
+"modelo": "kjhgkjg",
+"nome_comercial": "MODELO TESTE1, ghkjh",
+"homologacao": "022182408294",
+"data": "02/02/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Eastern Communications Co., Ltd",
+"modelo": "MODELO TESTE1",
+"nome_comercial": "MODELO TESTE1, ghkjh",
+"homologacao": "022182408294",
+"data": "02/02/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "2406APNFAG",
+"nome_comercial": "Xiaomi 14T",
+"homologacao": "077972409185",
+"data": "11/09/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Honeywell International Inc.",
+"modelo": "CN85L1N",
+"nome_comercial": "Dolphin CN85",
+"homologacao": "089521806583",
+"data": "25/10/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TCL Communication LTD",
+"modelo": "T517H",
+"nome_comercial": ", ,",
+"homologacao": "016792507600",
+"data": "29/05/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TCL Communication LTD",
+"modelo": "T517J",
+"nome_comercial": ", ,",
+"homologacao": "016792507600",
+"data": "29/05/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TCL Communication LTD",
+"modelo": "T517D",
+"nome_comercial": ", ,",
+"homologacao": "016792507600",
+"data": "29/05/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TCL Communication LTD",
+"modelo": "T803E",
+"nome_comercial": null,
+"homologacao": "070802407600",
+"data": "04/11/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "INFINIX MOBILITY LIMITED",
+"modelo": "X670",
+"nome_comercial": "NOTE 12",
+"homologacao": "153402215156",
+"data": "04/01/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "INFINIX MOBILITY LIMITED",
+"modelo": "X6870",
+"nome_comercial": "Infinix NOTE 50S 5G",
+"homologacao": "036932515156",
+"data": "20/08/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "INFINIX MOBILITY LIMITED",
+"modelo": "X6857",
+"nome_comercial": null,
+"homologacao": "026772515156",
+"data": "11/08/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "ShenZhen AORO Communication Equipment CO., LTD",
+"modelo": "A9",
+"nome_comercial": "Antagus Ex Phone A9",
+"homologacao": "106382315440",
+"data": "16/06/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Honeywell International Inc.",
+"modelo": "CT45-L1N-G",
+"nome_comercial": ", ,",
+"homologacao": "037602606583",
+"data": "09/06/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Honeywell International Inc.",
+"modelo": "CT45P-L1N-2",
+"nome_comercial": ", ,",
+"homologacao": "037602606583",
+"data": "09/06/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Honeywell International Inc.",
+"modelo": "CT45P-L1N-E",
+"nome_comercial": ", ,",
+"homologacao": "037602606583",
+"data": "09/06/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Honeywell International Inc.",
+"modelo": "EDA51-1",
+"nome_comercial": "ScanPal EDA51",
+"homologacao": "072991806583",
+"data": "10/01/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "BLU PRODUCTS, Inc.",
+"modelo": "B6",
+"nome_comercial": null,
+"homologacao": "130052206887",
+"data": "05/10/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Asustek Computer Inc.",
+"modelo": "ASUS_AI2203_D",
+"nome_comercial": "ROG Phone 6D",
+"homologacao": "167352203109",
+"data": "06/12/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Asustek Computer Inc.",
+"modelo": "ZS676KS",
+"nome_comercial": "ROG Phone 5, ROG Phone 5s",
+"homologacao": "021632103109",
+"data": "11/05/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Asustek Computer Inc.",
+"modelo": "ZS673KS",
+"nome_comercial": "ROG Phone 5, ROG Phone 5s",
+"homologacao": "021632103109",
+"data": "11/05/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Guizhou FortuneShip Technology Co., Ltd.",
+"modelo": "HIT P12",
+"nome_comercial": null,
+"homologacao": "166172009445",
+"data": "04/04/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Zebra Technologies Corporation",
+"modelo": "TC15BK",
+"nome_comercial": "Touch Computer",
+"homologacao": "105782208726",
+"data": "05/08/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2237-1",
+"nome_comercial": ", moto g73 5G",
+"homologacao": "160332200330",
+"data": "13/09/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "HMD Global Oy",
+"modelo": "TA-1333",
+"nome_comercial": "Nokia 5.4",
+"homologacao": "157132013411",
+"data": "20/05/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Bullitt Group, Ltd",
+"modelo": "S62 PRO",
+"nome_comercial": "CAT S62 PRO",
+"homologacao": "157522108787",
+"data": "05/08/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "YUNJI (HONG KONG) HOLDINGS CO LTD",
+"modelo": "R5 Pro",
+"nome_comercial": null,
+"homologacao": "173732111612",
+"data": "05/01/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Apple Inc.",
+"modelo": "A2296",
+"nome_comercial": "iPhone SE",
+"homologacao": "013332001993",
+"data": "03/09/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Apple Inc.",
+"modelo": "A3094",
+"nome_comercial": "iPhone 15 Plus",
+"homologacao": "127582301993",
+"data": "07/12/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Shen Zhen Teamwork Reliance Electronic Co Ltd",
+"modelo": "CX-906",
+"nome_comercial": null,
+"homologacao": "070791703439",
+"data": "22/05/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Guizhou Yourong Chuang Communication Technology Co",
+"modelo": "CE-2124",
+"nome_comercial": null,
+"homologacao": "082182416883",
+"data": "11/11/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Nubia Technology Co., Ltd.",
+"modelo": "NX809J",
+"nome_comercial": "REDMAGIC 11 Pro, REDMAGIC 11S Pro",
+"homologacao": "048302616471",
+"data": "03/12/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Vivo Mobile Communication Co., Ltd",
+"modelo": "J2503",
+"nome_comercial": null,
+"homologacao": "063672517361",
+"data": "24/06/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Rhino Mobility LLC",
+"modelo": "C6-ROW",
+"nome_comercial": null,
+"homologacao": "060272518172",
+"data": "21/10/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "BLU PRODUCTS, Inc.",
+"modelo": "B3",
+"nome_comercial": null,
+"homologacao": "130042206887",
+"data": "13/10/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Pepperl+Fuchs SE",
+"modelo": "Smart-Ex 02",
+"nome_comercial": null,
+"homologacao": "088941906150",
+"data": "06/12/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Shanghai Xiangcheng Communication Tech Co.,LTD",
+"modelo": "Ranger2K",
+"nome_comercial": null,
+"homologacao": "042932414711",
+"data": "28/06/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Shanghai Xiangcheng Communication Tech Co.,LTD",
+"modelo": "Ranger2",
+"nome_comercial": "CPX100",
+"homologacao": "028802414711",
+"data": "08/04/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Guangdong OPPO Mobile  Telecommunications Co., Ltd",
+"modelo": "CPH2531",
+"nome_comercial": null,
+"homologacao": "113002314862",
+"data": "17/08/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Guangdong OPPO Mobile  Telecommunications Co., Ltd",
+"modelo": "CPH2557",
+"nome_comercial": "OPPO A79 5G",
+"homologacao": "003132414862",
+"data": "28/04/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Guangdong OPPO Mobile  Telecommunications Co., Ltd",
+"modelo": "CPH2695",
+"nome_comercial": "OPPO A5 Pro 5G",
+"homologacao": "104822414862",
+"data": "17/02/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Guangdong OPPO Mobile  Telecommunications Co., Ltd",
+"modelo": "CPH2699",
+"nome_comercial": "OPPO Reno13 F 5G",
+"homologacao": "104892414862",
+"data": "27/01/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Janam Technologies LLC",
+"modelo": "XT3",
+"nome_comercial": null,
+"homologacao": "079632315720",
+"data": "19/09/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Honor Device Co., Ltd",
+"modelo": "NLA-LX1",
+"nome_comercial": null,
+"homologacao": "064552515801",
+"data": "09/12/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Honor Device Co., Ltd",
+"modelo": "CLK-LX2",
+"nome_comercial": null,
+"homologacao": "041692415801",
+"data": "10/07/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Nubia Technology Co., Ltd.",
+"modelo": "NX789J",
+"nome_comercial": "REDMAGIC 10S PRO",
+"homologacao": "005462516471",
+"data": "04/07/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Nubia Technology Co., Ltd.",
+"modelo": "NX769J",
+"nome_comercial": "REDMAGIC 9 PRO, REDMAGIC 9S PRO,",
+"homologacao": "000022416471",
+"data": "24/09/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "POSITIVO TECNOLOGIA S.A.",
+"modelo": "S675",
+"nome_comercial": null,
+"homologacao": "111832403589",
+"data": "03/12/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "POSITIVO TECNOLOGIA S.A.",
+"modelo": "S620",
+"nome_comercial": "Twist 5",
+"homologacao": "130772203589",
+"data": "09/01/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "POSITIVO TECNOLOGIA S.A.",
+"modelo": "P26",
+"nome_comercial": "POSITIVO P26",
+"homologacao": "032801903589",
+"data": "19/11/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "FTC COMERCIO E REPRESENTACOES LTDA",
+"modelo": "VOLT L +",
+"nome_comercial": ",",
+"homologacao": "071332110997",
+"data": "09/08/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "GRUPO MULTILASER S.A.",
+"modelo": "S177",
+"nome_comercial": "P9177, G3",
+"homologacao": "084282203111",
+"data": "02/12/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "GRUPO MULTILASER S.A.",
+"modelo": "S154",
+"nome_comercial": "Multilaser G2",
+"homologacao": "019702103111",
+"data": "12/05/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Honor Device Co., Ltd",
+"modelo": "ALI-NX3",
+"nome_comercial": "Honor X6b 5G, Honor X6b 5G",
+"homologacao": "111432415801",
+"data": "14/04/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Honor Device Co., Ltd",
+"modelo": "GFY-LX3",
+"nome_comercial": "HONOR X5b Plus de 256Gb, HONOR X5b de 128Gb",
+"homologacao": "096932415801",
+"data": "13/01/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Honor Device Co., Ltd",
+"modelo": "ALT-NX3",
+"nome_comercial": "Honor X6b 5G, Honor X6b 5G",
+"homologacao": "111432415801",
+"data": "14/04/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Honor Device Co., Ltd",
+"modelo": "ALI-NX1",
+"nome_comercial": ", Magic6 Lite",
+"homologacao": "042202415801",
+"data": "24/09/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2423-6",
+"nome_comercial": "moto g24",
+"homologacao": "206672300330",
+"data": "13/04/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2409-2",
+"nome_comercial": ", motorola edge 50 neo",
+"homologacao": "069842400330",
+"data": "24/11/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2505-3",
+"nome_comercial": "motorola edge 60",
+"homologacao": "109032400330",
+"data": "15/09/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2437-1",
+"nome_comercial": "moto g75 5G",
+"homologacao": "078012400330",
+"data": "26/12/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2127-1",
+"nome_comercial": "Moto G G10",
+"homologacao": "178242000330",
+"data": "06/01/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2129-1",
+"nome_comercial": "Moto G G30",
+"homologacao": "178722000330",
+"data": "10/01/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2227-1",
+"nome_comercial": "Moto e32",
+"homologacao": "183952100330",
+"data": "05/08/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "SKY Phone LLC",
+"modelo": "SKY 4.0D",
+"nome_comercial": null,
+"homologacao": "002811600782",
+"data": "16/04/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-M236B/DS",
+"nome_comercial": null,
+"homologacao": "028742200953",
+"data": "06/05/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-M526B/DS",
+"nome_comercial": null,
+"homologacao": "128972100953",
+"data": "04/04/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-T225",
+"nome_comercial": null,
+"homologacao": "034692100953",
+"data": "23/11/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-G556B",
+"nome_comercial": "Galaxy XCover7",
+"homologacao": "190722300953",
+"data": "16/05/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-S921B/DS",
+"nome_comercial": "Galaxy S24",
+"homologacao": "203902300953",
+"data": "09/05/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-A155M/DSN",
+"nome_comercial": null,
+"homologacao": "198252300953",
+"data": "11/12/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-A566E/DS",
+"nome_comercial": null,
+"homologacao": "107622400953",
+"data": "03/02/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "POSITIVO TECNOLOGIA S.A.",
+"modelo": "S509 4G",
+"nome_comercial": "Twist 4G, Twist 4 Pro",
+"homologacao": "002482603589",
+"data": "23/07/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "POSITIVO TECNOLOGIA S.A.",
+"modelo": "S518",
+"nome_comercial": "Twist 4G, Twist 4 Pro",
+"homologacao": "002482603589",
+"data": "23/07/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "POSITIVO TECNOLOGIA S.A.",
+"modelo": "Q20",
+"nome_comercial": "Positivo Q20",
+"homologacao": "099492003589",
+"data": "19/09/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "POSITIVO TECNOLOGIA S.A.",
+"modelo": "P38",
+"nome_comercial": "POSITIVO P38,",
+"homologacao": "042732003589",
+"data": "31/10/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "POSITIVO TECNOLOGIA S.A.",
+"modelo": "X676B",
+"nome_comercial": "Note 12 Pro",
+"homologacao": "127822203589",
+"data": "13/04/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Solutions, Inc.",
+"modelo": "LEX L11a",
+"nome_comercial": "LEX L11",
+"homologacao": "068901801699",
+"data": "09/03/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Zebra Technologies Corporation",
+"modelo": "TC26BK",
+"nome_comercial": "TC26",
+"homologacao": "133992002439",
+"data": "06/02/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "ITEL MOBILE LIMITED",
+"modelo": "C681L",
+"nome_comercial": "CITY 200",
+"homologacao": "043262616964",
+"data": "17/06/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Hytera Communications Corporation Ltd.",
+"modelo": "PDC680 UpB1",
+"nome_comercial": null,
+"homologacao": "127772306807",
+"data": "06/08/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Hytera Communications Corporation Ltd.",
+"modelo": "PDC680 V1B1",
+"nome_comercial": null,
+"homologacao": "066642506807",
+"data": "03/11/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TCL Communication LTD",
+"modelo": "T610K",
+"nome_comercial": "TCL 40 SE",
+"homologacao": "009972307600",
+"data": "26/05/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Apple Inc.",
+"modelo": "A1723",
+"nome_comercial": "iPhone SE)",
+"homologacao": "000891601993",
+"data": "08/02/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "GRUPO MULTILASER S.A.",
+"modelo": "S168",
+"nome_comercial": null,
+"homologacao": "048382203111",
+"data": "11/11/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "GRUPO MULTILASER S.A.",
+"modelo": "S142",
+"nome_comercial": "FLIP VITA LITE",
+"homologacao": "154672003111",
+"data": "12/06/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "GRUPO MULTILASER S.A.",
+"modelo": "S152",
+"nome_comercial": "Multilaser F Pro 2",
+"homologacao": "011672103111",
+"data": "01/04/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "GRUPO MULTILASER S.A.",
+"modelo": "S076",
+"nome_comercial": "UP PLAY",
+"homologacao": "032241803111",
+"data": "10/06/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "25128RN17L",
+"nome_comercial": "Redmi A7 Pro, POCO C81",
+"homologacao": "006272609185",
+"data": "02/04/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "25128PC17L",
+"nome_comercial": "Redmi A7 Pro, POCO C81",
+"homologacao": "006272609185",
+"data": "02/04/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "2510DRA23L",
+"nome_comercial": "Redmi Note 15, Redmi Note 15",
+"homologacao": "075022509185",
+"data": "15/01/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "2510DRA23E",
+"nome_comercial": "Redmi Note 15, Redmi Note 15",
+"homologacao": "075022509185",
+"data": "15/01/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Asustek Computer Inc.",
+"modelo": "ASUS_AI2302",
+"nome_comercial": "Zenfone 10",
+"homologacao": "118332303109",
+"data": "09/10/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Asustek Computer Inc.",
+"modelo": "AI2202",
+"nome_comercial": "Zenfone 9",
+"homologacao": "111532203109",
+"data": "21/10/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Datalogic S.R.L.",
+"modelo": "AELNRNA",
+"nome_comercial": null,
+"homologacao": "019302501726",
+"data": "01/09/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TCL Communication LTD",
+"modelo": "5164D",
+"nome_comercial": "TCL 305i",
+"homologacao": "081482207600",
+"data": "04/10/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Guangdong OPPO Mobile  Telecommunications Co., Ltd",
+"modelo": "CPH2783",
+"nome_comercial": ",",
+"homologacao": "079702514862",
+"data": "28/01/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Guangdong OPPO Mobile  Telecommunications Co., Ltd",
+"modelo": "CPH2853",
+"nome_comercial": ",",
+"homologacao": "079702514862",
+"data": "28/01/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Guangdong OPPO Mobile  Telecommunications Co., Ltd",
+"modelo": "CPH2363",
+"nome_comercial": "OPPO Reno7",
+"homologacao": "084852214862",
+"data": "12/08/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "ZTE Corporation",
+"modelo": "Blade A31 Lite",
+"nome_comercial": null,
+"homologacao": "020182201914",
+"data": "09/05/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Pepperl+Fuchs SE",
+"modelo": "SMART-EX 03",
+"nome_comercial": null,
+"homologacao": "086672406150",
+"data": "02/12/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TECNO MOBILE LIMITED",
+"modelo": "KM4",
+"nome_comercial": "TECNO SPARK GO 2",
+"homologacao": "040742513713",
+"data": "14/08/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TECNO MOBILE LIMITED",
+"modelo": "LJ6",
+"nome_comercial": "TECNO POVA 7",
+"homologacao": "040752513713",
+"data": "06/08/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Honeywell International Inc.",
+"modelo": "EDA51K-1",
+"nome_comercial": null,
+"homologacao": "179092006583",
+"data": "18/12/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Apple Inc.",
+"modelo": "A2882",
+"nome_comercial": "iPhone 14",
+"homologacao": "109862201993",
+"data": "04/12/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Zebra Technologies Corporation",
+"modelo": "TC57HO",
+"nome_comercial": "TC57",
+"homologacao": "003191908726",
+"data": "28/12/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "2201117SL",
+"nome_comercial": null,
+"homologacao": "021192209185",
+"data": "08/04/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Vivo Mobile Communication Co., Ltd",
+"modelo": "J2508",
+"nome_comercial": ", JOVI Y21 5G",
+"homologacao": "002952617361",
+"data": "03/12/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX3521",
+"nome_comercial": null,
+"homologacao": "011672213366",
+"data": "23/08/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX3686",
+"nome_comercial": "Realme 10 Pro+ 5G",
+"homologacao": "152972213366",
+"data": "04/05/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX3997",
+"nome_comercial": null,
+"homologacao": "047092413366",
+"data": "03/06/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX5106",
+"nome_comercial": null,
+"homologacao": "034382513366",
+"data": "25/08/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "HMD Global Oy",
+"modelo": "TA-1370",
+"nome_comercial": "Nokia G50",
+"homologacao": "120462113411",
+"data": "20/01/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "HMD Global Oy",
+"modelo": "TA-1474",
+"nome_comercial": "Nokia 2660 Flip",
+"homologacao": "205852213411",
+"data": "16/08/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "HMD Global Oy",
+"modelo": "TA-1393",
+"nome_comercial": "Nokia 105 4G",
+"homologacao": "040492213411",
+"data": "16/02/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Zebra Technologies Corporation",
+"modelo": "TC58B1",
+"nome_comercial": "TC58",
+"homologacao": "107262308726",
+"data": "12/11/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "2312CRNCCL",
+"nome_comercial": "REDMI A3+, REDMI A3+",
+"homologacao": "237932314550",
+"data": "05/02/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "23129RN51X",
+"nome_comercial": "REDMI A3+, REDMI A3+",
+"homologacao": "237932314550",
+"data": "05/02/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Shanghai Xiangcheng Communication Tech Co.,LTD",
+"modelo": "Ranger 2K(N)",
+"nome_comercial": null,
+"homologacao": "046582514711",
+"data": "20/10/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Shenzhen Conquest communication Equipment Co., LTD",
+"modelo": "CONQUEST-S16",
+"nome_comercial": "CONQUEST S16 ATEX",
+"homologacao": "167412208682",
+"data": "01/04/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Apple Inc.",
+"modelo": "A3517",
+"nome_comercial": "iPhone Air",
+"homologacao": "036792501993",
+"data": "15/09/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "INFINIX MOBILITY LIMITED",
+"modelo": "X6837",
+"nome_comercial": "Hot 40 Pro",
+"homologacao": "052862415156",
+"data": "31/10/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-A526B/DS",
+"nome_comercial": null,
+"homologacao": "174942000953",
+"data": "14/04/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Shenzhen Yunji Intelligent Technology Co., Ltd.",
+"modelo": "WP53 S",
+"nome_comercial": "Smart Phone, Smart Phone, Smart Phone",
+"homologacao": "028822618146",
+"data": "17/08/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Shenzhen Yunji Intelligent Technology Co., Ltd.",
+"modelo": "WP53 Pro",
+"nome_comercial": "Smart Phone, Smart Phone, Smart Phone",
+"homologacao": "028822618146",
+"data": "17/08/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Shenzhen Yunji Intelligent Technology Co., Ltd.",
+"modelo": "WP53",
+"nome_comercial": "Smart Phone, Smart Phone, Smart Phone",
+"homologacao": "028822618146",
+"data": "17/08/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Shenzhen Yunji Intelligent Technology Co., Ltd.",
+"modelo": "WP55",
+"nome_comercial": null,
+"homologacao": "028832618146",
+"data": "28/08/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Shenzhen Yishunxing Technology Co., Itd",
+"modelo": "M550",
+"nome_comercial": null,
+"homologacao": "077672619430",
+"data": "07/10/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "ITEL MOBILE LIMITED",
+"modelo": "C671L",
+"nome_comercial": "City100",
+"homologacao": "044422516964",
+"data": "14/08/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "INFINIX MOBILITY LIMITED",
+"modelo": "X6891",
+"nome_comercial": "GT 50 Pro",
+"homologacao": "025142615156",
+"data": "23/04/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "INFINIX MOBILITY LIMITED",
+"modelo": "X6531B",
+"nome_comercial": "HOT 50i",
+"homologacao": "087492415156",
+"data": "19/12/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "INFINIX MOBILITY LIMITED",
+"modelo": "X688B",
+"nome_comercial": "HOT 11 PLAY",
+"homologacao": "153392215156",
+"data": "11/11/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "INFINIX MOBILITY LIMITED",
+"modelo": "X6886",
+"nome_comercial": "HOT 60 PRO+",
+"homologacao": "053412515156",
+"data": "17/09/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "ITEL MOBILE LIMITED",
+"modelo": "S686LN",
+"nome_comercial": "S25 Ultra",
+"homologacao": "014972516964",
+"data": "01/04/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Shenzhen Huafurui Technology Co., Ltd",
+"modelo": "KINGKONG MINI 4",
+"nome_comercial": "CUBOT KINGKONG MINI 4",
+"homologacao": "080482517111",
+"data": "12/03/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "26081RA18L",
+"nome_comercial": ",",
+"homologacao": "057982609185",
+"data": "14/08/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Vivo Mobile Communication Co., Ltd",
+"modelo": "V2440",
+"nome_comercial": "JOVI V50 Lite 5G",
+"homologacao": "010962517361",
+"data": "17/03/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Power Idea Technology (Shenzhen) Co., Ltd.",
+"modelo": "RG750",
+"nome_comercial": null,
+"homologacao": "003812517527",
+"data": "14/05/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "POSITIVO TECNOLOGIA S.A.",
+"modelo": "S514",
+"nome_comercial": "Twist 4 Fit, Twist 4",
+"homologacao": "154282003589",
+"data": "29/12/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TECNO MOBILE LIMITED",
+"modelo": "CH6i",
+"nome_comercial": "Camon 19 Neo",
+"homologacao": "112062213713",
+"data": "15/09/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TECNO MOBILE LIMITED",
+"modelo": "BF7",
+"nome_comercial": "SPARK Go 2023",
+"homologacao": "050972313713",
+"data": "14/06/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TECNO MOBILE LIMITED",
+"modelo": "BF6",
+"nome_comercial": "POP 7",
+"homologacao": "051042313713",
+"data": "17/05/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TECNO MOBILE LIMITED",
+"modelo": "KJ6",
+"nome_comercial": "Spark 20 Pro",
+"homologacao": "233802313713",
+"data": "04/03/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Nothing Technology Limited",
+"modelo": "A069",
+"nome_comercial": null,
+"homologacao": "012452616806",
+"data": "08/04/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Shenzhen Gotron Electronic CO.,LTD.",
+"modelo": "Armor 22",
+"nome_comercial": ",",
+"homologacao": "048542614213",
+"data": "24/06/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Shenzhen Gotron Electronic CO.,LTD.",
+"modelo": "Armor 24",
+"nome_comercial": ",",
+"homologacao": "048542614213",
+"data": "24/06/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "25078RA3EL",
+"nome_comercial": ",",
+"homologacao": "034212509185",
+"data": "11/08/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Shanghai Unihertz E-Commerce Co., Ltd",
+"modelo": "ATOM",
+"nome_comercial": null,
+"homologacao": "001692214299",
+"data": "16/02/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "21121119VL",
+"nome_comercial": null,
+"homologacao": "052192214550",
+"data": "05/05/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "2311DRK48G",
+"nome_comercial": "POCO X6 PRO 5G",
+"homologacao": "217522314550",
+"data": "14/01/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "23129RA5FL",
+"nome_comercial": "Redmi Note 13",
+"homologacao": "221962314550",
+"data": "10/06/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "25069PTEBG",
+"nome_comercial": "Xiaomi 15T",
+"homologacao": "043402514550",
+"data": "05/11/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "CIRRUS LAB PESQUISA E DESENVOLVIMENTO LTDA",
+"modelo": "Teste/Eldorado.02",
+"nome_comercial": null,
+"homologacao": "022242416054",
+"data": "02/02/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TECNO MOBILE LIMITED",
+"modelo": "KN4n",
+"nome_comercial": "TECNO SPARK 50",
+"homologacao": "068832613713",
+"data": "17/08/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TECNO MOBILE LIMITED",
+"modelo": "KI8",
+"nome_comercial": "SPARK 10 5G",
+"homologacao": "051002313713",
+"data": "26/05/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Honor Device Co., Ltd",
+"modelo": "LLY-LX1",
+"nome_comercial": null,
+"homologacao": "041742415801",
+"data": "10/07/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "POSITIVO TECNOLOGIA S.A.",
+"modelo": "Note 10 Pro",
+"nome_comercial": null,
+"homologacao": "124422103589",
+"data": "12/05/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Vivo Mobile Communication Co., Ltd",
+"modelo": "J2506",
+"nome_comercial": null,
+"homologacao": "084662517361",
+"data": "13/01/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-A156M/DSN",
+"nome_comercial": null,
+"homologacao": "198242300953",
+"data": "14/01/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "United Time (Utime)",
+"modelo": "BCE03",
+"nome_comercial": null,
+"homologacao": "126792108134",
+"data": "09/11/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Neway Intelligence (Shenzhen) Co., Ltd",
+"modelo": "X7 Pro",
+"nome_comercial": ", , , ,",
+"homologacao": "023802618819",
+"data": "07/04/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Neway Intelligence (Shenzhen) Co., Ltd",
+"modelo": "GT20 PRO",
+"nome_comercial": ", , , ,",
+"homologacao": "023802618819",
+"data": "07/04/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Neway Intelligence (Shenzhen) Co., Ltd",
+"modelo": "S25 ULTRA",
+"nome_comercial": ", , , ,",
+"homologacao": "023802618819",
+"data": "07/04/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Neway Intelligence (Shenzhen) Co., Ltd",
+"modelo": "P70 Ultra",
+"nome_comercial": ", , , ,",
+"homologacao": "023802618819",
+"data": "07/04/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Neway Intelligence (Shenzhen) Co., Ltd",
+"modelo": "Pro 13",
+"nome_comercial": ", , , ,",
+"homologacao": "023802618819",
+"data": "07/04/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX3933",
+"nome_comercial": null,
+"homologacao": "056882413366",
+"data": "10/04/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-A076M/DS",
+"nome_comercial": null,
+"homologacao": "057202500953",
+"data": "19/12/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX5366",
+"nome_comercial": null,
+"homologacao": "022142613366",
+"data": "08/06/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX3301",
+"nome_comercial": "(realme GT 2 Pro)",
+"homologacao": "004002213366",
+"data": "07/03/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX3581",
+"nome_comercial": "(realme C30)",
+"homologacao": "075232213366",
+"data": "06/07/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX3780",
+"nome_comercial": null,
+"homologacao": "107332313366",
+"data": "13/09/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX3890",
+"nome_comercial": null,
+"homologacao": "203362313366",
+"data": "11/12/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX3842",
+"nome_comercial": null,
+"homologacao": "051662413366",
+"data": "03/06/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX3938",
+"nome_comercial": null,
+"homologacao": "095412413366",
+"data": "17/12/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX5566",
+"nome_comercial": null,
+"homologacao": "065502513366",
+"data": "09/12/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "HMD Global Oy",
+"modelo": "TA-1404",
+"nome_comercial": null,
+"homologacao": "185862113411",
+"data": "09/05/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "2201117PG",
+"nome_comercial": null,
+"homologacao": "021182209185",
+"data": "09/03/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "22101316G",
+"nome_comercial": "Redmi Note 12 Pro",
+"homologacao": "217592209185",
+"data": "11/08/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "22111317G",
+"nome_comercial": "Redmi Note 12 5G , POCO X5 5G",
+"homologacao": "217652209185",
+"data": "09/02/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "22111317PG",
+"nome_comercial": "Redmi Note 12 5G , POCO X5 5G",
+"homologacao": "217652209185",
+"data": "09/02/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Caltta Technologies Co., Ltd.",
+"modelo": "e720",
+"nome_comercial": null,
+"homologacao": "071672513649",
+"data": "27/11/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2521-2",
+"nome_comercial": ", , moto g15, moto g05",
+"homologacao": "082682400330",
+"data": "04/12/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Shenzhen Doogee Hengtong Technology CO., LTD",
+"modelo": "S41 Plus",
+"nome_comercial": ", S41Max, Fire3, Fire3pro, DOOGEE 25, DOOGEE 25 pro, DOOGEE 25 pro max, DOOGEE 25 ultra, DOOGEE 26, DOOGEE 26 pro, DOOGEE 26 pro max, DOOGEE 26 ultra",
+"homologacao": "096042417288",
+"data": "04/04/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Vivo Mobile Communication Co., Ltd",
+"modelo": "J2507",
+"nome_comercial": null,
+"homologacao": "000982617361",
+"data": "19/02/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Vivo Mobile Communication Co., Ltd",
+"modelo": "V2445",
+"nome_comercial": "JOVI Y29",
+"homologacao": "015332517361",
+"data": "06/05/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "URANYX INDUSTRIES LIMITED",
+"modelo": "USM001",
+"nome_comercial": "FOSSIBOT F105, FOSSIBOT F109, FOSSIBOT F109S, OUKITEL WP36, OUKITEL WP52, OUKITEL WP53, OUKITEL WP60, FOSSIBOT s3, FOSSIBOT S5, FOSSIBOT S7, OUKITEL C69",
+"homologacao": "082152518234",
+"data": "03/12/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Honor Device Co., Ltd",
+"modelo": "MTN-NX3",
+"nome_comercial": "Magic8 Lite",
+"homologacao": "081582515801",
+"data": "02/09/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Honor Device Co., Ltd",
+"modelo": "LGN-LX2",
+"nome_comercial": null,
+"homologacao": "059072515801",
+"data": "27/11/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Honor Device Co., Ltd",
+"modelo": "FCP-N49",
+"nome_comercial": "Honor Magic V3 5G",
+"homologacao": "111382415801",
+"data": "20/05/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Honor Device Co., Ltd",
+"modelo": "BRP-NX1",
+"nome_comercial": "Honor Magic 7 Lite 5G",
+"homologacao": "111402415801",
+"data": "23/04/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "ITEL MOBILE LIMITED",
+"modelo": "A675L",
+"nome_comercial": "A200",
+"homologacao": "059832616964",
+"data": "31/07/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "ITEL MOBILE LIMITED",
+"modelo": "S667LN",
+"nome_comercial": "S24",
+"homologacao": "071222416964",
+"data": "09/09/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Shenzhen Huafurui Technology Co., Ltd",
+"modelo": "KINGKONG 11",
+"nome_comercial": "CUBOT KINGKONG 11",
+"homologacao": "069922517111",
+"data": "19/02/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Shenzhen Huafurui Technology Co., Ltd",
+"modelo": "KINGKONG ES",
+"nome_comercial": "CUBOT KINGKONG ES",
+"homologacao": "082092417111",
+"data": "17/12/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Shenzhen Huafurui Technology Co., Ltd",
+"modelo": "A10",
+"nome_comercial": "CUBOT A10",
+"homologacao": "012482517111",
+"data": "12/03/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Shenzhen Link Win Tecnology Co., Ltd.",
+"modelo": "HT-705 G",
+"nome_comercial": "NT-1714G, HT-705 3G Kids, HT-705G Go",
+"homologacao": "001641811035",
+"data": "12/05/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Honeywell International Inc.",
+"modelo": "CT60L1N",
+"nome_comercial": "Dolphin CT60",
+"homologacao": "005001806583",
+"data": "15/07/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Honeywell International Inc.",
+"modelo": "CN80L1N",
+"nome_comercial": "Dolphin CN80",
+"homologacao": "034881806583",
+"data": "08/04/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-A047M/DS",
+"nome_comercial": null,
+"homologacao": "077592200953",
+"data": "21/07/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX3491",
+"nome_comercial": "realme 9i",
+"homologacao": "164402113366",
+"data": "11/01/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Apple Inc.",
+"modelo": "A3720",
+"nome_comercial": null,
+"homologacao": "054032601993",
+"data": "10/09/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Apple Inc.",
+"modelo": "A2101",
+"nome_comercial": "iPhone Xs Max",
+"homologacao": "050401801993",
+"data": "05/09/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Apple Inc.",
+"modelo": "A1897",
+"nome_comercial": "iPhone 8 Plus",
+"homologacao": "051481701993",
+"data": "05/09/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Apple Inc.",
+"modelo": "A2407",
+"nome_comercial": "iPhone 12 Pro",
+"homologacao": "129982001993",
+"data": "07/12/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TCL Communication LTD",
+"modelo": "T853K",
+"nome_comercial": "TCL P80",
+"homologacao": "063812607600",
+"data": "06/10/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TCL Communication LTD",
+"modelo": "T810H",
+"nome_comercial": "TCL 20 Pro 5G",
+"homologacao": "137392107600",
+"data": "20/01/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "2607DRA18G",
+"nome_comercial": ", ,",
+"homologacao": "057892609185",
+"data": "15/09/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "2607DRA18T",
+"nome_comercial": ", ,",
+"homologacao": "057892609185",
+"data": "15/09/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "26062RN92G",
+"nome_comercial": null,
+"homologacao": "074192609185",
+"data": "31/08/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "2609FRA74G",
+"nome_comercial": null,
+"homologacao": "069952609185",
+"data": "19/09/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "2607DPC18G",
+"nome_comercial": ", ,",
+"homologacao": "057892609185",
+"data": "15/09/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "2510EPC8BG",
+"nome_comercial": "Redmi Note 15 PRO+ 5G , POCO M8 PRO 5G",
+"homologacao": "062762509185",
+"data": "02/09/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "2510DPC44G",
+"nome_comercial": "POCO F8 Pro",
+"homologacao": "075912509185",
+"data": "02/09/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "M2101K7BL",
+"nome_comercial": "Redmi Note 10S",
+"homologacao": "030782109185",
+"data": "11/05/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "24117RN76L",
+"nome_comercial": "Redmi Note 14",
+"homologacao": "108442409185",
+"data": "05/03/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "25028PC03G",
+"nome_comercial": ",",
+"homologacao": "011992509185",
+"data": "24/03/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "25028RN03L",
+"nome_comercial": ",",
+"homologacao": "011992509185",
+"data": "24/03/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "2510ERA8BG",
+"nome_comercial": "Redmi Note 15 PRO+ 5G , POCO M8 PRO 5G",
+"homologacao": "062762509185",
+"data": "02/09/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2453-1",
+"nome_comercial": "Motorola razr 50,",
+"homologacao": "064302400330",
+"data": "07/12/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2403-2",
+"nome_comercial": "motorola edge 50 pro",
+"homologacao": "004972400330",
+"data": "11/03/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2425-5",
+"nome_comercial": "Moto G24 Power",
+"homologacao": "029772400330",
+"data": "21/07/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2343-1",
+"nome_comercial": "moto g54 5G",
+"homologacao": "117032300330",
+"data": "04/07/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2345-1",
+"nome_comercial": ", Moto e13",
+"homologacao": "182272200330",
+"data": "11/09/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2019-2",
+"nome_comercial": "moto g8 PLUS",
+"homologacao": "055791900330",
+"data": "06/11/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2201-1",
+"nome_comercial": "motorola edge 30 pro",
+"homologacao": "176692100330",
+"data": "14/11/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2241-2",
+"nome_comercial": "moto edge 30 ultra",
+"homologacao": "067992200330",
+"data": "07/12/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2435-1",
+"nome_comercial": "moto g55 5G",
+"homologacao": "071122400330",
+"data": "24/11/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2153-1",
+"nome_comercial": "Motorola Edge 20 Pro",
+"homologacao": "082162100330",
+"data": "20/05/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2135-1",
+"nome_comercial": "(Motorola Moto G60)",
+"homologacao": "013692100330",
+"data": "07/03/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2097-5",
+"nome_comercial": "Moto E E7 Power",
+"homologacao": "178972000330",
+"data": "15/02/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2235-1",
+"nome_comercial": "Moto g32",
+"homologacao": "067902200330",
+"data": "22/07/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2233-1",
+"nome_comercial": "Moto g42",
+"homologacao": "058322200330",
+"data": "05/08/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2203-1",
+"nome_comercial": "Motorola Edge 30",
+"homologacao": "007442200330",
+"data": "08/02/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2303-2",
+"nome_comercial": "motorola edge 40",
+"homologacao": "044652300330",
+"data": "29/10/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2623-1",
+"nome_comercial": "Moto g17",
+"homologacao": "067832500330",
+"data": "14/04/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-G781B/DS",
+"nome_comercial": null,
+"homologacao": "021282200953",
+"data": "25/10/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-F926B/DS",
+"nome_comercial": null,
+"homologacao": "087062100953",
+"data": "18/05/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-A346M/DSN",
+"nome_comercial": null,
+"homologacao": "219902200953",
+"data": "13/07/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-A236M/DSN",
+"nome_comercial": null,
+"homologacao": "090072200953",
+"data": "12/12/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-F946B/DS",
+"nome_comercial": null,
+"homologacao": "080882300953",
+"data": "28/06/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-S711B/DS",
+"nome_comercial": null,
+"homologacao": "139732300953",
+"data": "22/09/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-M356B/DS",
+"nome_comercial": null,
+"homologacao": "045252400953",
+"data": "17/05/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-X306B",
+"nome_comercial": "Galaxy Tab Active5 5G",
+"homologacao": "208292300953",
+"data": "06/05/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-A256E/DSN",
+"nome_comercial": null,
+"homologacao": "198292300953",
+"data": "12/12/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-A366E/DS",
+"nome_comercial": null,
+"homologacao": "107352400953",
+"data": "28/01/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-A075M/DS",
+"nome_comercial": null,
+"homologacao": "032302500953",
+"data": "01/07/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Vivo Mobile Communication Co., Ltd",
+"modelo": "V2427",
+"nome_comercial": "JOVI V50 5G",
+"homologacao": "007522517361",
+"data": "28/03/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Asustek Computer Inc.",
+"modelo": "ASUS_AI2401_D",
+"nome_comercial": "Rog Phone 8, Zenfone 11",
+"homologacao": "007462403109",
+"data": "19/03/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Solutions, Inc.",
+"modelo": "Evolve",
+"nome_comercial": null,
+"homologacao": "091272201699",
+"data": "14/02/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-A235M/DS",
+"nome_comercial": null,
+"homologacao": "020262200953",
+"data": "17/03/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "INFINIX MOBILITY LIMITED",
+"modelo": "X6525B",
+"nome_comercial": "SMART 8 Pro",
+"homologacao": "018532415156",
+"data": "10/12/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "GRUPO MULTILASER S.A.",
+"modelo": "S139",
+"nome_comercial": "Multi Up 4G, UP 4G",
+"homologacao": "191562203111",
+"data": "05/09/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "GRUPO MULTILASER S.A.",
+"modelo": "S091",
+"nome_comercial": "VITA 3G",
+"homologacao": "008471903111",
+"data": "10/06/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "POSITIVO TECNOLOGIA S.A.",
+"modelo": "X6815B",
+"nome_comercial": "ZERO 5G",
+"homologacao": "022852203589",
+"data": "06/05/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Datalogic S.R.L.",
+"modelo": "SGVNR",
+"nome_comercial": "MEMOR 35, MEMOR 35X",
+"homologacao": "078612404858",
+"data": "25/08/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Guangdong OPPO Mobile  Telecommunications Co., Ltd",
+"modelo": "CPH2577",
+"nome_comercial": "OPPO A58",
+"homologacao": "003162414862",
+"data": "02/06/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Guangdong OPPO Mobile  Telecommunications Co., Ltd",
+"modelo": "CPH2639",
+"nome_comercial": "OPPO A80 5G",
+"homologacao": "056672414862",
+"data": "22/07/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Guangdong OPPO Mobile  Telecommunications Co., Ltd",
+"modelo": "CPH2477",
+"nome_comercial": "OPPO A17",
+"homologacao": "144092214862",
+"data": "14/12/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Guangdong OPPO Mobile  Telecommunications Co., Ltd",
+"modelo": "CPH2737",
+"nome_comercial": "OPPO Reno 14 5G",
+"homologacao": "033002514862",
+"data": "20/08/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "23124RN87G",
+"nome_comercial": "Redmi 13C 5G",
+"homologacao": "238392314550",
+"data": "07/12/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Shanghai Xiangcheng Communication Tech Co.,LTD",
+"modelo": "CA11",
+"nome_comercial": null,
+"homologacao": "098312214711",
+"data": "05/10/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Shanghai Xiangcheng Communication Tech Co.,LTD",
+"modelo": "Ranger 3",
+"nome_comercial": null,
+"homologacao": "000832614711",
+"data": "08/05/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Shanghai Xiangcheng Communication Tech Co.,LTD",
+"modelo": "Ranger 2(N)",
+"nome_comercial": null,
+"homologacao": "060572514711",
+"data": "09/12/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "i.safe MOBILE GmbH",
+"modelo": "M93A01",
+"nome_comercial": "IS930.1 \\ IS930.2 \\ IS930.M1 \\ IS930.RG, IS930.1, IS930.2, IS930.M1, IS930.RG",
+"homologacao": "119382311868",
+"data": "06/10/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "GRUPO MULTILASER S.A.",
+"modelo": "S150",
+"nome_comercial": "Multilaser E Pro",
+"homologacao": "047442103111",
+"data": "10/06/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "GRUPO MULTILASER S.A.",
+"modelo": "S120",
+"nome_comercial": "Vita IV",
+"homologacao": "058301903111",
+"data": "06/04/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TCL Communication LTD",
+"modelo": "T626K",
+"nome_comercial": null,
+"homologacao": "012492507600",
+"data": "29/05/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Shenzhen I-Moma Technology Co., Ltd. Baoan Branch",
+"modelo": "NP-5",
+"nome_comercial": "NP-752",
+"homologacao": "028352213903",
+"data": "28/07/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Shenzhen Gotron Electronic CO.,LTD.",
+"modelo": "Note 21",
+"nome_comercial": null,
+"homologacao": "046512614213",
+"data": "07/07/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Shenzhen Gotron Electronic CO.,LTD.",
+"modelo": "Armor X12 Pro",
+"nome_comercial": null,
+"homologacao": "044052614213",
+"data": "15/06/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2335-1",
+"nome_comercial": "moto g53 5G,",
+"homologacao": "174092200330",
+"data": "03/12/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2239-10",
+"nome_comercial": "Moto e22, Moto e22",
+"homologacao": "126752200330",
+"data": "25/10/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2239-16",
+"nome_comercial": "Moto e22, Moto e22",
+"homologacao": "126752200330",
+"data": "25/10/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2657-1",
+"nome_comercial": "Motorola razr 70",
+"homologacao": "069412500330",
+"data": "04/05/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2081-1",
+"nome_comercial": "moto e7 PLUS",
+"homologacao": "077252000330",
+"data": "19/11/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2167-1",
+"nome_comercial": "moto g41",
+"homologacao": "112792100330",
+"data": "14/11/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2551-6",
+"nome_comercial": "motorola razr 60 ultra",
+"homologacao": "100302400330",
+"data": "29/12/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2527-1",
+"nome_comercial": "moto G86 5G",
+"homologacao": "004892500330",
+"data": "03/09/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2125-4",
+"nome_comercial": "Moto G G100",
+"homologacao": "178742000330",
+"data": "20/05/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2423-1",
+"nome_comercial": "moto g24",
+"homologacao": "064572400330",
+"data": "21/10/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2407-2",
+"nome_comercial": "Motorola edge 50",
+"homologacao": "065652400330",
+"data": "07/12/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2063-3",
+"nome_comercial": "Motorola Edge",
+"homologacao": "022972000330",
+"data": "09/05/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-S908E/DS",
+"nome_comercial": null,
+"homologacao": "162192100953",
+"data": "21/06/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-M546B/DS",
+"nome_comercial": null,
+"homologacao": "204632200953",
+"data": "13/07/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-A146M/DS",
+"nome_comercial": null,
+"homologacao": "171892200953",
+"data": "13/07/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-S911B/DS",
+"nome_comercial": null,
+"homologacao": "171522200953",
+"data": "04/07/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-A042M/DS",
+"nome_comercial": null,
+"homologacao": "138462200953",
+"data": "23/03/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-F936B/DS",
+"nome_comercial": null,
+"homologacao": "086722200953",
+"data": "25/08/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-A266M/DS",
+"nome_comercial": null,
+"homologacao": "108752400953",
+"data": "03/02/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-A176B/DS",
+"nome_comercial": null,
+"homologacao": "030822500953",
+"data": "09/12/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-F976B",
+"nome_comercial": null,
+"homologacao": "024042600953",
+"data": "19/06/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-S721B/DS",
+"nome_comercial": null,
+"homologacao": "071332400953",
+"data": "09/09/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM T575",
+"nome_comercial": ", Galaxy Active3",
+"homologacao": "124932000953",
+"data": "08/12/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-F916B",
+"nome_comercial": "Galaxy Z Fold2 5G",
+"homologacao": "110062000953",
+"data": "11/05/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-G715U1",
+"nome_comercial": null,
+"homologacao": "067262000953",
+"data": "13/04/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-G996B/DS",
+"nome_comercial": "Galaxy S21 5G",
+"homologacao": "167592000953",
+"data": "05/04/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-S926B/DS",
+"nome_comercial": "Galaxy S24+",
+"homologacao": "203882300953",
+"data": "05/05/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX5399",
+"nome_comercial": null,
+"homologacao": "047322613366",
+"data": "14/08/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TECNO MOBILE LIMITED",
+"modelo": "KG5j",
+"nome_comercial": "Spark 8C",
+"homologacao": "112042213713",
+"data": "21/10/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TECNO MOBILE LIMITED",
+"modelo": "LG7n",
+"nome_comercial": "Pova4",
+"homologacao": "112112213713",
+"data": "07/02/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TECNO MOBILE LIMITED",
+"modelo": "KL5",
+"nome_comercial": null,
+"homologacao": "084592413713",
+"data": "27/11/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TECNO MOBILE LIMITED",
+"modelo": "BG7",
+"nome_comercial": "Spark 20 C",
+"homologacao": "233902313713",
+"data": "15/03/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TECNO MOBILE LIMITED",
+"modelo": "CM5",
+"nome_comercial": "TECNO CAMON 40",
+"homologacao": "015882513713",
+"data": "30/04/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TECNO MOBILE LIMITED",
+"modelo": "KM9",
+"nome_comercial": "TECNO POVA Slim 5G",
+"homologacao": "066622513713",
+"data": "24/11/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Cilico Microelectronics Limited",
+"modelo": "V5",
+"nome_comercial": "V5-P",
+"homologacao": "026042602913",
+"data": "08/05/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX5377",
+"nome_comercial": null,
+"homologacao": "016572613366",
+"data": "11/05/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX5171",
+"nome_comercial": null,
+"homologacao": "084412513366",
+"data": "09/02/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX5061",
+"nome_comercial": null,
+"homologacao": "015742513366",
+"data": "06/06/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX5101",
+"nome_comercial": null,
+"homologacao": "034442513366",
+"data": "17/09/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX5313",
+"nome_comercial": null,
+"homologacao": "038982513366",
+"data": "25/09/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX3930",
+"nome_comercial": null,
+"homologacao": "069732413366",
+"data": "09/09/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX5000",
+"nome_comercial": null,
+"homologacao": "070082413366",
+"data": "02/10/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "HMD Global Oy",
+"modelo": "TA-1535",
+"nome_comercial": null,
+"homologacao": "116042313411",
+"data": "05/07/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "HMD Global Oy",
+"modelo": "TA-1481",
+"nome_comercial": "Nokia G60 5G",
+"homologacao": "167752213411",
+"data": "20/04/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-A736B/DS",
+"nome_comercial": null,
+"homologacao": "002822200953",
+"data": "09/03/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Vivo Mobile Communication Co., Ltd",
+"modelo": "J2502",
+"nome_comercial": "JOVI T1 5G",
+"homologacao": "049692517361",
+"data": "15/07/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Vivo Mobile Communication Co., Ltd",
+"modelo": "V2454",
+"nome_comercial": "JOVI Y19s",
+"homologacao": "019122517361",
+"data": "14/05/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "2506BPN68G",
+"nome_comercial": "Xiaomi 15T Pro 5G",
+"homologacao": "043212509185",
+"data": "09/09/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "24094RAD4G",
+"nome_comercial": "Redmi Note 14 5G, POCO M7 Pro 5G",
+"homologacao": "092432409185",
+"data": "29/05/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "2409FPCC4G",
+"nome_comercial": "Redmi Note 14 5G, POCO M7 Pro 5G",
+"homologacao": "092432409185",
+"data": "29/05/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Asustek Computer Inc.",
+"modelo": "ASUS_AI2201_C",
+"nome_comercial": "ROG PHONE 6, ROG PHONE PRO",
+"homologacao": "111522203109",
+"data": "18/10/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Asustek Computer Inc.",
+"modelo": "ASUS_AI2201_D",
+"nome_comercial": "ROG PHONE 6, ROG PHONE PRO",
+"homologacao": "111522203109",
+"data": "18/10/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2173-1",
+"nome_comercial": "Moto g31",
+"homologacao": "112462100330",
+"data": "13/09/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Zebra Technologies Corporation",
+"modelo": "TC101B",
+"nome_comercial": "TC101W, TC101",
+"homologacao": "034922608726",
+"data": "03/12/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Zebra Technologies Corporation",
+"modelo": "TCX01G",
+"nome_comercial": "TC701",
+"homologacao": "034932608726",
+"data": "05/10/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Honor Device Co., Ltd",
+"modelo": "LGN-NX3",
+"nome_comercial": "HONOR X7d 5G",
+"homologacao": "051192515801",
+"data": "09/06/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Honor Device Co., Ltd",
+"modelo": "CRT-LX3",
+"nome_comercial": "X8a",
+"homologacao": "110972315801",
+"data": "09/10/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "LYOTECH LABS LLC",
+"modelo": "LFi ONE",
+"nome_comercial": "Smart Phone, Smart Phone, Smart Phone, Smart Phone, Smart Phone, Smart Phone, Smart Phone",
+"homologacao": "065332416292",
+"data": "17/06/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "LYOTECH LABS LLC",
+"modelo": "LFi TWO",
+"nome_comercial": "Smart Phone, Smart Phone, Smart Phone, Smart Phone, Smart Phone, Smart Phone, Smart Phone",
+"homologacao": "065332416292",
+"data": "17/06/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "LYOTECH LABS LLC",
+"modelo": "LIFi THREE",
+"nome_comercial": "Smart Phone, Smart Phone, Smart Phone, Smart Phone, Smart Phone, Smart Phone, Smart Phone",
+"homologacao": "065332416292",
+"data": "17/06/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "LYOTECH LABS LLC",
+"modelo": "LFi FOUR",
+"nome_comercial": "Smart Phone, Smart Phone, Smart Phone, Smart Phone, Smart Phone, Smart Phone, Smart Phone",
+"homologacao": "065332416292",
+"data": "17/06/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "LYOTECH LABS LLC",
+"modelo": "LFi FIVE",
+"nome_comercial": "Smart Phone, Smart Phone, Smart Phone, Smart Phone, Smart Phone, Smart Phone, Smart Phone",
+"homologacao": "065332416292",
+"data": "17/06/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "LYOTECH LABS LLC",
+"modelo": "LFi SIX",
+"nome_comercial": "Smart Phone, Smart Phone, Smart Phone, Smart Phone, Smart Phone, Smart Phone, Smart Phone",
+"homologacao": "065332416292",
+"data": "17/06/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "LYOTECH LABS LLC",
+"modelo": "LFi SEVEN",
+"nome_comercial": "Smart Phone, Smart Phone, Smart Phone, Smart Phone, Smart Phone, Smart Phone, Smart Phone",
+"homologacao": "065332416292",
+"data": "17/06/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Bluebird Inc.",
+"modelo": "SF650",
+"nome_comercial": null,
+"homologacao": "085462304270",
+"data": "05/08/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Bluebird Inc.",
+"modelo": "S70",
+"nome_comercial": ",",
+"homologacao": "017462516572",
+"data": "24/03/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Bluebird Inc.",
+"modelo": "S50",
+"nome_comercial": ",",
+"homologacao": "017462516572",
+"data": "24/03/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "ITEL MOBILE LIMITED",
+"modelo": "P671LN",
+"nome_comercial": "P65",
+"homologacao": "084632416964",
+"data": "22/10/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "ITEL MOBILE LIMITED",
+"modelo": "P671L",
+"nome_comercial": "P65",
+"homologacao": "084652416964",
+"data": "22/10/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TECNO MOBILE LIMITED",
+"modelo": "KI7",
+"nome_comercial": "SPARK 10 Pro",
+"homologacao": "050992313713",
+"data": "14/06/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "ZTE Corporation",
+"modelo": "Blade A3",
+"nome_comercial": "Blade A3",
+"homologacao": "158922301914",
+"data": "26/10/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "ZTE Corporation",
+"modelo": "ZTE Blade A36",
+"nome_comercial": "Nubia A36",
+"homologacao": "053902501914",
+"data": "15/06/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Zebra Technologies Corporation",
+"modelo": "WCMTB",
+"nome_comercial": "Touch Computer",
+"homologacao": "186052308726",
+"data": "09/02/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "You Tec Ltd",
+"modelo": "X3",
+"nome_comercial": null,
+"homologacao": "189242114314",
+"data": "03/02/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "INFINIX MOBILITY LIMITED",
+"modelo": "X657B",
+"nome_comercial": "SMART 6",
+"homologacao": "153382215156",
+"data": "25/10/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "INFINIX MOBILITY LIMITED",
+"modelo": "X6879",
+"nome_comercial": "NOTE 60",
+"homologacao": "026272615156",
+"data": "13/04/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "INFINIX MOBILITY LIMITED",
+"modelo": "X6711",
+"nome_comercial": "Note 30 5G",
+"homologacao": "096342315156",
+"data": "24/04/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "INFINIX MOBILITY LIMITED",
+"modelo": "X6525",
+"nome_comercial": ", , HOT 40i, SMART 8",
+"homologacao": "031332415156",
+"data": "31/10/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "INFINIX MOBILITY LIMITED",
+"modelo": "X6528B",
+"nome_comercial": ", , HOT 40i, SMART 8",
+"homologacao": "031332415156",
+"data": "31/10/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "INFINIX MOBILITY LIMITED",
+"modelo": "X6852",
+"nome_comercial": "Note 40 5G",
+"homologacao": "056072415156",
+"data": "10/12/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "INFINIX MOBILITY LIMITED",
+"modelo": "X6831",
+"nome_comercial": "HOT 30",
+"homologacao": "133832315156",
+"data": "10/05/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TCL Communication LTD",
+"modelo": "T771K",
+"nome_comercial": null,
+"homologacao": "158122307600",
+"data": "04/12/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TCL Communication LTD",
+"modelo": "T776H",
+"nome_comercial": "TCL 30 5G",
+"homologacao": "081502207600",
+"data": "04/10/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Apple Inc.",
+"modelo": "A1688",
+"nome_comercial": "iPhone 6s",
+"homologacao": "034571501993",
+"data": "26/01/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Apple Inc.",
+"modelo": "A1522",
+"nome_comercial": "iPhone 6 Plus",
+"homologacao": "030491401993",
+"data": "06/02/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Apple Inc.",
+"modelo": "A1549",
+"nome_comercial": "iPhone 6",
+"homologacao": "030501401993",
+"data": "08/02/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Apple Inc.",
+"modelo": "A3293",
+"nome_comercial": null,
+"homologacao": "068082401993",
+"data": "03/09/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Apple Inc.",
+"modelo": "A2628",
+"nome_comercial": "iPhone 13 mini",
+"homologacao": "112752101993",
+"data": "03/12/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Apple Inc.",
+"modelo": "A2097",
+"nome_comercial": "iPhone Xs",
+"homologacao": "050411801993",
+"data": "05/09/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Apple Inc.",
+"modelo": "A1901",
+"nome_comercial": "iPhone X",
+"homologacao": "051471701993",
+"data": "05/09/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Seuic Technologies Co., Ltd.",
+"modelo": "CRUISE 1",
+"nome_comercial": null,
+"homologacao": "035481810963",
+"data": "03/01/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2223-2",
+"nome_comercial": "moto g62 5G",
+"homologacao": "035712200330",
+"data": "03/12/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Huawei Technologies Co. Ltd",
+"modelo": "ICL -LX9",
+"nome_comercial": null,
+"homologacao": "019252503257",
+"data": "13/06/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX5258",
+"nome_comercial": null,
+"homologacao": "087522513366",
+"data": "08/05/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Apple Inc.",
+"modelo": "A3287",
+"nome_comercial": "iPhone 16",
+"homologacao": "068402401993",
+"data": "07/12/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Apple Inc.",
+"modelo": "A3526",
+"nome_comercial": "iPhone 17 Pro Max",
+"homologacao": "036392501993",
+"data": "03/12/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Mason America, Inc.",
+"modelo": "D215 Pro",
+"nome_comercial": "Mason Smartphone",
+"homologacao": "217442215338",
+"data": "04/01/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Honeywell International Inc.",
+"modelo": "EDA52-1",
+"nome_comercial": null,
+"homologacao": "010302206583",
+"data": "16/07/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Lenovo PC HK Limited.",
+"modelo": "LENOVO L79031",
+"nome_comercial": "LEGION PHONE DUEL",
+"homologacao": "006002106667",
+"data": "14/11/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Guangdong OPPO Mobile  Telecommunications Co., Ltd",
+"modelo": "CPH2895",
+"nome_comercial": "OPPO A6c",
+"homologacao": "017422614862",
+"data": "08/05/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-G998B/DS",
+"nome_comercial": "Galaxy S21 Ultra 5G",
+"homologacao": "168722000953",
+"data": "12/05/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Shenzhen Doke Electronic Co., Ltd.",
+"modelo": "FORT 1",
+"nome_comercial": null,
+"homologacao": "018952610132",
+"data": "15/06/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Bluebird Inc.",
+"modelo": "EF501R",
+"nome_comercial": null,
+"homologacao": "079211904270",
+"data": "06/12/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Honeywell International Inc.",
+"modelo": "CT40-L1N",
+"nome_comercial": null,
+"homologacao": "096372006583",
+"data": "08/03/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX5051",
+"nome_comercial": null,
+"homologacao": "101522413366",
+"data": "09/02/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Asustek Computer Inc.",
+"modelo": "ASUS_AI2401_H",
+"nome_comercial": "Rog Phone 8, Zenfone 11",
+"homologacao": "007462403109",
+"data": "19/03/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TCL Communication LTD",
+"modelo": "6165H",
+"nome_comercial": "TCL 30 SE",
+"homologacao": "077582207600",
+"data": "08/10/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "23028RA60L",
+"nome_comercial": "Redmi Note 12, Redmi Note 12",
+"homologacao": "000032309185",
+"data": "22/05/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "23021RAAEG",
+"nome_comercial": "Redmi Note 12, Redmi Note 12",
+"homologacao": "000032309185",
+"data": "22/05/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TECNO MOBILE LIMITED",
+"modelo": "KJ5",
+"nome_comercial": "Spark 20",
+"homologacao": "233792313713",
+"data": "01/04/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX3501",
+"nome_comercial": "(realme C31)",
+"homologacao": "002302213366",
+"data": "16/03/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "URANYX INDUSTRIES LIMITED",
+"modelo": "USM002",
+"nome_comercial": "FOSSIBOT F110, FOSSIBOT F117, HOTWAV A17PROMAX, HOTWAV A36, OUKITEL C3, OUKITEL C2, OUKITEL C68, OUKITEL G6, OUKITEL G7, OUKITEL G1, OUKITEL WP28E, OUKITEL WP28S, OUKITEL WP23PLUS, OUKITEL WP23, FOSSIBOT F110 PRO",
+"homologacao": "082162518234",
+"data": "03/12/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "MYAVRO LIMITED",
+"modelo": "myAvro A1",
+"nome_comercial": null,
+"homologacao": "079772619417",
+"data": "07/10/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "POSITIVO TECNOLOGIA S.A.",
+"modelo": "HOT 11",
+"nome_comercial": null,
+"homologacao": "186372103589",
+"data": "07/01/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "POSITIVO TECNOLOGIA S.A.",
+"modelo": "HOT 11S",
+"nome_comercial": null,
+"homologacao": "186392103589",
+"data": "09/03/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "POSITIVO TECNOLOGIA S.A.",
+"modelo": "S640",
+"nome_comercial": "Twist 5 Pro",
+"homologacao": "160412203589",
+"data": "24/01/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "POSITIVO TECNOLOGIA S.A.",
+"modelo": "P41",
+"nome_comercial": "POSITIVO P41",
+"homologacao": "195612203589",
+"data": "22/07/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "POSITIVO TECNOLOGIA S.A.",
+"modelo": "S650",
+"nome_comercial": "Twist 5 Max",
+"homologacao": "216222203589",
+"data": "13/04/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "POSITIVO TECNOLOGIA S.A.",
+"modelo": "X665E",
+"nome_comercial": "Smart 6, Infinix HOT 20i",
+"homologacao": "097102203589",
+"data": "16/03/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "POSITIVO TECNOLOGIA S.A.",
+"modelo": "X6511E",
+"nome_comercial": "Smart 6, Infinix HOT 20i",
+"homologacao": "097102203589",
+"data": "16/03/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Polyvox Tecnologia Digital Ltda",
+"modelo": "TESTE 2",
+"nome_comercial": "TESTE 2",
+"homologacao": "019682415933",
+"data": "29/01/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Datalogic S.R.L.",
+"modelo": "DL36LT",
+"nome_comercial": null,
+"homologacao": "046932301726",
+"data": "23/05/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "PAX Computer Technology (Shenzhen) Co., Ltd.",
+"modelo": "M30",
+"nome_comercial": null,
+"homologacao": "048692109939",
+"data": "10/10/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-S916B/DS",
+"nome_comercial": null,
+"homologacao": "171512200953",
+"data": "24/06/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Bluebird Inc.",
+"modelo": "S20",
+"nome_comercial": null,
+"homologacao": "041872516572",
+"data": "29/10/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "ITEL MOBILE LIMITED",
+"modelo": "A6610L",
+"nome_comercial": "A90",
+"homologacao": "018902516964",
+"data": "29/05/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Shenzhen Huafurui Technology Co., Ltd",
+"modelo": "KINGKONG 9",
+"nome_comercial": "CUBOT KINGKONG 9",
+"homologacao": "026892517111",
+"data": "04/06/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Shenzhen Huafurui Technology Co., Ltd",
+"modelo": "KINGKONG ES PRO",
+"nome_comercial": "CUBOT KINGKONG ES, CUBOT KINGKONG ES PRO, CUBOT KINGKONG E1",
+"homologacao": "012522517111",
+"data": "04/12/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Shenzhen Huafurui Technology Co., Ltd",
+"modelo": "KINGKONG E1",
+"nome_comercial": "CUBOT KINGKONG ES, CUBOT KINGKONG ES PRO, CUBOT KINGKONG E1",
+"homologacao": "012522517111",
+"data": "04/12/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Vivo Mobile Communication Co., Ltd",
+"modelo": "J2601",
+"nome_comercial": null,
+"homologacao": "035662617361",
+"data": "20/05/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Vivo Mobile Communication Co., Ltd",
+"modelo": "J2510",
+"nome_comercial": null,
+"homologacao": "014072617361",
+"data": "10/08/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Vivo Mobile Communication Co., Ltd",
+"modelo": "J2609",
+"nome_comercial": null,
+"homologacao": "063902617361",
+"data": "19/08/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX3624",
+"nome_comercial": null,
+"homologacao": "138842213366",
+"data": "05/10/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2323-1",
+"nome_comercial": "motorola razr 40",
+"homologacao": "062482300330",
+"data": "01/11/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Apple Inc.",
+"modelo": "A1784",
+"nome_comercial": "iPhone 7 Plus",
+"homologacao": "032681601993",
+"data": "25/07/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Apple Inc.",
+"modelo": "A1778",
+"nome_comercial": "iPhone 7",
+"homologacao": "032671601993",
+"data": "02/02/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Inrico Technologies Co., Ltd",
+"modelo": "S300 Plus",
+"nome_comercial": ",",
+"homologacao": "060962513064",
+"data": "19/12/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Inrico Technologies Co., Ltd",
+"modelo": "S300 Pro",
+"nome_comercial": ",",
+"homologacao": "060962513064",
+"data": "19/12/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX3393",
+"nome_comercial": "(realme 9 Pro+)",
+"homologacao": "193752113366",
+"data": "07/03/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX3710",
+"nome_comercial": null,
+"homologacao": "217672213366",
+"data": "08/03/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX3741",
+"nome_comercial": null,
+"homologacao": "059572313366",
+"data": "11/05/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX5056",
+"nome_comercial": null,
+"homologacao": "110092413366",
+"data": "09/05/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX5078",
+"nome_comercial": null,
+"homologacao": "006082513366",
+"data": "04/06/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX3834",
+"nome_comercial": null,
+"homologacao": "002722413366",
+"data": "25/03/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX5111",
+"nome_comercial": null,
+"homologacao": "039322513366",
+"data": "02/10/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX5131",
+"nome_comercial": null,
+"homologacao": "080202513366",
+"data": "19/02/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "HMD Global Oy",
+"modelo": "TA-1357",
+"nome_comercial": null,
+"homologacao": "081912113411",
+"data": "18/01/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "HMD Global Oy",
+"modelo": "TA-1452",
+"nome_comercial": "Nokia C2 2nd edition",
+"homologacao": "046082213411",
+"data": "20/01/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "2201116TG",
+"nome_comercial": null,
+"homologacao": "015482209185",
+"data": "02/03/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "220233L2G",
+"nome_comercial": "Redmi 10A, Redmi 10A",
+"homologacao": "033682209185",
+"data": "02/04/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "2203129G",
+"nome_comercial": null,
+"homologacao": "061792209185",
+"data": "17/05/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "220333QPG",
+"nome_comercial": null,
+"homologacao": "060042209185",
+"data": "02/04/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "21091116AG",
+"nome_comercial": "Poco M4 Pro 5G",
+"homologacao": "192302109185",
+"data": "28/11/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "23076RN8DY",
+"nome_comercial": "Redmi 12 5G",
+"homologacao": "107282309185",
+"data": "14/04/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TCL Communication LTD",
+"modelo": "T952K",
+"nome_comercial": "TCL P80 Ultra",
+"homologacao": "063792607600",
+"data": "07/10/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Sichuan Koobee Communication Equipament Co., Ltd.",
+"modelo": "X50",
+"nome_comercial": null,
+"homologacao": "059052314315",
+"data": "28/08/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Guangdong OPPO Mobile  Telecommunications Co., Ltd",
+"modelo": "CPH2743",
+"nome_comercial": "OPPO Reno 14F 5G, OPPO Reno14 F Dark Side Limited Edition",
+"homologacao": "036662514862",
+"data": "28/10/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "GRUPO MULTILASER S.A.",
+"modelo": "S228",
+"nome_comercial": "FLIP VITA 4G",
+"homologacao": "177012303111",
+"data": "28/04/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TECNO MOBILE LIMITED",
+"modelo": "LK7k",
+"nome_comercial": "TECNO POVA Curve 2 5G",
+"homologacao": "051432613713",
+"data": "14/07/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TECNO MOBILE LIMITED",
+"modelo": "Kl5k",
+"nome_comercial": "SPARK 10 C",
+"homologacao": "050982313713",
+"data": "09/05/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Apple Inc.",
+"modelo": "A2221",
+"nome_comercial": "iPhone 11",
+"homologacao": "056861901993",
+"data": "05/09/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Shenzhen Gotron Electronic CO.,LTD.",
+"modelo": "Armor X16",
+"nome_comercial": null,
+"homologacao": "044452614213",
+"data": "15/06/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "2312DRA50G",
+"nome_comercial": ", , Redmi Note 13 Pro 5G, Poco X6 5G",
+"homologacao": "175412314550",
+"data": "10/06/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "23122PCD1G",
+"nome_comercial": ", , Redmi Note 13 Pro 5G, Poco X6 5G",
+"homologacao": "175412314550",
+"data": "10/06/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "2312DRAABG",
+"nome_comercial": "Redmi Note 13 5G",
+"homologacao": "175602314550",
+"data": "10/05/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "24115RA8EG",
+"nome_comercial": ", Redmi Note 14 Pro Plus 5G",
+"homologacao": "111502414550",
+"data": "02/09/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TCL Communication LTD",
+"modelo": "5102K",
+"nome_comercial": "TCL L7",
+"homologacao": "150002007600",
+"data": "03/01/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Guangdong OPPO Mobile  Telecommunications Co., Ltd",
+"modelo": "CPH2385",
+"nome_comercial": "OPPO A77, OPPO A57",
+"homologacao": "084862214862",
+"data": "12/08/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Guangdong OPPO Mobile  Telecommunications Co., Ltd",
+"modelo": "CPH2387",
+"nome_comercial": "OPPO A77, OPPO A57",
+"homologacao": "084862214862",
+"data": "12/08/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Guangdong OPPO Mobile  Telecommunications Co., Ltd",
+"modelo": "CPH2859",
+"nome_comercial": "OPPO Reno16 F 5G",
+"homologacao": "017432614862",
+"data": "11/05/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Guangdong OPPO Mobile  Telecommunications Co., Ltd",
+"modelo": "CPH2735",
+"nome_comercial": "OPPO A5 5G",
+"homologacao": "017592514862",
+"data": "18/07/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Guangdong OPPO Mobile  Telecommunications Co., Ltd",
+"modelo": "CPH2689",
+"nome_comercial": null,
+"homologacao": "104812414862",
+"data": "17/02/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Guangdong OPPO Mobile  Telecommunications Co., Ltd",
+"modelo": "CPH2603",
+"nome_comercial": "OPPO Reno11 F 5G",
+"homologacao": "003172414862",
+"data": "17/04/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Guangdong OPPO Mobile  Telecommunications Co., Ltd",
+"modelo": "CPH2847",
+"nome_comercial": null,
+"homologacao": "004452614862",
+"data": "23/02/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "GRUPO MULTILASER S.A.",
+"modelo": "S179",
+"nome_comercial": ", P9179, Multi G Pro 3, M23 Lite, M23, M23 Pro",
+"homologacao": "211982203111",
+"data": "12/12/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "GRUPO MULTILASER S.A.",
+"modelo": "S180",
+"nome_comercial": null,
+"homologacao": "212012203111",
+"data": "28/04/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "GRUPO MULTILASER S.A.",
+"modelo": "S165",
+"nome_comercial": "F MAX 2",
+"homologacao": "015822203111",
+"data": "01/09/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "GRUPO MULTILASER S.A.",
+"modelo": "S148",
+"nome_comercial": null,
+"homologacao": "121522203111",
+"data": "28/07/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "GRUPO MULTILASER S.A.",
+"modelo": "S145",
+"nome_comercial": "FLIP VITA DUO",
+"homologacao": "003892103111",
+"data": "12/03/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Umi Smart (Hongkong) Limited",
+"modelo": "Note 90",
+"nome_comercial": "UMIDIGI Note 90",
+"homologacao": "032632517834",
+"data": "03/11/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "POSITIVO TECNOLOGIA S.A.",
+"modelo": "S545",
+"nome_comercial": "Twist SE, Twist SE",
+"homologacao": "021061903589",
+"data": "29/03/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "POSITIVO TECNOLOGIA S.A.",
+"modelo": "SP2",
+"nome_comercial": "Twist SE, Twist SE",
+"homologacao": "021061903589",
+"data": "29/03/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Trimble Inc.",
+"modelo": "TDC600_2",
+"nome_comercial": ",",
+"homologacao": "180762206140",
+"data": "02/12/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2175-1",
+"nome_comercial": "Moto g200",
+"homologacao": "132412100330",
+"data": "01/04/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2113-3",
+"nome_comercial": "Motorola Moto G 5G",
+"homologacao": "148742000330",
+"data": "13/05/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2128-1",
+"nome_comercial": "Motorola Moto G20",
+"homologacao": "017092100330",
+"data": "23/03/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2231-1",
+"nome_comercial": "Moto g22",
+"homologacao": "183972100330",
+"data": "05/08/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2221-2",
+"nome_comercial": "Moto g52",
+"homologacao": "183942100330",
+"data": "08/02/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2243-1",
+"nome_comercial": "moto edge 30 fusion",
+"homologacao": "081252200330",
+"data": "07/12/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2625-1",
+"nome_comercial": "moto g47",
+"homologacao": "003302600330",
+"data": "03/12/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2601-3",
+"nome_comercial": "Motorola edge 70",
+"homologacao": "052132500330",
+"data": "11/02/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2503-1",
+"nome_comercial": "motorola edge 60 fusion",
+"homologacao": "108992400330",
+"data": "23/06/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM A032M/DS",
+"nome_comercial": null,
+"homologacao": "152872100953",
+"data": "14/07/2023",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-A037M/DS",
+"nome_comercial": null,
+"homologacao": "101122100953",
+"data": "16/09/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-G780G/DS",
+"nome_comercial": null,
+"homologacao": "033092100953",
+"data": "23/03/2022",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-A556E/DS",
+"nome_comercial": null,
+"homologacao": "235492300953",
+"data": "09/02/2024",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-X135G",
+"nome_comercial": null,
+"homologacao": "040172500953",
+"data": "05/09/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-S937B/DS",
+"nome_comercial": null,
+"homologacao": "001812500953",
+"data": "28/04/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "ZTE Corporation",
+"modelo": "Blade A56 Pro",
+"nome_comercial": null,
+"homologacao": "051922501647",
+"data": "12/12/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Honeywell International Inc.",
+"modelo": "CT70-X1",
+"nome_comercial": null,
+"homologacao": "023042601654",
+"data": "05/11/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Honeywell International Inc.",
+"modelo": "EDA57-1",
+"nome_comercial": "ScanPal EDA57",
+"homologacao": "067382301654",
+"data": "25/08/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Solutions, Inc.",
+"modelo": "AZH78XCT6RZ5BN",
+"nome_comercial": "MXP7000",
+"homologacao": "012362501699",
+"data": "01/04/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Solutions, Inc.",
+"modelo": "LAH90ZDU9RJ1AN",
+"nome_comercial": "Mototrbo Ion",
+"homologacao": "074882501699",
+"data": "09/12/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Guangdong OPPO Mobile  Telecommunications Co., Ltd",
+"modelo": "CPH2759",
+"nome_comercial": "OPPO A5, OPPO A5m, OPPO A5x",
+"homologacao": "017622514862",
+"data": "30/04/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Guangdong OPPO Mobile  Telecommunications Co., Ltd",
+"modelo": "CPH2725",
+"nome_comercial": "OPPO A5, OPPO A5m, OPPO A5x",
+"homologacao": "017622514862",
+"data": "30/04/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Guangdong OPPO Mobile  Telecommunications Co., Ltd",
+"modelo": "CPH2727",
+"nome_comercial": "OPPO A5, OPPO A5m, OPPO A5x",
+"homologacao": "017622514862",
+"data": "30/04/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Apple Inc.",
+"modelo": "A3717",
+"nome_comercial": null,
+"homologacao": "053542601993",
+"data": "10/09/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Apple Inc.",
+"modelo": "A3106",
+"nome_comercial": "iPhone 15 Pro Max",
+"homologacao": "127822301993",
+"data": "19/12/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Apple Inc.",
+"modelo": "A3102",
+"nome_comercial": "iPhone 15 Pro",
+"homologacao": "127832301993",
+"data": "19/12/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "26081RA18G",
+"nome_comercial": ",",
+"homologacao": "057982609185",
+"data": "14/08/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Huawei Technologies Co. Ltd",
+"modelo": "CHZ-LX1",
+"nome_comercial": null,
+"homologacao": "033102603257",
+"data": "26/06/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Huawei Technologies Co. Ltd",
+"modelo": "GRL-LX9",
+"nome_comercial": "HUAWEI Mate XT",
+"homologacao": "022172503257",
+"data": "06/06/2025",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Vivo Mobile Communication Co., Ltd",
+"modelo": "J2607",
+"nome_comercial": null,
+"homologacao": "228792617361",
+"data": "30/11/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Guangdong OPPO Mobile  Telecommunications Co., Ltd",
+"modelo": "CPH3669",
+"nome_comercial": "OPPO A60",
+"homologacao": "071822414862",
+"data": "05/11/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Vivo Mobile Communication Co., Ltd",
+"modelo": "J2611",
+"nome_comercial": null,
+"homologacao": "106582617361",
+"data": "30/11/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-F776B",
+"nome_comercial": null,
+"homologacao": "021422600953",
+"data": "05/11/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2761-1",
+"nome_comercial": null,
+"homologacao": "041482600330",
+"data": "30/11/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2701-2",
+"nome_comercial": null,
+"homologacao": "049232600330",
+"data": "28/10/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-S942B/DS",
+"nome_comercial": null,
+"homologacao": "074042500953",
+"data": "07/12/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Motorola Mobility LLC",
+"modelo": "XT2765-1",
+"nome_comercial": null,
+"homologacao": "041552600330",
+"data": "30/11/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "i.safe MOBILE GmbH",
+"modelo": "M540A01",
+"nome_comercial": "IS540.1, IS540.2, IS540.M1, IS540.RG",
+"homologacao": "046342411868",
+"data": "08/12/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-S947B/DS",
+"nome_comercial": null,
+"homologacao": "073182500953",
+"data": "05/11/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-S948B/DS",
+"nome_comercial": null,
+"homologacao": "072632500953",
+"data": "06/11/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Realme Chongqing Mobile Telecommunications Corp.,",
+"modelo": "RMX5343",
+"nome_comercial": null,
+"homologacao": "083912613366",
+"data": "19/11/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Apple Inc.",
+"modelo": "A2399",
+"nome_comercial": "iPhone 12 Mini",
+"homologacao": "129972001993",
+"data": "22/10/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TECNO MOBILE LIMITED",
+"modelo": "KO2 (64 GB)",
+"nome_comercial": "TECNO POP 20C",
+"homologacao": "087312613713",
+"data": "28/10/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TECNO MOBILE LIMITED",
+"modelo": "KO2 (128 GB)",
+"nome_comercial": "TECNO POP 20C",
+"homologacao": "087312613713",
+"data": "28/10/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "TECNO MOBILE LIMITED",
+"modelo": "KO2",
+"nome_comercial": "TECNO POP 20C",
+"homologacao": "087312613713",
+"data": "28/10/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Vivo Mobile Communication Co., Ltd",
+"modelo": "J2612",
+"nome_comercial": null,
+"homologacao": "100802617361",
+"data": "30/11/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Shenzhen Doke Electronic Co., Ltd.",
+"modelo": "FORT 100",
+"nome_comercial": null,
+"homologacao": "087372619551",
+"data": "29/10/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "26012RN62L",
+"nome_comercial": null,
+"homologacao": "050202609185",
+"data": "26/10/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "26012RN62Y",
+"nome_comercial": null,
+"homologacao": "050202609185",
+"data": "26/10/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "INFINIX MOBILITY LIMITED",
+"modelo": "X6843B",
+"nome_comercial": "SMART 20e",
+"homologacao": "087542615156",
+"data": "28/10/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "2508CRN2BE",
+"nome_comercial": "Redmi 15C 5G",
+"homologacao": "043392514550",
+"data": "26/10/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "2607FRNEAG",
+"nome_comercial": "Redmi 15C 5G",
+"homologacao": "043392514550",
+"data": "26/10/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-S741B/DS",
+"nome_comercial": null,
+"homologacao": "038612600953",
+"data": "03/12/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "2607APCA5G",
+"nome_comercial": null,
+"homologacao": "089512609185",
+"data": "02/12/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "26077PC53G",
+"nome_comercial": null,
+"homologacao": "089532609185",
+"data": "03/12/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "2606FRN72Y",
+"nome_comercial": null,
+"homologacao": "074232609185",
+"data": "06/11/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "2606FPC72Y",
+"nome_comercial": null,
+"homologacao": "074232609185",
+"data": "06/11/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "2606FPC72L",
+"nome_comercial": null,
+"homologacao": "074232609185",
+"data": "06/11/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "2606FRN72L",
+"nome_comercial": null,
+"homologacao": "074232609185",
+"data": "06/11/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-S731B/DS",
+"nome_comercial": null,
+"homologacao": "034962500953",
+"data": "16/11/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Apple Inc.",
+"modelo": "A3409",
+"nome_comercial": null,
+"homologacao": "102602401993",
+"data": "03/12/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Apple Inc.",
+"modelo": "A2783",
+"nome_comercial": "iPhone SE",
+"homologacao": "000512201993",
+"data": "26/10/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-S936B/DS",
+"nome_comercial": null,
+"homologacao": "095752400953",
+"data": "07/12/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-S938B/DS",
+"nome_comercial": null,
+"homologacao": "095732400953",
+"data": "07/12/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Samsung Electronics Co Ltd.",
+"modelo": "SM-S931B/DS",
+"nome_comercial": null,
+"homologacao": "096952400953",
+"data": "03/12/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Apple Inc.",
+"modelo": "A3090",
+"nome_comercial": "iPhone 15",
+"homologacao": "127572301993",
+"data": "03/12/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Apple Inc.",
+"modelo": "A2643",
+"nome_comercial": "iPhone 13 Pro Max",
+"homologacao": "112432101993",
+"data": "26/10/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "2410FPCC5G",
+"nome_comercial": "Redmi 14C  , POCO C75",
+"homologacao": "077962409185",
+"data": "12/11/2026",
+"tipo": "Telefone Móvel Celular"
+},
+{
+"fabricante": "Xiaomi Communications Co., Ltd.",
+"modelo": "2409BRN2CL",
+"nome_comercial": "Redmi 14C  , POCO C75",
+"homologacao": "077962409185",
+"data": "12/11/2026",
+"tipo": "Telefone Móvel Celular"
+}
+]
+}

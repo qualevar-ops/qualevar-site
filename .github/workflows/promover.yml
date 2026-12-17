@@ -1,0 +1,71 @@
+name: promover
+# Publica a prévia (branch reformulacao) no site oficial, com aprovação do responsável.
+# Etapa obrigatória: a verificação visual roda ANTES, na prévia (9 larguras + zoom 80/125/150%).
+# Se encontrar qualquer problema, nada é publicado.
+# Em conflito, vale o código do site da prévia; redes sociais, conteúdo e workflows ficam como estão na main.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  verificar-previa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: reformulacao
+          fetch-depth: 2
+      - name: Esperar a prévia publicar o último commit
+        run: |
+          V=$(git rev-parse HEAD | cut -c1-8); V2=$(git rev-parse HEAD~1 | cut -c1-8)
+          for i in $(seq 1 30); do
+            if curl -fsSL "https://reformulacao.qualevar.pages.dev/?v=$RANDOM" | grep -Eq "v=($V|$V2)"; then echo "prévia em $V"; exit 0; fi
+            sleep 20
+          done
+          echo "::error::a prévia ainda não publicou $V"; exit 1
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: |
+          npm i --no-save playwright@1
+          npx playwright install --with-deps chromium
+      - name: Verificação visual da prévia
+        run: BASE=https://reformulacao.qualevar.pages.dev node tests/visual/verificar.mjs visual-out
+      - name: Resumo
+        if: always()
+        run: cat visual-out/relatorio.md >> $GITHUB_STEP_SUMMARY || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        continue-on-error: true
+        with:
+          name: previa-antes-de-publicar-${{ github.run_number }}
+          path: visual-out
+          retention-days: 3
+  promover:
+    needs: verificar-previa
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Mesclar a prévia
+        run: |
+          git config user.name qualevar-bot
+          git config user.email qualevar-bot@users.noreply.github.com
+          git fetch origin reformulacao
+          git merge --no-commit --no-ff -X theirs origin/reformulacao || true
+          for f in $(git diff --name-only --diff-filter=U); do git checkout --theirs -- "$f" 2>/dev/null || git rm -q "$f"; git add -- "$f" 2>/dev/null || true; done
+          git checkout origin/main -- .github scripts/social src/marketing content tests/social.test.mjs
+          git rm -q --cached -r --ignore-unmatch ops/pacote/pacote.b64
+          git status --short | head -100
+      - name: Testar
+        run: |
+          python3 -m pip install -q pytest
+          python3 -m pytest -q tests
+          node --test tests/*.test.mjs
+      - name: Gravar
+        run: |
+          git commit -m "Site oficial: publica a prévia (verificação visual aprovada) [CF-Pages-Skip]" || echo "sem mudanças"
+          git push origin HEAD:main

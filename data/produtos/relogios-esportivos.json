@@ -1,0 +1,57 @@
+{
+"categoria": "relogios-esportivos",
+"descricao": "Produtos vistos nos catálogos das lojas parceiras.",
+"produtos": [
+{
+"marca": "KABUM! smart",
+"modelo_ui": "KBSAC008",
+"nome_loja": "SmartWatch Kabum smart 500, Rosé, Pulseira Extra Rosé Magnético, Compatível IoT Tuya - KBSAC008",
+"ean": "7908222405722",
+"imagem": "http://images5.kabum.com.br/produtos/fotos/227485/-pl-smartwatch-kabum-smart-500-rose-pulseira-extra-rose-magnetico-compativel-iot-tuya-kbsac008_1666199685_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "KABUM! smart",
+"modelo_ui": "KBSAC007",
+"nome_loja": "SmartWatch Kabum smart 500, Rosé, Pulseira Extra Cinza, Compatível IoT Tuya - KBSAC007",
+"ean": "7908222405999",
+"imagem": "http://images0.kabum.com.br/produtos/fotos/234050/smartwatch-kabum-smart-500-rose-pulseira-extra-cinza-compativel-iot-tuya-kbsac007_1666192232_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "KABUM! smart",
+"modelo_ui": "KBSAC018",
+"nome_loja": "Smartwatch KaBuM! smart 700, Preto, Pulseira Extra Verde Escuro, Compatível IoT Alexa - KBSAC018",
+"ean": "7908222406033",
+"imagem": "http://images2.kabum.com.br/produtos/fotos/235812/-pl-smartwatch-kabum-smart-700-preto-pulseira-extra-verde-escuro-compativel-iot-alexa-kbsac018_1651520542_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+}
+]
+}

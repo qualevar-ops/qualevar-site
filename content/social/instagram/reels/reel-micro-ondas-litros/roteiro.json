@@ -1,0 +1,38 @@
+{
+ "id": "reel-micro-ondas-litros",
+ "gancho": "20 ou 30 litros: *qual levar?*",
+ "duracao_s": 17.4,
+ "narrado": true,
+ "cenas": [
+  {
+   "foto": "micro-ondas-bancada",
+   "texto": "20 ou 30 litros: *qual levar?*",
+   "fala": "Micro-ondas de vinte ou de trinta litros?",
+   "seg": 2.4
+  },
+  {
+   "foto": "micro-ondas-cozinha",
+   "texto": "Meça a *bancada* primeiro",
+   "fala": "Primeiro, meça a bancada, com a folga de ventilação do manual.",
+   "seg": 2.6
+  },
+  {
+   "foto": "micro-ondas-bancada",
+   "texto": "Sua travessa cabe no *prato giratório?*",
+   "fala": "Depois, veja se a sua travessa cabe no prato giratório.",
+   "seg": 2.6
+  },
+  {
+   "foto": "micro-ondas-cozinha",
+   "texto": "Só esquentar? *Menor resolve*",
+   "fala": "Se é só para esquentar, um menor resolve.",
+   "seg": 2.2
+  },
+  {
+   "foto": "compra-celular",
+   "texto": "Medidas e litros no *Qual Levar*",
+   "fala": "Medidas e litros de cada modelo estão no Qual Levar.",
+   "seg": 2.6
+  }
+ ]
+}

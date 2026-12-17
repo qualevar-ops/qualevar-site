@@ -1,0 +1,17 @@
+{
+ "gerado_em": "2026-12-15T10:28:45.380Z",
+ "slides": {
+  "capa": {
+   "erros": [
+    "contraste 1.0:1: \"Qual Levar\"",
+    "contraste 1.0:1: \"Os kg da lavadora não são o que parece\"",
+    "contraste 1.5:1: \"não são o que parece\"",
+    "fora da área segura: \"Na dúvida, compare.\"",
+    "contraste 1.5:1: \"Na dúvida, compare.\""
+   ],
+   "avisos": [],
+   "corrigido": false,
+   "tentativas": 3
+  }
+ }
+}

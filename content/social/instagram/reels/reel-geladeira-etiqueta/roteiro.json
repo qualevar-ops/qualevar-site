@@ -1,0 +1,38 @@
+{
+ "id": "reel-geladeira-etiqueta",
+ "gancho": "Mesmo tamanho, *conta diferente*",
+ "duracao_s": 15.5,
+ "narrado": true,
+ "cenas": [
+  {
+   "foto": "cozinha-geladeira-inox",
+   "texto": "Mesmo tamanho, *conta diferente*",
+   "fala": "Duas geladeiras do mesmo tamanho podem gastar bem diferente.",
+   "seg": 2.6
+  },
+  {
+   "foto": "geladeira-inox",
+   "texto": "Olhe a *etiqueta do Inmetro*",
+   "fala": "Olhe a etiqueta do Inmetro.",
+   "seg": 2.2
+  },
+  {
+   "foto": "cozinha-geladeira-amarela",
+   "texto": "O número que importa: *kWh/mês*",
+   "fala": "O número que importa é o consumo em quilowatt-hora por mês.",
+   "seg": 2.8
+  },
+  {
+   "foto": "geladeira-inox",
+   "texto": "Não só a *letra da classe*",
+   "fala": "Não compare só a letra da classe.",
+   "seg": 2.2
+  },
+  {
+   "foto": "compra-celular",
+   "texto": "Consumo lado a lado no *Qual Levar*",
+   "fala": "No Qual Levar o consumo aparece lado a lado.",
+   "seg": 2.6
+  }
+ ]
+}

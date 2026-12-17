@@ -1,0 +1,358 @@
+{
+ "id": "kit-01",
+ "reprovado": true,
+ "calendario": true,
+ "recebido_em": "2026-12-14T18:42:13.702Z",
+ "aprovacao": null,
+ "prioridade": null,
+ "pecas": [
+  {
+   "n": 1,
+   "dia_relativo": 1,
+   "formato": "feed",
+   "arquivos": [
+    "feed/01/01.jpg",
+    "feed/01/02.jpg",
+    "feed/01/03.jpg"
+   ],
+   "legenda": "Mesma polegada. Por que o preço muda? Compare painel, brilho e recursos. Compare contraste, brilho e reflexos. O ambiente também importa. Filmes, esportes e jogos podem exigir recursos diferentes. Compare no Qual Levar. Link na bio. Imagem conceitual.",
+   "hashtags": "#QualLevar #CompraInteligente #GuiaDeCompra",
+   "envio_videos": {},
+   "arquivos_envio": [
+    "feed/01/01.jpg",
+    "feed/01/02.jpg",
+    "feed/01/03.jpg"
+   ],
+   "validacao": {
+    "erros": [],
+    "avisos": []
+   },
+   "status": "reprovado"
+  },
+  {
+   "n": 2,
+   "dia_relativo": 2,
+   "formato": "reels",
+   "arquivos": [
+    "reels/01.mp4",
+    "reels/01_capa.jpg"
+   ],
+   "legenda": "Quantos BTUs você precisa? Não escolha só pela metragem. Área, insolação, pessoas e equipamentos influenciam a carga térmica. Use o assistente como estimativa e confirme com um instalador. Compare no Qual Levar. Link na bio. Imagem conceitual.",
+   "hashtags": "#QualLevar #CompraInteligente #GuiaDeCompra",
+   "envio": {
+    "audio": true,
+    "pix": true
+   },
+   "capa_envio": "reels/01_capa.jpg",
+   "arquivo_envio": "reels/01.envio.mp4",
+   "validacao": {
+    "erros": [],
+    "avisos": [
+     "reels/01.mp4: sem trilha de áudio; versão de envio recebe trilha silenciosa (imagem idêntica)",
+     "reels/01.mp4: cor em yuvj420p; versão de envio convertida para yuv420p",
+     "reels/01.mp4: 111 kbps; o Instagram recomprime: pedir ao CMO exportação com mais qualidade"
+    ]
+   },
+   "status": "reprovado"
+  },
+  {
+   "n": 3,
+   "dia_relativo": 3,
+   "formato": "feed",
+   "arquivos": [
+    "feed/02/01.jpg",
+    "feed/02/02.jpg",
+    "feed/02/03.jpg"
+   ],
+   "legenda": "Frost Free ou Cycle Defrost? O que muda na sua rotina? Dispensa o degelo manual do freezer em condições normais. Pode exigir degelo periódico. Confira o manual do modelo. Compare no Qual Levar. Link na bio. Imagem conceitual.",
+   "hashtags": "#QualLevar #CompraInteligente #GuiaDeCompra",
+   "envio_videos": {},
+   "arquivos_envio": [
+    "feed/02/01.jpg",
+    "feed/02/02.jpg",
+    "feed/02/03.jpg"
+   ],
+   "validacao": {
+    "erros": [],
+    "avisos": []
+   },
+   "status": "reprovado"
+  },
+  {
+   "n": 4,
+   "dia_relativo": 4,
+   "formato": "stories",
+   "arquivos": [
+    "stories/01.jpg"
+   ],
+   "legenda": "Quantos BTUs você precisa? Não escolha só pela metragem. Área, insolação, pessoas e equipamentos influenciam a carga térmica. Use o assistente como estimativa e confirme com um instalador. Compare no Qual Levar. Link na bio. Imagem conceitual.",
+   "hashtags": "#QualLevar #CompraInteligente #GuiaDeCompra",
+   "envio_videos": {},
+   "arquivos_envio": [
+    "stories/01.jpg"
+   ],
+   "validacao": {
+    "erros": [],
+    "avisos": []
+   },
+   "status": "reprovado"
+  },
+  {
+   "n": 5,
+   "dia_relativo": 5,
+   "formato": "feed",
+   "arquivos": [
+    "feed/03/01.jpg",
+    "feed/03/02.jpg",
+    "feed/03/03.jpg"
+   ],
+   "legenda": "Quantos BTUs você precisa? Não escolha só pela metragem. Área, insolação, pessoas e equipamentos influenciam a carga térmica. Use o assistente como estimativa e confirme com um instalador. Compare no Qual Levar. Link na bio. Imagem conceitual.",
+   "hashtags": "#QualLevar #CompraInteligente #GuiaDeCompra",
+   "envio_videos": {},
+   "arquivos_envio": [
+    "feed/03/01.jpg",
+    "feed/03/02.jpg",
+    "feed/03/03.jpg"
+   ],
+   "validacao": {
+    "erros": [],
+    "avisos": []
+   },
+   "status": "reprovado"
+  },
+  {
+   "n": 6,
+   "dia_relativo": 6,
+   "formato": "feed",
+   "arquivos": [
+    "feed/04/01.jpg",
+    "feed/04/02.jpg",
+    "feed/04/03.jpg"
+   ],
+   "legenda": "Inverter: vale pagar mais? Compare o conjunto, não só o motor. Ruído e consumo dependem também do projeto e do ciclo. Confira consumo, capacidade, garantia e recursos úteis. Compare no Qual Levar. Link na bio. Imagem conceitual.",
+   "hashtags": "#QualLevar #CompraInteligente #GuiaDeCompra",
+   "envio_videos": {},
+   "arquivos_envio": [
+    "feed/04/01.jpg",
+    "feed/04/02.jpg",
+    "feed/04/03.jpg"
+   ],
+   "validacao": {
+    "erros": [],
+    "avisos": []
+   },
+   "status": "reprovado"
+  },
+  {
+   "n": 7,
+   "dia_relativo": 7,
+   "formato": "reels",
+   "arquivos": [
+    "reels/02.mp4",
+    "reels/02_capa.jpg"
+   ],
+   "legenda": "60 Hz ou 120 Hz? A diferença depende do conteúdo. 120 Hz pode beneficiar jogos compatíveis e movimento, conforme o processamento. Índices comerciais de movimento não são necessariamente a taxa nativa. Compare no Qual Levar. Link na bio. Imagem conceitual.",
+   "hashtags": "#QualLevar #CompraInteligente #GuiaDeCompra",
+   "envio": {
+    "audio": true,
+    "pix": true
+   },
+   "capa_envio": "reels/02_capa.jpg",
+   "arquivo_envio": "reels/02.envio.mp4",
+   "validacao": {
+    "erros": [],
+    "avisos": [
+     "reels/02.mp4: sem trilha de áudio; versão de envio recebe trilha silenciosa (imagem idêntica)",
+     "reels/02.mp4: cor em yuvj420p; versão de envio convertida para yuv420p",
+     "reels/02.mp4: 150 kbps; o Instagram recomprime: pedir ao CMO exportação com mais qualidade"
+    ]
+   },
+   "status": "reprovado"
+  },
+  {
+   "n": 8,
+   "dia_relativo": 8,
+   "formato": "feed",
+   "arquivos": [
+    "feed/05/01.jpg",
+    "feed/05/02.jpg",
+    "feed/05/03.jpg"
+   ],
+   "legenda": "60 Hz ou 120 Hz? A diferença depende do conteúdo. 120 Hz pode beneficiar jogos compatíveis e movimento, conforme o processamento. Índices comerciais de movimento não são necessariamente a taxa nativa. Compare no Qual Levar. Link na bio. Imagem conceitual.",
+   "hashtags": "#QualLevar #CompraInteligente #GuiaDeCompra",
+   "envio_videos": {},
+   "arquivos_envio": [
+    "feed/05/01.jpg",
+    "feed/05/02.jpg",
+    "feed/05/03.jpg"
+   ],
+   "validacao": {
+    "erros": [],
+    "avisos": []
+   },
+   "status": "reprovado"
+  },
+  {
+   "n": 9,
+   "dia_relativo": 9,
+   "formato": "stories",
+   "arquivos": [
+    "stories/02.jpg"
+   ],
+   "legenda": "60 Hz ou 120 Hz? A diferença depende do conteúdo. 120 Hz pode beneficiar jogos compatíveis e movimento, conforme o processamento. Índices comerciais de movimento não são necessariamente a taxa nativa. Compare no Qual Levar. Link na bio. Imagem conceitual.",
+   "hashtags": "#QualLevar #CompraInteligente #GuiaDeCompra",
+   "envio_videos": {},
+   "arquivos_envio": [
+    "stories/02.jpg"
+   ],
+   "validacao": {
+    "erros": [],
+    "avisos": []
+   },
+   "status": "reprovado"
+  },
+  {
+   "n": 10,
+   "dia_relativo": 10,
+   "formato": "feed",
+   "arquivos": [
+    "feed/06/01.jpg",
+    "feed/06/02.jpg",
+    "feed/06/03.jpg"
+   ],
+   "legenda": "O recipiente certo faz diferença. Antes de aquecer, confira o material. Use apenas recipientes identificados como próprios para micro-ondas. Não use metal ou papel-alumínio salvo autorização expressa do manual. Compare no Qual Levar. Link na bio. Imagem conceitual.",
+   "hashtags": "#QualLevar #CompraInteligente #GuiaDeCompra",
+   "envio_videos": {},
+   "arquivos_envio": [
+    "feed/06/01.jpg",
+    "feed/06/02.jpg",
+    "feed/06/03.jpg"
+   ],
+   "validacao": {
+    "erros": [],
+    "avisos": []
+   },
+   "status": "reprovado"
+  },
+  {
+   "n": 11,
+   "dia_relativo": 11,
+   "formato": "feed",
+   "arquivos": [
+    "feed/07/01.jpg",
+    "feed/07/02.jpg",
+    "feed/07/03.jpg"
+   ],
+   "legenda": "4 extras que talvez você não precise. Compre para o seu perfil. Recursos gamer e taxa elevada podem ser dispensáveis para uso casual. Som premium integrado e funções inteligentes extras dependem da sua rotina. Compare no Qual Levar. Link na bio. Imagem conceitual.",
+   "hashtags": "#QualLevar #CompraInteligente #GuiaDeCompra",
+   "envio_videos": {},
+   "arquivos_envio": [
+    "feed/07/01.jpg",
+    "feed/07/02.jpg",
+    "feed/07/03.jpg"
+   ],
+   "validacao": {
+    "erros": [],
+    "avisos": []
+   },
+   "status": "reprovado"
+  },
+  {
+   "n": 12,
+   "dia_relativo": 12,
+   "formato": "reels",
+   "arquivos": [
+    "reels/03.mp4",
+    "reels/03_capa.jpg"
+   ],
+   "legenda": "Qual TV cabe na sua sala? Meça antes de comprar. É a largura aproximada da tela 16:9, sem moldura. Confira as medidas do aparelho. Meça a base, o espaço disponível e a distância de visualização. Compare no Qual Levar. Link na bio. Imagem conceitual.",
+   "hashtags": "#QualLevar #CompraInteligente #GuiaDeCompra",
+   "envio": {
+    "audio": true,
+    "pix": true
+   },
+   "capa_envio": "reels/03_capa.jpg",
+   "arquivo_envio": "reels/03.envio.mp4",
+   "validacao": {
+    "erros": [],
+    "avisos": [
+     "reels/03.mp4: sem trilha de áudio; versão de envio recebe trilha silenciosa (imagem idêntica)",
+     "reels/03.mp4: cor em yuvj420p; versão de envio convertida para yuv420p",
+     "reels/03.mp4: 148 kbps; o Instagram recomprime: pedir ao CMO exportação com mais qualidade"
+    ]
+   },
+   "status": "reprovado"
+  },
+  {
+   "n": 13,
+   "dia_relativo": 13,
+   "formato": "feed",
+   "arquivos": [
+    "feed/08/01.jpg",
+    "feed/08/02.jpg",
+    "feed/08/03.jpg"
+   ],
+   "legenda": "Quando o barato é a escolha certa? Preço menor não significa pior escolha. Liste os recursos que você realmente usa antes de comparar. Considere consumo, garantia, instalação e manutenção. Compare no Qual Levar. Link na bio. Imagem conceitual.",
+   "hashtags": "#QualLevar #CompraInteligente #GuiaDeCompra",
+   "envio_videos": {},
+   "arquivos_envio": [
+    "feed/08/01.jpg",
+    "feed/08/02.jpg",
+    "feed/08/03.jpg"
+   ],
+   "validacao": {
+    "erros": [],
+    "avisos": []
+   },
+   "status": "reprovado"
+  },
+  {
+   "n": 14,
+   "dia_relativo": 14,
+   "formato": "stories",
+   "arquivos": [
+    "stories/03.jpg"
+   ],
+   "legenda": "Qual TV cabe na sua sala? Meça antes de comprar. É a largura aproximada da tela 16:9, sem moldura. Confira as medidas do aparelho. Meça a base, o espaço disponível e a distância de visualização. Compare no Qual Levar. Link na bio. Imagem conceitual.",
+   "hashtags": "#QualLevar #CompraInteligente #GuiaDeCompra",
+   "envio_videos": {},
+   "arquivos_envio": [
+    "stories/03.jpg"
+   ],
+   "validacao": {
+    "erros": [],
+    "avisos": []
+   },
+   "status": "reprovado"
+  },
+  {
+   "n": 15,
+   "dia_relativo": 15,
+   "formato": "feed",
+   "arquivos": [
+    "feed/09/01.jpg",
+    "feed/09/02.jpg",
+    "feed/09/03.jpg"
+   ],
+   "legenda": "Qual TV cabe na sua sala? Meça antes de comprar. É a largura aproximada da tela 16:9, sem moldura. Confira as medidas do aparelho. Meça a base, o espaço disponível e a distância de visualização. Compare no Qual Levar. Link na bio. Imagem conceitual.",
+   "hashtags": "#QualLevar #CompraInteligente #GuiaDeCompra",
+   "envio_videos": {},
+   "arquivos_envio": [
+    "feed/09/01.jpg",
+    "feed/09/02.jpg",
+    "feed/09/03.jpg"
+   ],
+   "validacao": {
+    "erros": [],
+    "avisos": []
+   },
+   "status": "reprovado"
+  }
+ ],
+ "resumo": {
+  "pecas": 15,
+  "erros": 0,
+  "avisos": 9,
+  "dias_repetidos": []
+ }
+}

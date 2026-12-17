@@ -1,0 +1,28 @@
+{
+ "id": "reel-airfryer-tamanho",
+ "gancho": "Air fryer: *qual tamanho?*",
+ "duracao_s": 14.6,
+ "narrado": true,
+ "cenas": [
+  {
+   "ean": "3045380026025",
+   "texto": "Air fryer: *qual tamanho?*",
+   "fala": "Air fryer: dois cestos ou um cesto grande?"
+  },
+  {
+   "ean": "3045380026025",
+   "texto": "Dois cestos: *5,2 + 3,1 L*",
+   "fala": "Dois cestos fazem o prato e o acompanhamento ao mesmo tempo."
+  },
+  {
+   "ean": "3045380025417",
+   "texto": "Um cesto: *7,5 L*",
+   "fala": "Um cesto grande dá conta de porções maiores de uma vez."
+  },
+  {
+   "foto": "compra-celular",
+   "texto": "Escolha pelo *seu uso*",
+   "fala": "Escolha pelo seu uso. Compare no Qual Levar."
+  }
+ ]
+}

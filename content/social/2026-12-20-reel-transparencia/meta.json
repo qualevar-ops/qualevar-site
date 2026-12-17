@@ -1,0 +1,35 @@
+{
+ "linha": 3,
+ "slug": "reel-transparencia",
+ "data": "2026-12-20",
+ "hora": "19:00",
+ "serie": "Como o Qual Levar funciona",
+ "fixar": false,
+ "titulo": "Por que não existe \"a melhor TV\"",
+ "base": "instagram/reels/reel-transparencia",
+ "arquivos": [
+  "reel.mp4",
+  "capa.jpg"
+ ],
+ "pin": null,
+ "capa": "capa.jpg",
+ "legendas": {
+  "instagram": "No Qual Levar a ordem dos modelos vem dos dados e do seu uso. Quando você compra por um link, a loja pode nos pagar comissão, e isso não muda a posição de nenhum produto. Preço só aparece quando foi confirmado. 🔎\n\n🔗 Link na bio\n\n#qualevar #comprainteligente #dicasdecompra #transparencia",
+  "facebook": "No Qual Levar a ordem dos modelos vem dos dados e do seu uso. Quando você compra por um link, a loja pode nos pagar comissão, e isso não muda a posição de nenhum produto. Preço só aparece quando foi confirmado. 🔎\n\n👉 https://qualevar.com.br/?utm_source=facebook&utm_medium=social&utm_campaign=reel-transparencia",
+  "pinterest": {
+   "titulo": "Por que não existe \"a melhor TV\"",
+   "descricao": "No Qual Levar a ordem dos modelos vem dos dados e do seu uso. Quando você compra por um link, a loja pode nos pagar comissão, e isso não muda a posição de nenhum produto. Preço só aparece quando foi confirmado. 🔎",
+   "link": "https://qualevar.com.br/?utm_source=pinterest&utm_medium=social&utm_campaign=reel-transparencia"
+  },
+  "youtube": {
+   "titulo": "Por que não existe \"a melhor TV\" #shorts",
+   "descricao": "No Qual Levar a ordem dos modelos vem dos dados e do seu uso. Quando você compra por um link, a loja pode nos pagar comissão, e isso não muda a posição de nenhum produto. Preço só aparece quando foi confirmado. 🔎\n\nCompare no Qual Levar: https://qualevar.com.br/?utm_source=youtube&utm_medium=social&utm_campaign=reel-transparencia\n\n#qualevar #comprainteligente #dicasdecompra #transparencia"
+  }
+ },
+ "status": {
+  "instagram": "pendente",
+  "facebook": "pendente",
+  "youtube": "pendente"
+ },
+ "publicacoes": {}
+}

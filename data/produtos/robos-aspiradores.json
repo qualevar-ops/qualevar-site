@@ -1,0 +1,499 @@
+{
+"categoria": "robos-aspiradores",
+"descricao": "Produtos vistos nos catálogos das lojas parceiras.",
+"produtos": [
+{
+"marca": "KABUM! smart",
+"modelo_ui": "KSHPR211",
+"nome_loja": "Kit reposição para Robô Aspirador KABUM! smart 500/700 - 4 Filtros HEPA - KSHPR211",
+"ean": "7908222402172",
+"imagem": "http://images6.kabum.com.br/produtos/fotos/132256/kit-de-reposicao-5-unidades-do-filtro-hepa-kbsf002_1615560405_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "KABUM! smart",
+"modelo_ui": "KBSF005",
+"nome_loja": "Robô Aspirador e Passa Pano KABUM! smart 100 - 5 Modos de Limpeza, Sensor Anti-Queda, Carregamento Automático, Aplicativo, Bivolt, Branco - KBSF005",
+"ean": "7908222404084",
+"imagem": "http://images8.kabum.com.br/produtos/fotos/191898/robo-aspirador-e-passa-pano-kabum-smart-100-5-modos-de-limpeza-sensor-anti-queda-carregamento-automatico-aplicativo-bivolt-branco-kbsf005_1780685345_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "KABUM! smart",
+"modelo_ui": "KBSF007",
+"nome_loja": "Robô Aspirador e Passa Pano KABUM! smart 100 - 5 Modos de Limpeza, Sensor Anti-Queda, Carregamento Automático, Aplicativo, Bivolt, Preto - KBSF007",
+"ean": "7908222404077",
+"imagem": "http://images9.kabum.com.br/produtos/fotos/191899/robo-aspirador-e-passa-pano-kabum-smart-100-5-modos-de-limpeza-sensor-anti-queda-carregamento-automatico-aplicativo-bivolt-preto-kbsf007_1780684562_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "KABUM! smart",
+"modelo_ui": "KBSF015",
+"nome_loja": "Kit reposição para Robô Aspirador KABUM! smart 100 - 1 Reservatório de Poeira + 5 Filtros HEPA + 2 Pares de Escovas Laterais - KSHPR191",
+"ean": "7908222410696",
+"imagem": "http://images7.kabum.com.br/produtos/fotos/371637/kit-pecas-de-reposicao-para-aspirador-robo-100-advanced-kbsf015_1666720096_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "KABUM! smart",
+"modelo_ui": "KBSF016",
+"nome_loja": "Kit reposição para Robô Aspirador KABUM! smart 500/700 - 5 Filtros HEPA + 2 Panos de Limpeza + 2 Pares de Escovas Laterais - KSHPR217",
+"ean": "7908222410702",
+"imagem": "http://images8.kabum.com.br/produtos/fotos/371638/kit-pecas-de-reposicao-para-aspirador-robo-500-easy-kbsf016_1666720473_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "KABUM! smart",
+"modelo_ui": "KSHPR193",
+"nome_loja": "Kit reposição para Robô Aspirador KABUM! smart 500/700 - 1 Reservatório de Água + 2 Panos de Limpeza - KSHPR193",
+"ean": "7908222410719",
+"imagem": "http://images9.kabum.com.br/produtos/fotos/371639/kit-pecas-de-reposicao-para-aspirador-robo-500-mid-kbsf017_1666721135_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "KABUM! smart",
+"modelo_ui": "KBSF018",
+"nome_loja": "Kit reposição para Robô Aspirador KABUM! smart 500/700 - 1 Reservatório + 5 Filtros HEPA + 4 Escovas Laterais + 1 Escova Rotativa - KSHPR195",
+"ean": "7908222410726",
+"imagem": "http://images1.kabum.com.br/produtos/fotos/371661/kit-pecas-de-reposicao-para-aspirador-robo-500-advanced-kbsf018_1666721504_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "KABUM! smart",
+"modelo_ui": "KSAR1000PT",
+"nome_loja": "Robô Aspirador de Pó e Passa Pano KABUM! smart K1000, Mapeamento, MOP rotativo, até 7000PA, APP, Alexa/Google, Bivolt, Preto - KSAR1000PT",
+"ean": "7908222424129",
+"imagem": "http://images8.kabum.com.br/produtos/fotos/905688/robo-aspirador-de-po-e-passa-pano-kabum-smart-k1000-mapeamento-mop-rotativo-ate-7000pa-app-alexa-google-bivolt-preto-ksar1000pt_1776349298_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "KABUM! smart",
+"modelo_ui": "KSAR1000BR",
+"nome_loja": "Robô Aspirador de Pó e Passa Pano KABUM! smart K1000 - Mapeamento, MOP rotativo, até 7000PA, APP, Alexa/Google, Bivolt, Branco - KSAR1000BR",
+"ean": "7908222424136",
+"imagem": "http://images9.kabum.com.br/produtos/fotos/905689/robo-aspirador-de-po-e-passa-pano-kabum-smart-k1000-mapeamento-mop-rotativo-ate-7000pa-app-alexa-google-bivolt-branco-ksar1000br_1776370238_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "KABUM! smart",
+"modelo_ui": "KSAR1000CZ",
+"nome_loja": "Robô Aspirador de Pó e Passa Pano KABUM! smart K1000 - Mapeia, MOP rotativo, 7000PA, APP, Alexa e Google, Bivolt, Inox - KSAR1000CZ",
+"ean": "7908222424143",
+"imagem": "http://images0.kabum.com.br/produtos/fotos/905690/robo-aspirador-de-po-e-passa-pano-kabum-smart-k1000-mapeamento-mop-rotativo-ate-7000pa-app-alexa-google-bivolt-cor-inox-ksar1000cz_1776281293_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "KABUM! smart",
+"modelo_ui": "KSAR110010PT",
+"nome_loja": "Robô Aspirador de Pó e Passa Pano KABUM! smart K1100, Mapeamento, MOP Rotativo, Autolimpante, até 10000PA, APP, 127V, Preto - KSAR110010PT",
+"ean": "7908222424150",
+"imagem": "http://images1.kabum.com.br/produtos/fotos/905691/robo-aspirador-de-po-e-passa-pano-kabum-smart-k1100-mapeamento-mop-rotativo-autolimpante-ate-10000pa-app-127v-preto-ksar110010pt_1776350037_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "KABUM! smart",
+"modelo_ui": "KSAR110010CZ",
+"nome_loja": "Robô Aspirador de Pó e Passa Pano KABUM! smart K1100, Mapeia, MOP rotativo, Autolimpante, 10000PA, APP, 127V, Inox - KSAR110010CZ",
+"ean": "7908222424174",
+"imagem": "http://images3.kabum.com.br/produtos/fotos/905693/robo-aspirador-de-po-e-passa-pano-kabum-smart-k1100-mapeamento-mop-rotativo-autolimpante-ate-10000pa-app-127v-cor-inox-ksar110010cz_1776281695_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "KABUM! smart",
+"modelo_ui": "KSAR110020PT",
+"nome_loja": "Robô Aspirador de Pó e Passa Pano KABUM! smart K1100, Mapeamento, MOP rotativo, Autolimpante, até 10000PA, APP, 220V, Preto - KSAR110020PT",
+"ean": "7908222424242",
+"imagem": "http://images5.kabum.com.br/produtos/fotos/908915/robo-aspirador-de-po-e-passa-pano-kabum-smart-k1100-mapeamento-mop-rotativo-autolimpante-ate-10000pa-app-220v-preto-ksar110020pt_1776357848_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "KABUM! smart",
+"modelo_ui": "KSAR110020BR",
+"nome_loja": "Robô Aspirador de Pó e Passa Pano KABUM! smart K1100, Mapeamento, MOP rotativo, Autolimpante, até 10000PA, APP, 220V, Branco - KSAR110020BR",
+"ean": "7908222424259",
+"imagem": "http://images6.kabum.com.br/produtos/fotos/908916/robo-aspirador-de-po-e-passa-pano-kabum-smart-k1100-mapeamento-mop-rotativo-autolimpante-ate-10000pa-app-220v-branco-ksar110020br_1776360455_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "KABUM! smart",
+"modelo_ui": "KSAR110020CZ",
+"nome_loja": "Robô Aspirador de Pó e Passa Pano KABUM! smart K1100, Mapeia, MOP rotativo, Autolimpante, 10000PA, APP, 220V, Cor Inox e Cinza - KSAR110020CZ",
+"ean": "7908222424266",
+"imagem": "http://images7.kabum.com.br/produtos/fotos/908917/robo-aspirador-de-po-e-passa-pano-kabum-smart-k1100-mapeamento-mop-rotativo-autolimpante-ate-10000pa-app-220v-cor-inox-ksar110020cz_1776282107_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "KABUM! smart",
+"modelo_ui": "KSAR800PT",
+"nome_loja": "Robô Aspirador e Passa Pano KABUM! smart K800, Mapeia a Laser, 5 Modos de Limpeza, 5000Pa, APP, Recarga Automática, Preto - KSAR800PT",
+"ean": "7908222428264",
+"imagem": "http://images4.kabum.com.br/produtos/fotos/1007404/robo-aspirador-e-passa-pano-kabum-smart-k800-mapeia-a-laser-5-modos-de-limpeza-5000pa-app-recarga-automatica-preto-ksar800pt_1786988556_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "KABUM! smart",
+"modelo_ui": "KSAR800BR",
+"nome_loja": "Robô Aspirador e Passa Pano KABUM! smart K800, Mapeia a Laser, 5 Modos de Limpeza, 5000Pa, APP, Recarga Automática, Branco - KSAR800BR",
+"ean": "7908222428271",
+"imagem": "http://images5.kabum.com.br/produtos/fotos/1007405/robo-aspirador-e-passa-pano-kabum-smart-k800-mapeia-a-laser-5-modos-de-limpeza-5000pa-app-recarga-automatica-branco-ksar800br_1786989696_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "KABUM! smart",
+"modelo_ui": "KSAR81010PT",
+"nome_loja": "Robô Aspirador KABUM! smart K800 Pro Mapeamento Laser Autolimpante 13000Pa 127v, Preto - KSAR81010PT",
+"ean": "7908222428288",
+"imagem": "http://images6.kabum.com.br/produtos/fotos/1007406/robo-aspirador-e-passa-pano-kabum-smart-k800-pro-mapeia-a-laser-autolimpante-recarga-automatica-13000pa-app-127v-preto-ksar81010pt_1786990443_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "KABUM! smart",
+"modelo_ui": "KSAR81010BR",
+"nome_loja": "Robô Aspirador e Passa Pano KABUM! smart K800 Pro, Mapeia a Laser, Autolimpante, Recarga automática, 13000Pa, APP, 127v, Branco - KSAR81010BR",
+"ean": "7908222428295",
+"imagem": "http://images7.kabum.com.br/produtos/fotos/1007407/robo-aspirador-e-passa-pano-kabum-smart-k800-pro-mapeia-a-laser-autolimpante-recarga-automatica-13000pa-app-127v-branco-ksar81010br_1786991261_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "KABUM! smart",
+"modelo_ui": "KSAR81020PT",
+"nome_loja": "Robô Aspirador KABUM! smart K800 Pro Mapeamento Laser Autolimpante 13000Pa 220v, Preto - KSAR81020PT",
+"ean": "7908222428301",
+"imagem": "http://images8.kabum.com.br/produtos/fotos/1007408/robo-aspirador-e-passa-pano-kabum-smart-k800-pro-mapeia-a-laser-autolimpante-recarga-automatica-13000pa-app-220v-preto-ksar81020pt_1787066617_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "KABUM! smart",
+"modelo_ui": "KSAR81020BR",
+"nome_loja": "Robô Aspirador e Passa Pano KABUM! smart K800 Pro, Mapeia a Laser, Autolimpante, Recarga automática, 13000Pa, APP, 220v, Branco - KSAR81020BR",
+"ean": "7908222428318",
+"imagem": "http://images9.kabum.com.br/produtos/fotos/1007409/robo-aspirador-e-passa-pano-kabum-smart-k800-pro-mapeia-a-laser-autolimpante-recarga-automatica-13000pa-app-220v-branco-ksar81020br_1787073118_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "KABUM! smart",
+"modelo_ui": "KSHPR202",
+"nome_loja": "Reservatório 2 em 1 (Poeira e Água) para Robô Aspirador de pó KABUM! smart 550 - KSHPR202",
+"ean": "7908222425041",
+"imagem": "http://images1.kabum.com.br/produtos/fotos/926241/reservatorio-2-em-1-poeira-e-agua-para-robo-aspirador-de-po-kabum-smart-550-kshpr202_1778843166_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "KABUM! smart",
+"modelo_ui": "PRMA484",
+"nome_loja": "Reservatório de Poeira para Robô Aspirador de pó KABUM! smart K4000 - KSHPR483",
+"ean": "7908222429117",
+"imagem": "http://images8.kabum.com.br/produtos/fotos/1026708/reservatorio-de-poeira-para-robo-aspirador-de-po-kabum-smart-k4000-kshpr483_1793040047_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "KABUM! smart",
+"modelo_ui": "PRMA540",
+"nome_loja": "Escova rotativa central para Robô Aspirador de pó KABUM! smart 550/K800/K800 Pro - KSHPR493",
+"ean": "7908222429759",
+"imagem": "http://images0.kabum.com.br/produtos/fotos/1027960/escova-rotativa-central-para-robo-aspirador-de-po-kabum-smart-550-k800-k800-pro-kshpr493_1795522327_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "KABUM! smart",
+"modelo_ui": "PRMA541",
+"nome_loja": "Reservatório 2 em 1 (Poeira e Água) para Robô Aspirador de pó KABUM! smart 550/K800 - KSHPR503",
+"ean": "7908222429766",
+"imagem": "http://images1.kabum.com.br/produtos/fotos/1027961/reservatorio-2-em-1-poeira-e-agua-para-robo-aspirador-de-po-kabum-smart-550-k800-kshpr503_1793126443_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "KABUM! smart",
+"modelo_ui": "KSAR400010PT",
+"nome_loja": "Robô Aspirador e passa pano KABUM! smart K4000, Base Autolimpante, MOP Duplo Extensível, IA, 20000Pa, 127V, Preto - KSAR400010PT",
+"ean": "7908222427076",
+"imagem": "http://images5.kabum.com.br/produtos/fotos/947265/robo-aspirador-e-passa-pano-kabum-smart-k4000-preto-110v-ksar400010pt_1782737269_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "KABUM! smart",
+"modelo_ui": "KSAR400010BR",
+"nome_loja": "Robô Aspirador e passa pano KABUM! smart K4000, Base Autolimpante, MOP Duplo Extensível, IA, 20000PA, 127V, Branco - KSAR400010BR",
+"ean": "7908222427083",
+"imagem": "http://images6.kabum.com.br/produtos/fotos/947266/robo-aspirador-e-passa-pano-kabum-smart-k4000-base-autolimpante-mop-duplo-extensivel-ia-20000p-110v-branco-ksar400010br_1783338049_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "KABUM! smart",
+"modelo_ui": "KSAR400020BR",
+"nome_loja": "Robô Aspirador e passa pano KABUM! smart K4000, Base Autolimpante, MOP Duplo Extensível, IA, 20000Pa, 220V, Branco - KSAR400020BR",
+"ean": "7908222427113",
+"imagem": "http://images9.kabum.com.br/produtos/fotos/947269/robo-aspirador-kabum-smart-k4000-base-autolimpante-mop-duplo-extensivel-navegacao-por-ia-20000pa-alexa-e-google-220v-ksar400020br_1782741117_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "KABUM! smart",
+"modelo_ui": "KSHPR1001",
+"nome_loja": "Reservatório 2 em 1 (Poeira e Água) para Robô Aspirador de pó KABUM! smart K800 Pro - KSHPR1001",
+"ean": "7908222431059",
+"imagem": "http://images6.kabum.com.br/produtos/fotos/1065186/reservatorio-2-em-1-poeira-e-agua-para-robo-aspirador-de-po-kabum-smart-k800-pro-kshpr1001_1792181623_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+}
+]
+}

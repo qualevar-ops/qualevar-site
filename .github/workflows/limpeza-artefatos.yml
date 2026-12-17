@@ -1,0 +1,38 @@
+name: limpeza-artefatos
+# Política de retenção das capturas de tela e demais artefatos do Actions.
+# Mantém os 3 mais recentes de cada tipo e tudo que tem menos de 3 dias; apaga o resto.
+# Roda todo dia e também pode ser disparado à mão. O vigia acompanha o consumo total.
+on:
+  schedule:
+    - cron: '17 4 * * *'
+  workflow_dispatch:
+permissions:
+  actions: write
+  contents: read
+jobs:
+  limpar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const { owner, repo } = context.repo;
+            const arts = await github.paginate(github.rest.actions.listArtifactsForRepo, { owner, repo, per_page: 100 });
+            const agora = Date.now(), DIA = 864e5, grupos = {};
+            for (const a of arts.filter(a => !a.expired)) { const k = a.name.replace(/-\d+$/, ''); (grupos[k] ||= []).push(a); }
+            let total = 0, apagados = 0, liberados = 0;
+            for (const lista of Object.values(grupos)) {
+              lista.sort((x, y) => Date.parse(y.created_at) - Date.parse(x.created_at));
+              for (const [i, a] of lista.entries()) {
+                total += a.size_in_bytes;
+                if (i >= 3 && agora - Date.parse(a.created_at) > 3 * DIA) {
+                  await github.rest.actions.deleteArtifact({ owner, repo, artifact_id: a.id });
+                  apagados++; liberados += a.size_in_bytes;
+                }
+              }
+            }
+            const mb = b => Math.round(b / 1048576);
+            const txt = `Artefatos ativos: ${mb(total)} MB. Removidos: ${apagados} (${mb(liberados)} MB). Restam ${mb(total - liberados)} MB.`;
+            console.log(txt);
+            await core.summary.addRaw(txt).write();

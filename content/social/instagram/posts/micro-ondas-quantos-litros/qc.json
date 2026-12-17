@@ -1,0 +1,35 @@
+{
+ "gerado_em": "2026-12-15T10:16:04.876Z",
+ "slides": {
+  "1": {
+   "erros": [
+    "contraste 1.0:1: \"Qual Levar\"",
+    "contraste 1.0:1: \"Quantos litros você precisa?\"",
+    "contraste 1.5:1: \"você precisa?\"",
+    "contraste 1.5:1: \"Arraste para o lado →\""
+   ],
+   "avisos": [
+    "fonte de 24 px: \"1/3\"",
+    "fonte de 24 px: \"Micro-ondas\""
+   ],
+   "corrigido": false,
+   "tentativas": 0
+  },
+  "2": {
+   "erros": [],
+   "avisos": [
+    "fonte de 24 px: \"2/3\""
+   ],
+   "corrigido": false,
+   "tentativas": 0
+  },
+  "3": {
+   "erros": [],
+   "avisos": [
+    "fonte de 24 px: \"3/3\""
+   ],
+   "corrigido": false,
+   "tentativas": 0
+  }
+ }
+}

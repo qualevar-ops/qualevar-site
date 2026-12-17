@@ -1,0 +1,320 @@
+{
+ "pesos": {
+  "receita_visitante": 0.2,
+  "intencao": 0.15,
+  "ticket_comissao": 0.1,
+  "diferenciacao": 0.15,
+  "dados": 0.15,
+  "trafego": 0.1,
+  "autonomia": 0.1,
+  "custo": 0.05
+ },
+ "categorias": [
+  {
+   "id": "ar-condicionado",
+   "nome": "Ar-condicionado",
+   "notas": [
+    8,
+    9,
+    8,
+    8,
+    8,
+    7,
+    8,
+    8
+   ],
+   "fonte_dados": "Inmetro PBE (dados abertos, CC-BY, com EAN e status do modelo)",
+   "observacao": "Piloto. Dado oficial de consumo por modelo; pico de dezembro a março.",
+   "criterio_principal": "Capacidade certa e consumo de energia"
+  },
+  {
+   "id": "geladeiras",
+   "nome": "Geladeiras e frigobares",
+   "notas": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    6,
+    8,
+    8
+   ],
+   "fonte_dados": "Inmetro PBE (dados abertos, CC-BY, com EAN e status do modelo)",
+   "observacao": "Ticket alto, uso de 10+ anos: custo de energia pesa na decisão.",
+   "criterio_principal": "Espaço útil e consumo de energia"
+  },
+  {
+   "id": "lavadoras",
+   "nome": "Lavadoras e lava e seca",
+   "notas": [
+    7,
+    8,
+    7,
+    8,
+    8,
+    6,
+    8,
+    8
+   ],
+   "fonte_dados": "Inmetro PBE (dados abertos, CC-BY, com EAN e status do modelo)",
+   "observacao": "Consumo de água e energia por ciclo.",
+   "criterio_principal": "Capacidade, consumo de água e energia"
+  },
+  {
+   "id": "pneus",
+   "nome": "Pneus",
+   "notas": [
+    7,
+    8,
+    6,
+    8,
+    7,
+    6,
+    7,
+    6
+   ],
+   "fonte_dados": "Inmetro PBE (dados abertos, CC-BY, com EAN e status do modelo)",
+   "observacao": "Medida compatível + resistência ao rolamento, frenagem no molhado e ruído.",
+   "criterio_principal": "Medida compatível, frenagem no molhado e ruído"
+  },
+  {
+   "id": "aquecimento-agua",
+   "nome": "Chuveiros e aquecedores de água",
+   "notas": [
+    5,
+    6,
+    5,
+    7,
+    7,
+    5,
+    8,
+    8
+   ],
+   "fonte_dados": "Inmetro PBE",
+   "observacao": "Bom complemento de energia; ticket menor.",
+   "criterio_principal": "Potência e consumo"
+  },
+  {
+   "id": "robos-aspiradores",
+   "nome": "Robôs aspiradores",
+   "notas": [
+    7,
+    7,
+    7,
+    7,
+    5,
+    6,
+    7,
+    7
+   ],
+   "fonte_dados": "Fichas oficiais dos fabricantes via Open Icecat (mercado Brasil)",
+   "observacao": "Categoria fora do Inmetro: ficha do fabricante; publica só depois de passar no critério de qualidade.",
+   "criterio_principal": "Navegação e mapeamento"
+  },
+  {
+   "id": "cadeirinhas",
+   "nome": "Cadeirinhas e assentos infantis para carro",
+   "notas": [
+    6,
+    8,
+    6,
+    7,
+    6,
+    6,
+    6,
+    7
+   ],
+   "fonte_dados": "Certificação Inmetro + fabricantes",
+   "observacao": "Compatibilidade por idade/peso; tema sensível, exige revisão cuidadosa.",
+   "criterio_principal": "Faixa de peso e idade, fixação no carro"
+  },
+  {
+   "id": "televisores",
+   "nome": "Televisores",
+   "notas": [
+    6,
+    8,
+    5,
+    5,
+    7,
+    6,
+    8,
+    8
+   ],
+   "fonte_dados": "Inmetro PBE (dados abertos, CC-BY, com EAN e status do modelo)",
+   "observacao": "Comissão baixa em eletrônicos e concorrência forte.",
+   "criterio_principal": "Tamanho para a distância do sofá e tecnologia de tela"
+  },
+  {
+   "id": "lava-loucas",
+   "nome": "Lava-louças",
+   "notas": [
+    6,
+    6,
+    7,
+    7,
+    6,
+    5,
+    8,
+    8
+   ],
+   "fonte_dados": "Fabricantes; PBE a confirmar",
+   "observacao": "Nicho menor, boa intenção.",
+   "criterio_principal": "Número de serviços e consumo de água"
+  },
+  {
+   "id": "ventilacao",
+   "nome": "Ventiladores e climatizadores",
+   "notas": [
+    4,
+    7,
+    4,
+    6,
+    7,
+    6,
+    8,
+    8
+   ],
+   "fonte_dados": "Inmetro PBE (dados abertos, CC-BY, com EAN e status do modelo)",
+   "observacao": "Ticket baixo; complementa ar-condicionado.",
+   "criterio_principal": "Vazão de ar e consumo"
+  },
+  {
+   "id": "micro-ondas",
+   "nome": "Micro-ondas",
+   "notas": [
+    4,
+    6,
+    4,
+    5,
+    7,
+    5,
+    8,
+    8
+   ],
+   "fonte_dados": "Inmetro PBE (dados abertos, CC-BY, com EAN e status do modelo)",
+   "observacao": "Ticket baixo.",
+   "criterio_principal": "Capacidade e potência"
+  },
+  {
+   "id": "notebooks",
+   "nome": "Notebooks",
+   "notas": [
+    5,
+    8,
+    4,
+    5,
+    6,
+    4,
+    6,
+    6
+   ],
+   "fonte_dados": "Fichas oficiais dos fabricantes via Open Icecat (mercado Brasil)",
+   "observacao": "Categoria fora do Inmetro: ficha do fabricante; publica só depois de passar no critério de qualidade.",
+   "criterio_principal": "Memória RAM"
+  },
+  {
+   "id": "air-fryers",
+   "nome": "Air fryers",
+   "notas": [
+    4,
+    8,
+    4,
+    4,
+    4,
+    8,
+    7,
+    8
+   ],
+   "fonte_dados": "Fichas oficiais dos fabricantes via Open Icecat (mercado Brasil)",
+   "observacao": "Categoria fora do Inmetro: ficha do fabricante; publica só depois de passar no critério de qualidade.",
+   "criterio_principal": "Capacidade"
+  },
+  {
+   "id": "smartphones",
+   "nome": "Celulares",
+   "notas": [
+    4,
+    9,
+    3,
+    3,
+    6,
+    4,
+    6,
+    6
+   ],
+   "fonte_dados": "Fichas oficiais dos fabricantes via Open Icecat (mercado Brasil)",
+   "observacao": "Categoria fora do Inmetro: ficha do fabricante; publica só depois de passar no critério de qualidade.",
+   "criterio_principal": "Armazenamento"
+  },
+  {
+   "id": "energia-portatil",
+   "nome": "Energia portátil",
+   "notas": [
+    5,
+    4,
+    7,
+    7,
+    6,
+    3,
+    7,
+    7
+   ],
+   "fonte_dados": "Fabricantes",
+   "observacao": "Demanda pequena no Brasil; melhor no piloto americano.",
+   "criterio_principal": "Capacidade e potência de pico"
+  },
+  {
+   "id": "casa-inteligente",
+   "nome": "Casa inteligente",
+   "notas": [
+    4,
+    5,
+    5,
+    4,
+    4,
+    4,
+    6,
+    7
+   ],
+   "fonte_dados": "Fabricantes",
+   "observacao": "Compatibilidade entre ecossistemas pode virar ferramenta útil depois.",
+   "criterio_principal": "Compatibilidade entre aparelhos"
+  },
+  {
+   "id": "fones-de-ouvido",
+   "nome": "Fones de ouvido",
+   "notas": [
+    7,
+    8,
+    7,
+    7,
+    7,
+    7,
+    8,
+    8
+   ],
+   "fonte_dados": "Fichas oficiais dos fabricantes via Open Icecat (mercado Brasil)",
+   "observacao": "Categoria fora do Inmetro: ficha do fabricante; publica só depois de passar no critério de qualidade.",
+   "criterio_principal": "Formato"
+  },
+  {
+   "id": "cafeteiras",
+   "nome": "Cafeteiras",
+   "notas": [
+    7,
+    8,
+    7,
+    7,
+    7,
+    7,
+    8,
+    8
+   ],
+   "fonte_dados": "Fichas oficiais dos fabricantes via Open Icecat (mercado Brasil)",
+   "observacao": "Categoria fora do Inmetro: ficha do fabricante; publica só depois de passar no critério de qualidade.",
+   "criterio_principal": "Tipo de máquina"
+  }
+ ]
+}

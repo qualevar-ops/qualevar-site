@@ -1,0 +1,42 @@
+{
+ "linha": 3,
+ "slug": "reel-3-erros-tv",
+ "data": "2026-12-12",
+ "hora": "19:00",
+ "serie": "Não compre antes de saber disso",
+ "fixar": false,
+ "titulo": "3 erros ao comprar TV",
+ "base": "instagram/reels/reel-3-erros-tv",
+ "arquivos": [
+  "reel.mp4",
+  "capa.jpg"
+ ],
+ "pin": null,
+ "capa": "capa.jpg",
+ "legendas": {
+  "instagram": "3 erros ao escolher TV. Qual você já cometeu? 😬\n\n🔗 Link na bio\n\n#qualevar #dicasdecompra #comprainteligente #comparativo #tecnologia #casa",
+  "facebook": "3 erros ao escolher TV. Qual você já cometeu? 😬\n\n👉 https://qualevar.com.br/?utm_source=facebook&utm_medium=social&utm_campaign=reel-3-erros-tv",
+  "pinterest": {
+   "titulo": "3 erros ao comprar TV",
+   "descricao": "3 erros ao escolher TV. Qual você já cometeu? 😬",
+   "link": "https://qualevar.com.br/?utm_source=pinterest&utm_medium=social&utm_campaign=reel-3-erros-tv"
+  },
+  "youtube": {
+   "titulo": "3 erros ao comprar TV #shorts",
+   "descricao": "3 erros ao escolher TV. Qual você já cometeu? 😬\n\nCompare no Qual Levar: https://qualevar.com.br/?utm_source=youtube&utm_medium=social&utm_campaign=reel-3-erros-tv\n\n#qualevar #dicasdecompra #comprainteligente #comparativo #tecnologia #casa"
+  }
+ },
+ "status": {
+  "instagram": "publicado",
+  "facebook": "aguardando_credencial",
+  "youtube": "aguardando_credencial"
+ },
+ "publicacoes": {
+  "instagram": {
+   "id": "18081058580753336",
+   "link": "https://www.instagram.com/reel/Dg3ZiUQOZx0/",
+   "story": null,
+   "em": "2026-12-12T22:41:17.633Z"
+  }
+ }
+}

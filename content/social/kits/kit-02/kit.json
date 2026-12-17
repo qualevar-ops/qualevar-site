@@ -1,0 +1,171 @@
+{
+ "id": "kit-02",
+ "reprovado": false,
+ "calendario": true,
+ "recebido_em": "2026-12-14T18:55:37.331Z",
+ "aprovacao": {
+  "aprovado_em": "2026-12-15",
+  "inicio": "2026-12-16"
+ },
+ "prioridade": null,
+ "pecas": [
+  {
+   "n": 1,
+   "dia_relativo": 1,
+   "formato": "feed",
+   "arquivos": [
+    "feed/03_comparativo_tv.png"
+   ],
+   "legenda": "Mesmo tamanho. Preços diferentes. Por quê? 📺\n\nDuas TVs do mesmo tamanho podem custar muito diferente, e quase nunca é por causa da tela em si. A diferença costuma estar em quatro pontos:\n\n• Brilho e contraste: HDR de verdade precisa de brilho alto.\n• Tecnologia do painel: LED comum, QLED, Mini LED ou OLED.\n• Taxa de atualização: 60 Hz ou 120 Hz, que pesa em jogos e esportes.\n• Som e processamento de imagem.\n\nAntes de pagar mais, veja se você vai usar o que está pagando. Salve para lembrar na hora da compra.\n\n🔗 Compare no Qual Levar: link na bio.\nImagem conceitual: não representa um modelo específico.",
+   "hashtags": "#qualevar #smarttv #tv4k #dicasdecompra #comparativo",
+   "envio_videos": {},
+   "arquivos_envio": [
+    "feed/03_comparativo_tv.envio.1080.jpg"
+   ],
+   "validacao": {
+    "erros": [],
+    "avisos": [
+     "feed/03_comparativo_tv.png: PNG 1122×1402; versão de envio em JPEG 1080×1350 (mesma arte, só redimensionada)"
+    ]
+   },
+   "status": "publicado",
+   "data": "2026-12-16",
+   "hora": "19:00",
+   "ig": {
+    "id": "18097869929191331",
+    "permalink": "https://www.instagram.com/p/DhBqq9BkbRt/",
+    "publicado_em": "2026-12-16T22:22:59+0000"
+   },
+   "metricas": {},
+   "tentativas": 1
+  },
+  {
+   "n": 2,
+   "dia_relativo": 2,
+   "formato": "feed",
+   "arquivos": [
+    "feed/01_ar_condicionado.png"
+   ],
+   "legenda": "Mais BTUs não é sinônimo de mais conforto. ❄️\n\nUm ar-condicionado grande demais para o cômodo gela rápido, desliga, volta a ligar e tira menos umidade do ar, principalmente nos modelos convencionais. Resultado: ambiente abafado e gasto que não precisava.\n\nA capacidade certa depende de:\n• tamanho do cômodo\n• sol que bate durante o dia\n• quantas pessoas ficam ali\n• aparelhos que esquentam o ambiente\n\nO assistente do Qual Levar faz essa conta com você em poucos passos.\n\n🔗 Compare no Qual Levar: link na bio.\nImagem conceitual: não representa um modelo específico.",
+   "hashtags": "#qualevar #arcondicionado #btus #dicasdecompra #casa",
+   "envio_videos": {},
+   "arquivos_envio": [
+    "feed/01_ar_condicionado.envio.1080.jpg"
+   ],
+   "validacao": {
+    "erros": [],
+    "avisos": [
+     "feed/01_ar_condicionado.png: PNG 1122×1402; versão de envio em JPEG 1080×1350 (mesma arte, só redimensionada)"
+    ]
+   },
+   "status": "publicado",
+   "data": "2026-12-17",
+   "hora": "12:00",
+   "ig": {
+    "id": "18121504055008899",
+    "permalink": "https://www.instagram.com/p/DhDhz-Dn4W3/",
+    "publicado_em": "2026-12-17T15:43:58+0000"
+   },
+   "metricas": {},
+   "tentativas": 1
+  },
+  {
+   "n": 3,
+   "dia_relativo": 3,
+   "formato": "feed",
+   "arquivos": [
+    "feed/06_tv_sala.png"
+   ],
+   "legenda": "Qual TV cabe na sua sala? 🛋️\n\nO tamanho ideal não depende só da parede. Depende principalmente da distância entre o sofá e a tela, além da largura do móvel onde ela vai ficar.\n\nAntes de escolher:\n1. Meça a distância do sofá até a parede.\n2. Meça a largura do rack ou painel.\n3. Pense no uso: filmes, esportes, jogos ou TV aberta.\n\nNo Qual Levar, o assistente de TVs usa essas medidas para indicar o tamanho certo para o seu espaço. Mande para quem está montando a sala.\n\n🔗 Compare no Qual Levar: link na bio.\nImagem conceitual: não representa um modelo específico.",
+   "hashtags": "#qualevar #smarttv #decoracao #dicasdecompra #saladeestar",
+   "envio_videos": {},
+   "arquivos_envio": [
+    "feed/06_tv_sala.envio.1080.jpg"
+   ],
+   "validacao": {
+    "erros": [],
+    "avisos": [
+     "feed/06_tv_sala.png: PNG 1122×1402; versão de envio em JPEG 1080×1350 (mesma arte, só redimensionada)"
+    ]
+   },
+   "status": "agendado",
+   "data": "2026-12-18",
+   "hora": "19:00"
+  },
+  {
+   "n": 4,
+   "dia_relativo": 4,
+   "formato": "feed",
+   "arquivos": [
+    "feed/05_geladeira.png"
+   ],
+   "legenda": "Você realmente precisa de uma geladeira maior? 🥦\n\nMais litros nem sempre significam mais praticidade. Uma geladeira maior que o necessário ocupa espaço, custa mais e gasta mais energia.\n\nO tamanho certo depende de:\n• quantas pessoas moram na casa\n• de quanto em quanto tempo você faz compras\n• quanto você usa o freezer\n\nResponda essas perguntas no assistente de geladeiras do Qual Levar e veja a capacidade indicada para a sua rotina.\n\n🔗 Compare no Qual Levar: link na bio.\nImagem conceitual: não representa um modelo específico.",
+   "hashtags": "#qualevar #geladeira #cozinha #dicasdecompra #casa",
+   "envio_videos": {},
+   "arquivos_envio": [
+    "feed/05_geladeira.envio.1080.jpg"
+   ],
+   "validacao": {
+    "erros": [],
+    "avisos": [
+     "feed/05_geladeira.png: PNG 1122×1402; versão de envio em JPEG 1080×1350 (mesma arte, só redimensionada)"
+    ]
+   },
+   "status": "agendado",
+   "data": "2026-12-19",
+   "hora": "12:00"
+  },
+  {
+   "n": 5,
+   "dia_relativo": 5,
+   "formato": "feed",
+   "arquivos": [
+    "feed/04_pixels.png"
+   ],
+   "legenda": "A imagem que você vê começa nos pixels. ✨\n\nUma TV 4K tem cerca de 8,3 milhões de pixels, quatro vezes mais que uma Full HD. Mas resolução, sozinha, não garante imagem bonita: brilho, contraste e processamento contam tanto quanto.\n\nE tem um detalhe: em telas menores ou vistas de longe, a diferença entre 4K e Full HD fica difícil de perceber. Por isso vale escolher pelo conjunto, não por um número só.\n\n🔗 Compare no Qual Levar: link na bio.\nImagem conceitual: não representa um modelo específico.",
+   "hashtags": "#qualevar #tv4k #smarttv #tecnologia #dicasdecompra",
+   "envio_videos": {},
+   "arquivos_envio": [
+    "feed/04_pixels.envio.1080.jpg"
+   ],
+   "validacao": {
+    "erros": [],
+    "avisos": [
+     "feed/04_pixels.png: PNG 1122×1402; versão de envio em JPEG 1080×1350 (mesma arte, só redimensionada)"
+    ]
+   },
+   "status": "agendado",
+   "data": "2026-12-20",
+   "hora": "19:00"
+  },
+  {
+   "n": 6,
+   "dia_relativo": 6,
+   "formato": "feed",
+   "arquivos": [
+    "feed/02_lavadora.png"
+   ],
+   "legenda": "Nem toda máquina lava do mesmo jeito. 🧺\n\nA capacidade em quilos é só o começo. Na hora de comparar, olhe também:\n\n• Tipo de lavagem: abertura frontal ou superior, com agitador ou sem.\n• Consumo de água e energia: confira a etiqueta do Inmetro.\n• Cuidado com os tecidos: programas para roupas delicadas e peças grandes, como edredom.\n\nO assistente de lavadoras do Qual Levar cruza a sua rotina com as fichas técnicas e mostra o que faz sentido para você.\n\n🔗 Compare no Qual Levar: link na bio.\nImagem conceitual: não representa um modelo específico.",
+   "hashtags": "#qualevar #lavadora #lavanderia #dicasdecompra #casa",
+   "envio_videos": {},
+   "arquivos_envio": [
+    "feed/02_lavadora.envio.1080.jpg"
+   ],
+   "validacao": {
+    "erros": [],
+    "avisos": [
+     "feed/02_lavadora.png: PNG 1122×1402; versão de envio em JPEG 1080×1350 (mesma arte, só redimensionada)"
+    ]
+   },
+   "status": "agendado",
+   "data": "2026-12-21",
+   "hora": "12:00"
+  }
+ ],
+ "resumo": {
+  "pecas": 6,
+  "erros": 0,
+  "avisos": 6,
+  "dias_repetidos": []
+ }
+}

@@ -1,0 +1,195 @@
+{
+  "id": "micro-ondas",
+  "nome": "Micro-ondas",
+  "nome_singular": "micro-ondas",
+  "descricao": "Fornos de micro-ondas por capacidade, com a eficiência energética medida pelo Inmetro.",
+  "atributos": [
+    {
+      "id": "marca",
+      "label": "Marca",
+      "tipo": "texto",
+      "obrigatorio": true,
+      "origem": "registro"
+    },
+    {
+      "id": "modelo_ui",
+      "label": "Modelo",
+      "tipo": "texto",
+      "obrigatorio": true,
+      "origem": "registro"
+    },
+    {
+      "id": "volume_l",
+      "label": "Capacidade",
+      "tipo": "numero",
+      "unidade": "litros",
+      "obrigatorio": true,
+      "min": 10,
+      "max": 70,
+      "origem": "oficial"
+    },
+    {
+      "id": "potencia_w",
+      "label": "Potência",
+      "tipo": "numero",
+      "unidade": "W",
+      "obrigatorio_para_recomendar": true,
+      "min": 500,
+      "max": 3500,
+      "origem": "oficial"
+    },
+    {
+      "id": "eficiencia_pct",
+      "label": "Eficiência energética (Inmetro)",
+      "tipo": "numero",
+      "unidade": "%",
+      "obrigatorio": true,
+      "min": 30,
+      "max": 90,
+      "melhor": "maior",
+      "origem": "oficial"
+    },
+    {
+      "id": "standby_kwh_dia",
+      "label": "Consumo em espera",
+      "tipo": "numero",
+      "unidade": "kWh/dia",
+      "origem": "oficial"
+    },
+    {
+      "id": "tensao",
+      "label": "Tensão",
+      "tipo": "enum",
+      "opcoes": [
+        "127",
+        "220",
+        "Bivolt"
+      ],
+      "obrigatorio_para_recomendar": true,
+      "origem": "registro"
+    },
+    {
+      "id": "classe",
+      "label": "Classe Inmetro",
+      "tipo": "texto",
+      "origem": "oficial"
+    }
+  ],
+  "validacoes": [],
+  "variantes": {
+    "chave": [
+      "marca",
+      "volume_l",
+      "potencia_w",
+      "eficiencia_pct",
+      "tensao"
+    ],
+    "exige_campos": [
+      "tensao"
+    ],
+    "prefixo_modelo_min": 5
+  },
+  "perfil": {
+    "icone": "micro",
+    "titulo": "Micro-ondas {marca} {volume_l} L",
+    "grupo": {
+      "campos": [],
+      "faixa": {
+        "campo": "volume_l",
+        "limites": [
+          20,
+          26,
+          32
+        ],
+        "rotulos": [
+          "até 20 L",
+          "21 a 26 L",
+          "27 a 32 L",
+          "acima de 32 L"
+        ]
+      }
+    },
+    "metrica": {
+      "campo": "eficiencia_pct",
+      "ordem": "desc",
+      "rotulo": "Eficiência",
+      "unidade": "%",
+      "explicacao": "quanto da energia consumida vira aquecimento do alimento, medido pelo Inmetro"
+    },
+    "desempate": [
+      [
+        "standby_kwh_dia",
+        "asc"
+      ]
+    ],
+    "consumo_kwh_ano": null,
+    "resumo": [
+      "volume_l",
+      "potencia_w",
+      "tensao"
+    ],
+    "perguntas": [
+      {
+        "id": "vol",
+        "label": "Que capacidade?",
+        "campo": "volume_l",
+        "faixas": [
+          [
+            0,
+            20,
+            "até 20 L"
+          ],
+          [
+            20,
+            26,
+            "21 a 26 L"
+          ],
+          [
+            26,
+            32,
+            "27 a 32 L"
+          ],
+          [
+            32,
+            99,
+            "acima de 32 L"
+          ]
+        ]
+      },
+      {
+        "id": "tensao",
+        "label": "Tensão da tomada",
+        "campo": "tensao",
+        "opcoes": [
+          "127",
+          "220",
+          "Bivolt"
+        ]
+      }
+    ],
+    "termo_loja": "micro-ondas {marca} {volume_l} litros {modelo}"
+  },
+  "fontes": [
+    {
+      "id": "",
+      "nome": "Inmetro PBE",
+      "url": "",
+      "versao": "",
+      "data_referencia": "",
+      "coletado_em": "",
+      "metodo": "a definir"
+    }
+  ],
+  "afiliados": [
+    "amazon",
+    "mercadolivre",
+    "magalu"
+  ],
+  "quality_gate": {
+    "min_produtos_recomendaveis": 40,
+    "min_marcas": 8,
+    "exige_verificacao_deterministica": true,
+    "max_idade_fonte_dias": 120,
+    "max_inconsistencias_pct": 12
+  }
+}

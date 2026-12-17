@@ -1,0 +1,63 @@
+{
+ "em": "2026-12-07T13:21:00.907Z",
+ "dados": "https://qualevar.com.br/assets/dados",
+ "amostra": false,
+ "pecas": [
+  {
+   "slug": "5-erros-ao-comprar-tv",
+   "data": "2026-12-07",
+   "status": "gerada",
+   "arquivos": 11,
+   "video": true
+  },
+  {
+   "slug": "tvs-55-por-perfil",
+   "data": "2026-12-08",
+   "status": "gerada",
+   "arquivos": 8,
+   "video": false
+  },
+  {
+   "slug": "oled-ou-mini-led",
+   "data": "2026-12-09",
+   "status": "gerada",
+   "arquivos": 8,
+   "video": true
+  },
+  {
+   "slug": "geladeira-para-familia-de-4",
+   "data": "2026-12-10",
+   "status": "gerada",
+   "arquivos": 8,
+   "video": false
+  },
+  {
+   "slug": "samsung-ou-lg-tv",
+   "data": "2026-12-11",
+   "status": "gerada",
+   "arquivos": 8,
+   "video": true
+  },
+  {
+   "slug": "ar-para-quarto",
+   "data": "2026-12-12",
+   "status": "gerada",
+   "arquivos": 7,
+   "video": false
+  },
+  {
+   "slug": "como-escolher-tv-em-3-passos",
+   "data": "2026-12-13",
+   "status": "gerada",
+   "arquivos": 9,
+   "video": true
+  },
+  {
+   "slug": "tv-120hz-vale-a-pena",
+   "data": "2026-12-14",
+   "status": "gerada",
+   "arquivos": 7,
+   "video": false
+  }
+ ]
+}

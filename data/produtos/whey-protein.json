@@ -1,0 +1,261 @@
+{
+"categoria": "whey-protein",
+"descricao": "Produtos vistos nos catálogos das lojas parceiras.",
+"produtos": [
+{
+"marca": "Soldiers Nutrition",
+"modelo_ui": "11676",
+"nome_loja": "Kit Whey Protein Concentrado - 2kg - BAUNILHA",
+"ean": "7899021139690",
+"imagem": "https://cdn.shopify.com/s/files/1/0787/8397/1577/files/Kit_2_Whey_Protein_Concentrado_1kg_-_Baunilha.png?v=1795822168",
+"lojas": [
+"Soldiers Nutrition"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Soldiers Nutrition",
+"modelo_ui": "11653",
+"nome_loja": "Kit Whey Protein Concentrado - 2kg - CHOCOLATE BELGA",
+"ean": "7899021139478",
+"imagem": "https://cdn.shopify.com/s/files/1/0787/8397/1577/files/KitWheyProteinConcentrado-2kg_c2a8cee5-db5e-4f05-9846-3ade2d432de7.png?v=1786716284",
+"lojas": [
+"Soldiers Nutrition"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Soldiers Nutrition",
+"modelo_ui": "11645",
+"nome_loja": "Kit Whey Protein Concentrado - 2kg - MOCACCINO",
+"ean": "7899021139461",
+"imagem": "https://cdn.shopify.com/s/files/1/0787/8397/1577/files/Kit_2_Whey_Protein_Concentrado_1kg_-_Mocaccino_e358658e-a5c7-48ef-beaa-871a63f42147.png?v=1795822206",
+"lojas": [
+"Soldiers Nutrition"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Soldiers Nutrition",
+"modelo_ui": "11624",
+"nome_loja": "Kit Whey Protein Concentrado - 2kg - MORANGO",
+"ean": "7899021139447",
+"imagem": "https://cdn.shopify.com/s/files/1/0787/8397/1577/files/Kit_2_Whey_Protein_Concentrado_1kg_-_Morango_31127cbd-fec1-47a4-aa28-cba1e0e3248a.png?v=1795822228",
+"lojas": [
+"Soldiers Nutrition"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Soldiers Nutrition",
+"modelo_ui": "11639",
+"nome_loja": "Kit Whey Protein Concentrado - 2kg - NATURAL",
+"ean": "7899021139454",
+"imagem": "https://cdn.shopify.com/s/files/1/0787/8397/1577/files/Kit_2_Whey_Protein_Concentrado_1kg_-_Natural_b7355b3d-a2af-41e1-8567-9fb75737fa50.png?v=1795822250",
+"lojas": [
+"Soldiers Nutrition"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Soldiers Nutrition",
+"modelo_ui": "116568",
+"nome_loja": "Kit Whey Protein Concentrado - 2kg - BEIJINHO",
+"ean": "7899021139485",
+"imagem": "https://cdn.shopify.com/s/files/1/0787/8397/1577/files/Kit_2_Whey_Protein_Concentrado_1kg_-_Beijinho_3e5f334f-388b-44c4-b3e9-cdeba0458006.png?v=1795822287",
+"lojas": [
+"Soldiers Nutrition"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Soldiers Nutrition",
+"modelo_ui": "116569",
+"nome_loja": "Kit Whey Protein Concentrado - 2kg - Cookies",
+"ean": "7899021139492",
+"imagem": "https://cdn.shopify.com/s/files/1/0787/8397/1577/files/Kit_2_Whey_Protein_Concentrado_1kg_-_Cookies_and_Cream_fd535144-06b9-4fdd-a88c-3cca2657a9c3.png?v=1795822312",
+"lojas": [
+"Soldiers Nutrition"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Soldiers Nutrition",
+"modelo_ui": "U1BJ",
+"nome_loja": "Whey Protein Sachê - 30g - Beijinho",
+"ean": "7893906367161",
+"imagem": "https://cdn.shopify.com/s/files/1/0787/8397/1577/files/3987c7a4-c07e-47da-96bd-438a8c892fd3-e3q9bjgv5d.webp?v=1771352536",
+"lojas": [
+"Soldiers Nutrition"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Soldiers Nutrition",
+"modelo_ui": "U1CB",
+"nome_loja": "Whey Protein Sachê - 30g - Chocolate Belga",
+"ean": "7894185886213",
+"imagem": "https://cdn.shopify.com/s/files/1/0787/8397/1577/files/4e8c4849-65c9-4053-abb4-1e81e568114f-jeectj4tj1.webp?v=1771352536",
+"lojas": [
+"Soldiers Nutrition"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Soldiers Nutrition",
+"modelo_ui": "U1CK",
+"nome_loja": "Whey Protein Sachê - 30g - Cookies",
+"ean": "7899482082115",
+"imagem": "https://cdn.shopify.com/s/files/1/0787/8397/1577/files/6e4b2a1f-7b8c-4a69-99df-824b706e8fda-kn3o1yvf08.webp?v=1771352531",
+"lojas": [
+"Soldiers Nutrition"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Soldiers Nutrition",
+"modelo_ui": "15081510",
+"nome_loja": "Whey Core 70% de Proteína Concentrada - 900g - Baunilha",
+"ean": "",
+"imagem": "https://cdn.shopify.com/s/files/1/0787/8397/1577/files/CopiadeCopiadeSemnome.png?v=1787323976",
+"lojas": [
+"Soldiers Nutrition"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Soldiers Nutrition",
+"modelo_ui": "15081511",
+"nome_loja": "Whey Core 70% de Proteína Concentrada - 900g - Morango",
+"ean": "",
+"imagem": "https://cdn.shopify.com/s/files/1/0787/8397/1577/files/Whey_Core_Morango_01_1.png?v=1783004209",
+"lojas": [
+"Soldiers Nutrition"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Soldiers Nutrition",
+"modelo_ui": "157301",
+"nome_loja": "Whey Core 900g + Coqueteleira Furia F.C 600ml - Baunilha",
+"ean": "7892393037939",
+"imagem": "https://cdn.shopify.com/s/files/1/0787/8397/1577/files/KitCoqueteleiraFuriaeWhey01_ff266495-b6fd-445f-8d22-14a670cefd02.png?v=1794341119",
+"lojas": [
+"Soldiers Nutrition"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Soldiers Nutrition",
+"modelo_ui": "157303",
+"nome_loja": "Whey Core 900g + Coqueteleira Furia F.C 600ml - Morango",
+"ean": "7895932518883",
+"imagem": "https://cdn.shopify.com/s/files/1/0787/8397/1577/files/KitCoqueteleiraFuriaeWheymorango13_1.png?v=1794341119",
+"lojas": [
+"Soldiers Nutrition"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Soldiers Nutrition",
+"modelo_ui": "1508151015081511",
+"nome_loja": "Kit 2 Whey Core 70% de Proteína Concentrada 900g - Baunilha + Morango",
+"ean": "7898471061681",
+"imagem": "https://cdn.shopify.com/s/files/1/0787/8397/1577/files/01_Produto_4e392c4a-179b-4814-8b67-7ccbe6dbe819.png?v=1796151433",
+"lojas": [
+"Soldiers Nutrition"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+}
+]
+}

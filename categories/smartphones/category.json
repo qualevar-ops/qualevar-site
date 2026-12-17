@@ -1,0 +1,184 @@
+{
+  "id": "smartphones",
+  "nome": "Celulares",
+  "nome_singular": "celular",
+  "descricao": "Celulares à venda no Brasil, com as características da ficha oficial do fabricante.",
+  "atributos": [
+    {
+      "id": "marca",
+      "label": "Marca",
+      "tipo": "texto",
+      "obrigatorio": true,
+      "origem": "fabricante"
+    },
+    {
+      "id": "modelo_ui",
+      "label": "Modelo",
+      "tipo": "texto",
+      "obrigatorio": true,
+      "origem": "fabricante"
+    },
+    {
+      "id": "tela_pol",
+      "label": "Tela",
+      "tipo": "numero",
+      "unidade": "polegadas",
+      "origem": "fabricante"
+    },
+    {
+      "id": "armazenamento_gb",
+      "label": "Armazenamento",
+      "tipo": "numero",
+      "unidade": "GB",
+      "obrigatorio_para_recomendar": true,
+      "origem": "fabricante"
+    },
+    {
+      "id": "ram_gb",
+      "label": "Memória RAM",
+      "tipo": "numero",
+      "unidade": "GB",
+      "obrigatorio_para_recomendar": true,
+      "origem": "fabricante"
+    },
+    {
+      "id": "bateria_mah",
+      "label": "Bateria",
+      "tipo": "numero",
+      "unidade": "mAh",
+      "obrigatorio_para_recomendar": true,
+      "origem": "fabricante"
+    },
+    {
+      "id": "camera_mp",
+      "label": "Câmera principal",
+      "tipo": "numero",
+      "unidade": "MP",
+      "origem": "fabricante"
+    },
+    {
+      "id": "taxa_hz",
+      "label": "Taxa de atualização",
+      "tipo": "numero",
+      "unidade": "Hz",
+      "origem": "fabricante"
+    },
+    {
+      "id": "rede_5g",
+      "label": "5G",
+      "tipo": "texto",
+      "origem": "fabricante"
+    },
+    {
+      "id": "nfc",
+      "label": "NFC (pagamento por aproximação)",
+      "tipo": "texto",
+      "origem": "fabricante"
+    },
+    {
+      "id": "tela_tipo",
+      "label": "Tipo de tela",
+      "tipo": "texto",
+      "origem": "fabricante"
+    },
+    {
+      "id": "sistema",
+      "label": "Sistema",
+      "tipo": "texto",
+      "origem": "fabricante"
+    },
+    {
+      "id": "processador",
+      "label": "Processador",
+      "tipo": "texto",
+      "origem": "fabricante"
+    },
+    {
+      "id": "zoom_optico",
+      "label": "Zoom óptico",
+      "tipo": "numero",
+      "unidade": "x",
+      "origem": "fabricante"
+    },
+    {
+      "id": "ip",
+      "label": "Proteção contra água",
+      "tipo": "texto",
+      "origem": "fabricante"
+    },
+    {
+      "id": "carga_sem_fio",
+      "label": "Carregamento sem fio",
+      "tipo": "texto",
+      "origem": "fabricante"
+    }
+  ],
+  "validacoes": [],
+  "variantes": {
+    "chave": [
+      "marca",
+      "modelo_ui"
+    ],
+    "exige_campos": [],
+    "prefixo_modelo_min": 99
+  },
+  "perfil": {
+    "icone": "celular",
+    "titulo": "{marca} {nome_fabricante}",
+    "grupo": {
+      "campos": [],
+      "faixa": {
+        "campo": "armazenamento_gb",
+        "limites": [
+          64,
+          128,
+          256
+        ],
+        "rotulos": [
+          "até 64 GB",
+          "128 GB",
+          "256 GB",
+          "512 GB ou mais"
+        ]
+      }
+    },
+    "metrica": {
+      "campo": "adequacao",
+      "ordem": "desc",
+      "rotulo": "Indicação",
+      "unidade": "",
+      "explicacao": "adequação ao uso do dia a dia"
+    },
+    "desempate": [],
+    "consumo_kwh_ano": null,
+    "resumo": [
+      "armazenamento_gb"
+    ],
+    "perguntas": [],
+    "termo_loja": "celular {marca} {modelo}"
+  },
+  "fontes": [
+    {
+      "id": "open-icecat",
+      "nome": "Fichas oficiais dos fabricantes (Open Icecat), modelos com mercado Brasil",
+      "url": "https://icecat.biz",
+      "versao": "",
+      "data_referencia": "",
+      "coletado_em": "",
+      "metodo": "extração determinística da ficha técnica fornecida pelo fabricante ao Open Icecat (scripts/icecat.py)"
+    }
+  ],
+  "afiliados": [
+    "amazon",
+    "mercadolivre",
+    "magalu"
+  ],
+  "quality_gate": {
+    "min_produtos_recomendaveis": 40,
+    "min_marcas": 8,
+    "exige_verificacao_deterministica": true,
+    "max_idade_fonte_dias": 120,
+    "max_inconsistencias_pct": 5,
+    "min_completude_pct": 60
+  }
+}

@@ -1,0 +1,28 @@
+{
+ "id": "reel-oled-miniled",
+ "gancho": "OLED ou Mini LED?",
+ "duracao_s": 18.1,
+ "narrado": true,
+ "cenas": [
+  {
+   "foto": "sala-tv-minimal",
+   "texto": "OLED ou Mini LED?",
+   "fala": "O L E D ou Mini LED? Depende da sua sala."
+  },
+  {
+   "foto": "sala-tv-minimal",
+   "texto": "Sala escura: *OLED*",
+   "fala": "Sala escura e filmes à noite: O L E D. Cada ponto apaga sozinho."
+  },
+  {
+   "foto": "sala-tv-clara",
+   "texto": "Sala clara: *Mini LED*",
+   "fala": "Sala clara e esporte de dia: Mini LED, que brilha muito mais."
+  },
+  {
+   "foto": "compra-celular",
+   "texto": "Compare no *Qual Levar*",
+   "fala": "Compare os modelos no Qual Levar. Link na bio."
+  }
+ ]
+}

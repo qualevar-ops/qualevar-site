@@ -1,0 +1,17 @@
+{
+ "gerado_em": "2026-12-15T10:24:32.403Z",
+ "slides": {
+  "capa": {
+   "erros": [
+    "contraste 1.0:1: \"Qual Levar\"",
+    "contraste 1.0:1: \"Sua TV está do tamanho certo?\"",
+    "contraste 1.5:1: \"tamanho certo\"",
+    "fora da área segura: \"Na dúvida, compare.\"",
+    "contraste 1.5:1: \"Na dúvida, compare.\""
+   ],
+   "avisos": [],
+   "corrigido": false,
+   "tentativas": 3
+  }
+ }
+}

@@ -1,0 +1,4545 @@
+{
+"categoria": "fones",
+"descricao": "Produtos vistos nos catálogos das lojas parceiras.",
+"produtos": [
+{
+"marca": "Logitech",
+"modelo_ui": "H390",
+"nome_loja": "Headset com fio USB Logitech H390 com Almofadas, Controles de Áudio Integrado e Microfone com Redução de Ruído - 981-000014",
+"ean": "097855046871",
+"imagem": "http://images5.kabum.com.br/produtos/fotos/95485/headset-com-fio-usb-logitech-h390-com-almofadas-controles-de-audio-integrado-e-microfone-com-reducao-de-ruido-981-000014_1781297804_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Havit",
+"modelo_ui": "HVH2002D",
+"nome_loja": "Headset Gamer Havit, Drivers 53mm, Microfone Plugável, 3.5mm, PC, PS4, XBOX ONE, Preto - HV-H2002D",
+"ean": "6939119014223",
+"imagem": "http://images0.kabum.com.br/produtos/fotos/102770/headset-gamer-havit-drivers-53mm-microfone-plugavel-3-5mm-pc-ps4-xbox-one-preto-hv-h2002d_1772477463_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Logitech G",
+"modelo_ui": "981000817",
+"nome_loja": "Headset Gamer Logitech G PRO X 7.1 Dolby Surround - 981-000817",
+"ean": "097855151032",
+"imagem": "http://images7.kabum.com.br/produtos/fotos/102827/headset-gamer-logitech-g-pro-x-7-1-dolby-surround-981-000817_1744814719_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Havit",
+"modelo_ui": "H2232D",
+"nome_loja": "Headset Gamer Havit H2232D RGB, Drivers 50mm, Som Surround, Design Confortável, Preto - H2232D",
+"ean": "6939119019617",
+"imagem": "http://images2.kabum.com.br/produtos/fotos/104952/headset-gamer-havit-h2232d-rgb-drivers-50mm-h2232d-_headset-gamer-havit-h2232d-rgb-drivers-50mm-h2232d-_1570468766_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "HP",
+"modelo_ui": "8AA13AAUUF",
+"nome_loja": "Headset Gamer HP H320, LED, Drivers 50mm - 8AA13AAUUF",
+"ean": "6948391227207",
+"imagem": "http://images1.kabum.com.br/produtos/fotos/109901/headset-gamer-hp-h320-led-drivers-50mm-8aa13aauuf_1773077937_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Corsair",
+"modelo_ui": "CA9011202",
+"nome_loja": "Headset Gamer Corsair Void Elite Wireless, RGB, 7.1 Surround, Drivers 50mm, Branco - CA-9011202-NA",
+"ean": "840006609889",
+"imagem": "http://images4.kabum.com.br/produtos/fotos/109994/headset-gamer-wireless-corsair-void-elite-rgb-7-1-som-surround-drivers-50mm-branco-ca-9011202_1583766390_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Fortrek",
+"modelo_ui": "70556",
+"nome_loja": "Headset Gamer Fortrek Vickers RGB, Drivers 50mm - 70556",
+"ean": "7898554606792",
+"imagem": "http://images6.kabum.com.br/produtos/fotos/112766/headset-gamer-fortrek-vickers-rgb-drivers-50mm-70556_1586969229_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Corsair",
+"modelo_ui": "CA9011201NA",
+"nome_loja": "Headset Gamer Sem Fio Corsair Void Elite Wireless, RGB, Surround 7.1, Drivers 50mm, Carbono - CA-9011201-NA",
+"ean": "840006609841",
+"imagem": "http://images0.kabum.com.br/produtos/fotos/112850/headset-gamer-sem-fio-corsair-void-elite-rgb-som-surround-7-1-drivers-50mm-carbon-ca-9011201-na_1590608780_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Logitech G",
+"modelo_ui": "981000769",
+"nome_loja": "Headset Gamer Logitech G432 7.1 Dolby Surround para PC, PlayStation, Xbox e Nintendo Switch, Preto/Azul - 981-000769",
+"ean": "097855145703",
+"imagem": "http://images0.kabum.com.br/produtos/fotos/114290/headset-gamer-logitech-g432-7-1-som-surround-drivers-50mm-981-000769_1613591421_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Logitech G",
+"modelo_ui": "981000906",
+"nome_loja": "Headset Gamer Sem Fio Logitech G PRO X Wireless LIGHTSPEED 7.1 Dolby Surround, Blue VOICE, Drivers PRO-G 50 mm - 981-000906",
+"ean": "097855157430",
+"imagem": "http://images4.kabum.com.br/produtos/fotos/117314/headset-gamer-sem-fio-logitech-g-pro-x-wireless-7-1-som-surround-drivers-pro-g-de-50mm-981-000906_1612893767_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Razer",
+"modelo_ui": "RZ0403240100",
+"nome_loja": "Headset Gamer Razer BlackShark V2 X, Drivers 50mm, Microfone Cardioide, Surround 7.1, 3.5 mm, Preto - RZ04-03240100",
+"ean": "8886419378402",
+"imagem": "http://images4.kabum.com.br/produtos/fotos/128544/headset-gamer-razer-blackshark-v2-x-multi-platform-drivers-50mm-rz04-03240100-r3u1_1600956255_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Fortrek",
+"modelo_ui": "70554",
+"nome_loja": "Headset Gamer Fortrek Blackfire, RGB, Drives 50mm - 70554",
+"ean": "7898554606778",
+"imagem": "http://images7.kabum.com.br/produtos/fotos/128627/headset-gamer-fortrek-blackfire-rgb-drives-50mm-70554_1601065461_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Fortrek",
+"modelo_ui": "70555",
+"nome_loja": "Headset Gamer Fortrek Crusader, RGB, Drives 50mm - 70555",
+"ean": "7898554606785",
+"imagem": "http://images8.kabum.com.br/produtos/fotos/128628/headset-gamer-fortrek-crusader-rgb-drives-50mm-70555_1601066981_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Fortrek",
+"modelo_ui": "70530",
+"nome_loja": "Headset Gamer Fortrek G Black Hawk, RGB, Drivers 50mm - 70530",
+"ean": "7898554606686",
+"imagem": "http://images3.kabum.com.br/produtos/fotos/129153/headset-gamer-fortrek-g-black-hawk-rgb-drivers-50mm-70530_1601986071_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Fortrek",
+"modelo_ui": "70531",
+"nome_loja": "Headset Gamer Fortrek G Cruiser, RGB, 7.1, Drivers 50mm - 70531",
+"ean": "7898554606693",
+"imagem": "http://images4.kabum.com.br/produtos/fotos/129154/headset-gamer-fortrek-g-cruiser-rgb-7-1-drivers-50mm-70531_1601986507_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "JBL",
+"modelo_ui": "JBLQUANTUM50BLK",
+"nome_loja": "Fone de Ouvido Gamer Intra-Auricular JBL Quantum 50, PC Mobile e PS5, Preto - JBLQUANTUM50BLK",
+"ean": "6925281974694",
+"imagem": "http://images2.kabum.com.br/produtos/fotos/134672/fone-de-ouvido-gamer-intra-auricular-jbl-quantum-50-preto-jblquantum50blk_1608754445_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "HP",
+"modelo_ui": "7JH34AA",
+"nome_loja": "Headset Gamer HP H400, Conexão P2 e USB, Driver de 50mm, Preto - 7JH34AA",
+"ean": "6948391227139",
+"imagem": "http://images3.kabum.com.br/produtos/fotos/155593/headset-gamer-hp-h400-conexao-p2-e-usb-driver-de-50mm-preto-7jh34aa_1618585936_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Logitech G",
+"modelo_ui": "981000977",
+"nome_loja": "Headset Gamer Logitech G335, 3.5mm para PC/PlayStation/Xbox/Switch/Mobile, Driver 40mm, Arco Ajustável, Preto - 981-000977",
+"ean": "097855165459",
+"imagem": "http://images6.kabum.com.br/produtos/fotos/181876/headset-gamer-logitech-g335-3-5mm-para-pc-playstation-xbox-switch-mobile-driver-40mm-arco-ajustavel-preto-981-000977_1781110720_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Razer",
+"modelo_ui": "RZ0403240600",
+"nome_loja": "Headset Gamer Razer BlackShark V2 X, Drivers 50mm, Isolamento de Ruído, Surround 7.1, 3.5 mm, Verde - RZ04-03240600",
+"ean": "8886419379539",
+"imagem": "http://images0.kabum.com.br/produtos/fotos/183080/headset-gamer-razer-blackshark-v2-x-drivers-50mm-isolamento-de-ruido-surround-7-1-3-5-mm-verde-rz04-03240600-r3u1_1785264100_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Corsair",
+"modelo_ui": "CA9011235NA",
+"nome_loja": "Headset Gamer Sem Fio Corsair HS80 Premium, RGB, Surround, Dolby Atmos, Wireless, Drivers 50mm, Preto - CA-9011235-NA",
+"ean": "840006625957",
+"imagem": "http://images5.kabum.com.br/produtos/fotos/216705/headset-gamer-sem-fio-corsair-hs80-premium-rgb-surround-dolby-atmos-wireless-drivers-50mm-preto-ca-9011235-na_1636559754_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Audio-Technica",
+"modelo_ui": "ATHAVC400",
+"nome_loja": "Fone de Ouvido Audio-Technica SonicPro Over Ear, Drivers 53mm, Preto - ATH-AVC400",
+"ean": "4961310132767",
+"imagem": "http://images7.kabum.com.br/produtos/fotos/222157/headset-audio-technica-sonicpro-over-ear-drivers-53mm-preto-ath-avc400_1630933899_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Redragon",
+"modelo_ui": "S125",
+"nome_loja": "Kit Gamer Redragon RGB, Headset Lamia 2 Surround 7.1 + Teclado Kumara Switch Outemu Blue + Mouse Cobra M711 12400 DPI, Preto - S125",
+"ean": "6950376708021",
+"imagem": "http://images4.kabum.com.br/produtos/fotos/305084/kit-gamer-redragon-rgb-headset-surround-7-1-teclado-compacto-mouse-12400-dpi-preto-s125_1642794695_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Philco",
+"modelo_ui": "56605014",
+"nome_loja": "Fone de Ouvido Bluetooth Philco PFO04BTP, Bateria de Longa Duração, Microfone Integrado, Preto - PFO04BTP",
+"ean": "7891356092558",
+"imagem": "http://images0.kabum.com.br/produtos/fotos/307570/fone-de-ouvido-sem-fio-philco-pfo04btsg-bluetooth-5-0-cancelamento-de-ruido-drivers-40mm-p2-usb-preto-56605014_1643809317_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Philco",
+"modelo_ui": "56605015",
+"nome_loja": "Fone de Ouvido Bluetooth Philco PFO05BTSG, Cancelamento de Ruído ANC, Drivers 40mm, Preto - 56605015",
+"ean": "7891356092565",
+"imagem": "http://images1.kabum.com.br/produtos/fotos/307571/fone-de-ouvido-sem-fio-philco-pfo05btsg-bluetooth-5-0-cancelamento-de-ruido-drivers-40mm-p2-usb-preto-56605015_1643815176_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Redragon",
+"modelo_ui": "S125W",
+"nome_loja": "Kit Gamer Redragon RGB Headset Lamia 2 Surround 7.1 + Teclado Kumara Switch Outemu Blue + Mouse Cobra V2, 12400DPI, Branco - S125W",
+"ean": "6950376708038",
+"imagem": "http://images3.kabum.com.br/produtos/fotos/312233/kit-gamer-redragon-headset-teclado-e-mouse-s125-rgb-drivers-40mm-abnt2-12400-dpi-8-botoes-branco-s125w_1707483496_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Fortrek",
+"modelo_ui": "75252",
+"nome_loja": "Headset Gamer Fortrek G Spinder, P3, Drivers 40mm, Preto e Vermelho - 75252",
+"ean": "7898554607195",
+"imagem": "http://images2.kabum.com.br/produtos/fotos/313342/headset-gamer-fortrek-g-spinder-p3-drivers-40mm-preto-e-vermelho-75252_1646921174_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Corsair",
+"modelo_ui": "CA9011266NA",
+"nome_loja": "Headset Gamer Corsair HS55 USB/P2, Surround 7.1, Drivers 50mm, Branco - CA-9011266-NA",
+"ean": "840006643753",
+"imagem": "http://images9.kabum.com.br/produtos/fotos/355909/headset-gamer-corsair-hs55-usb-p2-surround-7-1-drivers-50mm-branco-ca-9011266-na_1661450772_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Corsair",
+"modelo_ui": "CA9011260NA",
+"nome_loja": "Headset Gamer Corsair HS55 Stereo P2 3.5mm, Drivers 50mm, Carbono - CA-9011260-NA",
+"ean": "840006643630",
+"imagem": "http://images0.kabum.com.br/produtos/fotos/355910/headset-gamer-corsair-hs55-stereo-p2-3-5mm-drivers-50mm-carbono-ca-9011260-na_1661450850_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Corsair",
+"modelo_ui": "CA9011261NA",
+"nome_loja": "Headset Gamer Corsair HS55 Stereo P2 3.5mm, Drivers 50mm, Branco - CA-9011261-NA",
+"ean": "840006643678",
+"imagem": "http://images1.kabum.com.br/produtos/fotos/355911/headset-gamer-corsair-hs55-stereo-p2-3-5mm-drivers-50mm-branco-ca-9011261-na_1661450938_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Corsair",
+"modelo_ui": "CA9011237NA",
+"nome_loja": "Headset Gamer Corsair HS80 Premium, RGB, Surround, Dolby 7.1, Drivers 50mm, Preto - CA-9011237-NA",
+"ean": "840006644491",
+"imagem": "http://images4.kabum.com.br/produtos/fotos/355914/headset-gamer-corsair-hs80-premium-rgb-surround-dolby-7-1-wireless-drivers-50mm-preto-ca-9011237-na_1663964209_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Corsair",
+"modelo_ui": "CA9011238NA",
+"nome_loja": "Headset Gamer Corsair HS80 Premium, RGB, Surround, Dolby 7.1, Drivers 50mm, Branco - CA-9011238-NA",
+"ean": "840006644538",
+"imagem": "http://images5.kabum.com.br/produtos/fotos/355915/headset-gamer-corsair-hs80-premium-rgb-surround-dolby-7-1-wireless-drivers-50mm-branco-ca-9011238-na_1661451409_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Corsair",
+"modelo_ui": "CA9011188NA",
+"nome_loja": "Headset Sem Fio Gamer Corsair Virtuoso XT , RGB, Som Surround 7.1, Driver 50mm, Bluetooth, Cinza Ardósia - CA-9011188-NA",
+"ean": "840006605843",
+"imagem": "http://images7.kabum.com.br/produtos/fotos/355927/headset-sem-fio-gamer-corsair-virtuoso-premium-xt-rgb-som-surround-7-1-driver-50mm-multiplas-plataformas-cinza-ardosia-ca-9011188-na_1661451881_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Logitech G",
+"modelo_ui": "981000971",
+"nome_loja": "Headset Sem Fio Logitech G G535 LightSpeed, Drivers 40mm, USB, Preto - 981-000971",
+"ean": "097855165428",
+"imagem": "http://images1.kabum.com.br/produtos/fotos/364321/headset-sem-fio-logitech-g-g535-lightspeed-drivers-40mm-usb-preto-981-000971_1712063357_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Havit",
+"modelo_ui": "H2030S",
+"nome_loja": "Headset Gamer Havit H2030S Gamenote, Drivers 50mm, Ergonômico, PC PS4 e Xbox, Preto e Vermelho - H2030S",
+"ean": "6939119040321",
+"imagem": "http://images5.kabum.com.br/produtos/fotos/388215/headset-gamer-havit-gamenote-50mm-ps4-xbox-preto-e-vermelho-h2030s_1664821385_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Havit",
+"modelo_ui": "H2008D",
+"nome_loja": "Headset Gamer Havit H2008D Gamenote, Drivers 50mm, Som Hi-Fi, PC PS4 e Xbox, Preto - H2008D",
+"ean": "6939119020835",
+"imagem": "http://images6.kabum.com.br/produtos/fotos/388216/headset-gamer-havit-gamenote-50mm-ps4-xbox-preto-h2008d_1665406057_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Logitech",
+"modelo_ui": "981001214",
+"nome_loja": "Headset Sem Fio Logitech Zone Vibe 100, Drivers 40 mm, USB, Bluetooth, PC, Mobile, Grafite - 981-001214",
+"ean": "097855176509",
+"imagem": "http://images0.kabum.com.br/produtos/fotos/399010/headset-sem-fio-logitech-zone-vibe-100-drivers-40-mm-usb-bluetooth-pc-mobile-grafite-981-001214_1779374038_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Logitech",
+"modelo_ui": "981001218",
+"nome_loja": "Headset Sem Fio Logitech Zone Vibe 100, Drivers 40 mm, USB, Bluetooth, PC, Mobile, Branco - 981-001218",
+"ean": "097855176523",
+"imagem": "http://images1.kabum.com.br/produtos/fotos/399011/headset-sem-fio-logitech-zone-vibe-100-drivers-40-mm-usb-bluetooth-pc-mobile-branco-981-001218_1779375467_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Logitech",
+"modelo_ui": "981001223",
+"nome_loja": "Headset Sem Fio Logitech Zone Vibe 100, Drivers 40 mm, USB, Bluetooth, PC, Mobile, Rosa - 981-001223",
+"ean": "097855176547",
+"imagem": "http://images2.kabum.com.br/produtos/fotos/399012/headset-sem-fio-logitech-zone-vibe-100-drivers-40-mm-usb-bluetooth-pc-mobile-rosa-981-001223_1779381586_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Redragon",
+"modelo_ui": "H399RGB",
+"nome_loja": "Headset Gamer Redragon Nireus, RGB, Som Surround 7.1, Drivers 50mm, USB, Preto - H399-RGB",
+"ean": "6950376709059",
+"imagem": "http://images1.kabum.com.br/produtos/fotos/402591/headset-gamer-redragon-nireus-rgb-som-surround-7-1-drivers-50mm-usb-preto-h399-rgb_1670429064_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Astro Gaming",
+"modelo_ui": "939002056",
+"nome_loja": "Headset Gamer Logitech G Astro A10, Drivers 40mm, P3, PS e PC, Preto - 939-002056",
+"ean": "097855172563",
+"imagem": "http://images0.kabum.com.br/produtos/fotos/404400/headset-gamer-astro-a10-drivers-40mm-p3-ps-e-pc-preto-939-002056_1670867073_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Astro Gaming",
+"modelo_ui": "939002063",
+"nome_loja": "Headset Gamer Astro Gaming A10, Drivers 40mm, P3, PS e PC, Branco - 939-002063",
+"ean": "097855172365",
+"imagem": "http://images1.kabum.com.br/produtos/fotos/404401/headset-gamer-astro-a10-drivers-40mm-p3-ps-e-pc-branco-939-002063_1670871092_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Astro Gaming",
+"modelo_ui": "939002051",
+"nome_loja": "Headset Gamer Astro Gaming A10, Drivers 40mm, P3, Xbox e PC, Branco - 939-002051",
+"ean": "097855172525",
+"imagem": "http://images3.kabum.com.br/produtos/fotos/404403/headset-gamer-astro-a10-drivers-40mm-p3-xbox-e-pc-branco-939-002051_1670874684_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Astro Gaming",
+"modelo_ui": "939002070",
+"nome_loja": "Headset Gamer Astro Gaming A10, Drivers 40mm, P3, PC, Cinza - 939-002070",
+"ean": "097855172617",
+"imagem": "http://images4.kabum.com.br/produtos/fotos/404404/headset-gamer-astro-a10-drivers-40mm-p3-pc-cinza-939-002070_1670875678_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Astro Gaming",
+"modelo_ui": "939002077",
+"nome_loja": "Headset Gamer Astro Gaming A10, Drivers 40mm, P3, PC, Lilás - 939-002077",
+"ean": "097855172570",
+"imagem": "http://images5.kabum.com.br/produtos/fotos/404405/headset-gamer-astro-a10-drivers-40mm-p3-pc-lilas-939-002077_1671039695_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Creative",
+"modelo_ui": "70GH032000000",
+"nome_loja": "Headset Gamer Creative Braze, Drivers 40mm, P2, Preto - 70GH032000000",
+"ean": "5390660188275",
+"imagem": "http://images8.kabum.com.br/produtos/fotos/404808/headset-gamer-creative-braze-drivers-40mm-p2-preto-70gh032000000_1700827240_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Razer",
+"modelo_ui": "RZ0403970500R3U1",
+"nome_loja": "Headset Razer Kaira X For XBOX, Drivers 50mm, P3, PC, Consoles,Mobile, Vermelho - RZ04-03970500-R3U1",
+"ean": "8886419379591",
+"imagem": "http://images6.kabum.com.br/produtos/fotos/405286/headset-razer-kaira-x-for-xbox-drivers-50mm-p3-pc-consoles-mobile-vermelho-rz04-03970500-r3u1_1672143585_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Havit",
+"modelo_ui": "HVH2002P",
+"nome_loja": "Headset Gamer Havit H2002D, Drivers 53mm, P3, XBOX ONE e PS4, Rosa - HV-H2002P",
+"ean": "6950676215465",
+"imagem": "http://images7.kabum.com.br/produtos/fotos/405787/headset-gamer-havit-h2002d-drivers-53mm-p3-xbox-one-e-ps4-rosa-hv-h2002p_1775654577_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Havit",
+"modelo_ui": "HVH2002WP",
+"nome_loja": "Headset Gamer Havit H2002D, Drivers 53mm, P3, XBOX ONE e PS4, Branco e Roxo - HV-H2002WP",
+"ean": "6950676214154",
+"imagem": "http://images8.kabum.com.br/produtos/fotos/405788/headset-gamer-havit-h2002d-drivers-53mm-p3-xbox-one-e-ps4-branco-e-roxo-hv-h2002wp_1773951150_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Havit",
+"modelo_ui": "HVH2002WR",
+"nome_loja": "Headset Gamer Havit H2002D, Drivers 53mm, P3, XBOX ONE e PS4, Branco e Vermelho - HV-H2002WR",
+"ean": "6939119050788",
+"imagem": "http://images9.kabum.com.br/produtos/fotos/405789/headset-gamer-havit-h2002d-drivers-53mm-p3-xbox-one-e-ps4-branco-e-vermelho-hv-h2002d_1671811664_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Redragon",
+"modelo_ui": "S125",
+"nome_loja": "Kit Gamer Redragon RGB, com Headset Lamia 2, Drivers 40mm + Teclado Kumara, Switch Outemu Brown, ABNT2 + Mouse Cobra 12400 DPI, Preto - S125",
+"ean": "6950376716651",
+"imagem": "http://images9.kabum.com.br/produtos/fotos/405989/kit-gamer-redragon-rgb-com-headset-lamia-2-drivers-40mm-teclado-kumara-switch-outemu-brown-abnt2-mouse-cobra-12400-dpi-preto-s125_1685475753_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Redragon",
+"modelo_ui": "S125W",
+"nome_loja": "Kit Gamer Redragon RGB, Headset Lamia 2, Drivers 40mm + Teclado Kumara, Switch Outemu Brown, ABNT2 + Mouse Cobra, 12400 DPI, Branco - S125W",
+"ean": "6950376716668",
+"imagem": "http://images1.kabum.com.br/produtos/fotos/405991/kit-gamer-redragon-rgb-headset-lamia-2-drivers-40mm-teclado-kumara-switch-outemu-brown-abnt2-mouse-cobra-12400-dpi-branco-s125w_1685478861_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Redragon",
+"modelo_ui": "H388",
+"nome_loja": "Headset Gamer Redragon Diomedes, Som Surround 7.1, Drivers 53mm, Preto - H388",
+"ean": "6950376713773",
+"imagem": "http://images7.kabum.com.br/produtos/fotos/416207/headset-gamer-redragon-diomedes-som-surround-7-1-drivers-53mm-usb-c-pc-ps4-xbox-one-preto-h388_1674481561_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Logitech",
+"modelo_ui": "981001280",
+"nome_loja": "Headset Logitech H390, USB, com Almofadas, Controles de Áudio Integrado, Microfone com Redução de Ruído, Rosa - 981-001280",
+"ean": "097855181954",
+"imagem": "http://images8.kabum.com.br/produtos/fotos/431008/headset-logitech-h390-usb-com-almofadas-controles-de-audio-integrado-microfone-com-reducao-de-ruido-rosa-981-001280_1781528533_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "A+plus Tech",
+"modelo_ui": "APHS1995",
+"nome_loja": "Headset Gamer Aplus Tech Ignite, Drivers 40mm, Microfone Removível, P3, Preto - AP-HS-1995",
+"ean": "7898925325185",
+"imagem": "http://images9.kabum.com.br/produtos/fotos/448239/headset-gamer-a-plus-tech-ignite-drivers-40mm-p3-smartphones-consoles-com-entrada-de-mic-no-controle-notebook-e-pc-preto-ap-hs-1995_1681219745_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Hyperx",
+"modelo_ui": "727A9AA",
+"nome_loja": "Headset Gamer HyperX Cloud III, DTS, Drivers 53mm, USB, PC, PS5, PS4, XBOX Series X/S, Xbox One, Nintendo Switch, Mobile, Preto e Vermelho - 727A9AA",
+"ean": "197029008237",
+"imagem": "http://images5.kabum.com.br/produtos/fotos/467535/headset-gamer-hyperx-cloud-iii-dts-drivers-53mm-usb-pc-ps5-ps4-xbox-series-xis-xbox-one-nintendo-switch-mobile-preto-727aa9aa_1692025823_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "JBL",
+"modelo_ui": "JBLQ360XWLBLKGRN",
+"nome_loja": "Headset Gamer Sem Fio JBL Quantum 360X, Drivers 40mm, Preto - 28913694 - JBLQ360XWLBLKGRN",
+"ean": "6925281960789",
+"imagem": "http://images3.kabum.com.br/produtos/fotos/468473/headset-gamer-sem-fio-jbl-quantum-360-drivers-40mm-preto-28913694-jblquantum360xblk_1688497000_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "JBL",
+"modelo_ui": "JBLQ910WLBLK",
+"nome_loja": "Headset Gamer Sem Fio JBL Quantum 910 Wireless RGB, Hi-Res e ANC, PS5 e PC, Preto - JBLQ910WLBLK",
+"ean": "6925281928420",
+"imagem": "http://images4.kabum.com.br/produtos/fotos/468474/headset-jbl-quantum-910-gamer-wireless-rgb-hi-res-ps5-ps4-nintendo-switch-jblq910wlblk_1688495852_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Razer",
+"modelo_ui": "RZ0404510100R3U1",
+"nome_loja": "Headset Gamer Razer Kraken Kitty V2 Pro, Chroma RGB, Som Surround 7.1, Drivers 50mm, USB, PC, Playstation e Nintendo - RZ04-04510100-R3U1",
+"ean": "8887910060063",
+"imagem": "http://images1.kabum.com.br/produtos/fotos/472771/headset-gamer-razer-kraken-kitty-v2-pro-chroma-rgb-som-surround-7-1-drivers-50mm-usb-pc-playstation-e-nintendo-rz04-04510100-r3u1_1700655579_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Razer",
+"modelo_ui": "RZ0404510200R3U1",
+"nome_loja": "Headset Gamer Razer Kraken Kitty V2 Pro Quartz Edition, Chroma RGB, Som Surround 7.1, Drivers 50mm, USB, PC e Console - RZ04-04510200-R3U1",
+"ean": "8887910060087",
+"imagem": "http://images2.kabum.com.br/produtos/fotos/472772/headset-gamer-razer-kraken-kitty-v2-pro-quartz-edition-chroma-rgb-som-surround-7-1-drivers-50mm-usb-pc-e-console-rz04-04510200-r3u1_1700655306_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Razer",
+"modelo_ui": "RZ0403750300",
+"nome_loja": "Headset Gamer Razer KRAKEN V3 X, Chroma RGB, Som Surround 7.1, Drivers 50mm - RZ0403750300",
+"ean": "8886419379997",
+"imagem": "http://images3.kabum.com.br/produtos/fotos/476973/headset-gamer-razer-kraken-v3-x-chroma-rgb-som-surround-7-1-drivers-50mm-rz0403750300_1701180414_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Corsair",
+"modelo_ui": "CA9011236NA",
+"nome_loja": "Headset Gamer Sem Fio Corsair HS80 RGB, Dolby Atmos, Drivers 50mm, Wireless, Branco - CA-9011236-NA",
+"ean": "840006635208",
+"imagem": "http://images2.kabum.com.br/produtos/fotos/477912/headset-gamer-sem-fio-corsair-hs80-rgb-dolby-atmos-drivers-50mm-wireless-branco-ca-9011236-na_1716494624_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "GXTrust",
+"modelo_ui": "24898",
+"nome_loja": "Headset Gamer GXTrust 489 Fayzo, Multiplataforma P3, PC e Consoles, Preto - 24898",
+"ean": "8713439248982",
+"imagem": "http://images8.kabum.com.br/produtos/fotos/478418/headset-gamer-trust-gxt-489-fayzo-drivers-50mm-p2-pc-laptop-console-de-jogos-smartphone-preto-24898_1709641724_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Intelbras",
+"modelo_ui": "WHS60DUOPR",
+"nome_loja": "Headset Intelbras Biauricular USB Preto - WHS 60 DUO PR",
+"ean": "7899298645474",
+"imagem": "http://images9.kabum.com.br/produtos/fotos/481299/headset-intelbras-biauricular-usb-preto-whs-60-duo-pr_1710966288_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Rise Mode",
+"modelo_ui": "RMHSG1FB",
+"nome_loja": "Headset Gamer Rise Mode G1, Drivers 50mm, P3 3.5mm, Preto - RM-HS-G1-FB",
+"ean": "7895282157657",
+"imagem": "http://images2.kabum.com.br/produtos/fotos/483202/headset-gamer-rise-mode-g1-drivers-50mm-p2-preto-rm-hs-g1-fb_1712066527_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Logitech G",
+"modelo_ui": "981001262",
+"nome_loja": "Headset Gamer Sem Fio Logitech G Pro X 2 Lightspeed, Driver 50mm, Bluetooth, USB e 3.5mm, para PC, Playstation e Switch, Preto - 981-001262",
+"ean": "097855183767",
+"imagem": "http://images1.kabum.com.br/produtos/fotos/495541/headset-gamer-sem-fio-logitech-g-pro-x-2-lightspeed-driver-50mm-bluetooth-usb-e-3-5mm-para-pc-playstation-e-switch-preto-981-001262_1779393455_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Logitech G",
+"modelo_ui": "981001268",
+"nome_loja": "Headset Gamer Sem Fio Logitech G Pro X 2 Lightspeed, Driver 50mm, Bluetooth, USB e 3.5mm, para PC, Playstation e Switch, Branco - 981-001268",
+"ean": "097855183798",
+"imagem": "http://images2.kabum.com.br/produtos/fotos/495542/headset-gamer-sem-fio-logitech-g-pro-x-2-lightspeed-driver-50mm-bluetooth-usb-e-3-5mm-para-pc-playstation-e-switch-branco-981-001268_1779394245_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Logitech G",
+"modelo_ui": "981001274",
+"nome_loja": "Headset Gamer Sem Fio Logitech G Pro X 2 Lightspeed, Driver 50mm, Bluetooth, USB e 3.5mm, para PC, Playstation e Switch, Rosa Magenta - 981-001274",
+"ean": "097855183828",
+"imagem": "http://images3.kabum.com.br/produtos/fotos/495543/headset-gamer-sem-fio-logitech-g-pro-x-2-lightspeed-driver-50mm-bluetooth-usb-e-3-5mm-para-pc-playstation-e-switch-rosa-magenta-981-001274_1779394869_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "GXTrust",
+"modelo_ui": "25117",
+"nome_loja": "Kit Gamer GXTrust 790 Headset com Microfone, Mouse LED 6400 DPI, Mousepad Antiderrapante, Preto - 25117",
+"ean": "8713439251173",
+"imagem": "http://images6.kabum.com.br/produtos/fotos/515526/kit-gamer-trust-gxt790-tridox-headset-mouse-com-iluminacao-led-6400-dpi-mouse-pad-preto-25117_1729799061_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "GXTrust",
+"modelo_ui": "24900",
+"nome_loja": "Headset Gamer GXTrust 489W Fayzo, Multiplataforma P3, Setup White, Branco - 25210",
+"ean": "8713439252101",
+"imagem": "http://images2.kabum.com.br/produtos/fotos/516962/headset-gamer-trust-gxt489w-fazyo-drive-50mm-p3-pc-e-console-preto-25210_1709644313_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "GXTrust",
+"modelo_ui": "25302",
+"nome_loja": "Headset Gamer GXTrust 490W Fayzo 7.1 Surround, RGB, Setup White, Branco - 25302",
+"ean": "8713439253023",
+"imagem": "http://images3.kabum.com.br/produtos/fotos/516963/headset-gamer-trust-gxt-490w-fayo-rgb-7-1-drive-50mm-usb-pc-e-console-branco-25302_1709643104_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Havit",
+"modelo_ui": "FUXIH3BLACK",
+"nome_loja": "Headset Gamer Sem Fio Havit Fuxi H3, 7.1 surround, Driver 40mm, Bluetooth e USB, Preto - Fuxi-H3 Black",
+"ean": "6939119046842",
+"imagem": "http://images4.kabum.com.br/produtos/fotos/519934/headset-gamer-sem-fio-havit-fuxi-h3-7-1-surround-driver-40mm-bluetooth-e-usb-preto-fuxi-h3-black_1706888697_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Havit",
+"modelo_ui": "FUXIH3GRAY",
+"nome_loja": "Headset Gamer Sem Fio Havit Fuxi H3 Wireless, Bluetooth e 2.4GHz, Baixa Latência, Cinza - Fuxi-H3 Gray",
+"ean": "6939119064419",
+"imagem": "http://images5.kabum.com.br/produtos/fotos/519935/headset-gamer-sem-fio-havit-fuxi-h3-7-1-surround-driver-40mm-bluetooth-e-usb-cinza-fuxi-h3-gray_1706887737_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Havit",
+"modelo_ui": "FUXIH3BLACKWHITE",
+"nome_loja": "Headset Gamer Sem Fio Havit Fuxi H3 Wireless, Bluetooth e 2.4GHz, Som 7.1, Preto e Branco - Fuxi-H3 Black White",
+"ean": "6939119064402",
+"imagem": "http://images6.kabum.com.br/produtos/fotos/519936/headset-gamer-sem-fio-havit-fuxi-h3-7-1-surround-driver-40mm-bluetooth-e-usb-preto-e-branco-fuxi-h3-black-white_1706889603_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Redragon",
+"modelo_ui": "H720USB",
+"nome_loja": "Headset Gamer Redragon Europe, 7.1, Driver 50mm, USB, Compatível com PC, Preto - H720 USB",
+"ean": "6950376709332",
+"imagem": "http://images9.kabum.com.br/produtos/fotos/528599/headset-gamer-redragon-europe-7-1-driver-500mm-usb-compativel-com-pc-preto-h720-usb_1710879188_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Sony",
+"modelo_ui": "CFIZWE1L",
+"nome_loja": "Fone de Ouvido Sem Fio Gamer Sony Pulse Explore, Bluetooth, Cancelamento de Ruído, PC, PS5 e Dispositivo Móvel Branco - CFI-ZWE1L",
+"ean": "711719568339",
+"imagem": "http://images1.kabum.com.br/produtos/fotos/528781/fone-de-ouvido-sem-fio-gamer-sony-pulse-explore-bluetooth-cancelamento-de-ruido-pc-ps5-e-dispositivo-movel-branco-cfi-zwe1l_1708457452_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Trust",
+"modelo_ui": "25087",
+"nome_loja": "Headset Trust Ayda, Microfone Rebatível, Design Leve, Para PC, Conexão 3.5mm, Preto - 25087",
+"ean": "8713439250879",
+"imagem": "http://images9.kabum.com.br/produtos/fotos/528819/headset-trust-ayda-para-pc-p3-com-microfone-embutido-controle-de-volume-e-mute-preto-25087_1712064507_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Trust",
+"modelo_ui": "25088",
+"nome_loja": "Headset Trust Ayda, Microfone Rebatível, Design Leve, Para PC, Conexão USB, Preto - 25088",
+"ean": "8713439250886",
+"imagem": "http://images0.kabum.com.br/produtos/fotos/528820/headset-trust-ayda-para-pc-usb-com-microfone-embutido-controle-de-volume-e-mute-preto-25088_1718196849_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Trust",
+"modelo_ui": "25089",
+"nome_loja": "Headset Trust Ayda, Microfone com Cancelamento de Ruído, Para PC, Conexão USB, Preto - 25089",
+"ean": "8713439250893",
+"imagem": "http://images1.kabum.com.br/produtos/fotos/528821/headset-trust-ayda-para-pc-usb-com-microfone-embutido-com-cancelamento-de-ruido-controle-de-volume-e-mute-preto-25089_1719520540_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Fifine",
+"modelo_ui": "H6XP",
+"nome_loja": "Headset Gamer Fifine Ampligame H6X, RGB, 7.1 Surround, 50mm, USB, PC, Móvel e Console, Rosa - H6XP",
+"ean": "5410464334231",
+"imagem": "http://images1.kabum.com.br/produtos/fotos/529721/headset-gamer-fifine-ampligame-h6x-rgb-7-1-surround-50mm-usb-pc-movel-e-console-rosa-h6xp_1721141666_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Hyperx",
+"modelo_ui": "727A5AA",
+"nome_loja": "Fone de Ouvido TWS Gamer HyperX Cirro Buds Pro, Cancelamento de Ruído ANC, Bluetooth, Preto - 727A5AA",
+"ean": "197029008190",
+"imagem": "http://images7.kabum.com.br/produtos/fotos/534197/fone-de-ouvido-gamer-sem-fio-hyperx-cirro-buds-pro-bluetooth-com-microfone-recarregavel-usb-c-ipx4-preto-727a5aa_1713960194_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Rise Mode",
+"modelo_ui": "RMHSMW",
+"nome_loja": "Headset Gamer Rise Mode Moom, Rainbow, Driver 50mm, USB e P2, Branco - RM-HS-M-W",
+"ean": "7894967256968",
+"imagem": "http://images5.kabum.com.br/produtos/fotos/534955/headset-gamer-rise-mode-moom-rainbow-driver-50mm-usb-e-p3-branco-rm-hs-m-w_1729111164_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Sony",
+"modelo_ui": "CFIZWH2L",
+"nome_loja": "Headset sem fio Gamer Sony Pulse Elite, Bluetooth, PS5, Branco - CFI-ZWH2L",
+"ean": "711719598268",
+"imagem": "http://images9.kabum.com.br/produtos/fotos/536999/headset-sem-fio-gamer-sony-pulse-elite-bluetooth-ps5-branco-cfi-zdd1ax_1710866295_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Dahua",
+"modelo_ui": "VCSER200",
+"nome_loja": "Headset Dahua, Controles de Áudio Integrado e Microfone, USB, Preto - VCS-ER200",
+"ean": "6923172597441",
+"imagem": "http://images7.kabum.com.br/produtos/fotos/541467/headset-dahua-controles-de-audio-integrado-e-microfone-usb-preto-vcs-er200_1713795025_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Hyperx",
+"modelo_ui": "727A8AA",
+"nome_loja": "Headset Gamer HyperX Cloud III, Driver 53mm, USB, Multi Plataformas, Preto - 727A8AA",
+"ean": "197029008220",
+"imagem": "http://images5.kabum.com.br/produtos/fotos/543665/headset-gamer-hyperx-cloud-iii-driver-53mm-usb-multi-plataformas-preto-727a8aa_1716576162_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Rise Mode",
+"modelo_ui": "RMHSG1SEW",
+"nome_loja": "Headset Gamer Rise Mode G1 Special Edition White, Driver 50mm, Led Rainbow, USB e P3 3.5mm, Branco - RM-HS-G1SE-W",
+"ean": "7891932638958",
+"imagem": "http://images4.kabum.com.br/produtos/fotos/544174/headset-gamer-rise-mode-g1-special-edition-white-driver-50mm-usb-e-3-5-branco-rm-hs-g1se-w_1729601903_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Corsair",
+"modelo_ui": "CA9011281NA",
+"nome_loja": "Headset Gamer Sem Fio Corsair HS55, 7.1 Surround, Driver 50mm, Wireless, Branco - CA-9011281-NA",
+"ean": "0840006657910",
+"imagem": "http://images2.kabum.com.br/produtos/fotos/570322/headset-gamer-sem-fio-corsair-hs55-7-1-surround-driver-50mm-wireless-branco-ca-9011281-na_1718371411_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Astro Gaming",
+"modelo_ui": "939002126",
+"nome_loja": "Headset Gamer Sem Fio Astro Gaming A50 X LIGHTSPEED + Base Station, Bluetooth, HDMI 2.1 Passthru, para Xbox e PS, Preto- 939-002126",
+"ean": "097855190826",
+"imagem": "http://images7.kabum.com.br/produtos/fotos/579717/headset-gamer-sem-fio-astro-gaming-a50-x-lightspeed-base-station-bluetooth-hdmi-2-1-passthru-para-xbox-e-ps-preto-939-002126_1780317325_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Astro Gaming",
+"modelo_ui": "939002132",
+"nome_loja": "Headset Gamer Sem Fio Astro Gaming A50 X LIGHTSPEED + Base Station, Bluetooth, HDMI 2.1 Passthru, para Xbox e PS, Branco- 939-002132",
+"ean": "097855190765",
+"imagem": "http://images8.kabum.com.br/produtos/fotos/579718/headset-gamer-sem-fio-astro-gaming-a50-x-lightspeed-base-station-bluetooth-hdmi-2-1-passthru-para-xbox-e-ps-branco-939-002132_1780317985_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Logitech",
+"modelo_ui": "981001406",
+"nome_loja": "Headset Sem Fio Logitech Zone 300 Com Microfone com Cancelamento de Ruído, Conexão Bluetooth, Bateria Recarregável via USB-C, Grafite - 981-001406",
+"ean": "097855193667",
+"imagem": "http://images8.kabum.com.br/produtos/fotos/579978/headset-sem-fio-logitech-zone-300-com-microfone-com-cancelamento-de-ruido-conexao-bluetooth-bateria-recarregavel-via-usb-c-grafite-981-001406_1780940755_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Logitech",
+"modelo_ui": "981001416",
+"nome_loja": "Headset Sem Fio Logitech Zone 300 Com Microfone com Cancelamento de Ruído, Conexão Bluetooth, Bateria Recarregável via USB-C, Branco- 981-001416",
+"ean": "097855193681",
+"imagem": "http://images9.kabum.com.br/produtos/fotos/579979/headset-sem-fio-logitech-zone-300-com-microfone-com-cancelamento-de-ruido-conexao-bluetooth-bateria-recarregavel-via-usb-c-branco-981-001416_1780941297_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Logitech",
+"modelo_ui": "981001411",
+"nome_loja": "Headset Sem Fio Logitech Zone 300 Com Microfone com Cancelamento de Ruído, Conexão Bluetooth, Bateria Recarregável via USB-C, Rosa - 981-001411",
+"ean": "097855193629",
+"imagem": "http://images0.kabum.com.br/produtos/fotos/579980/headset-sem-fio-logitech-zone-300-com-microfone-com-cancelamento-de-ruido-conexao-bluetooth-bateria-recarregavel-via-usb-c-rosa-981-001411_1780941745_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Razer",
+"modelo_ui": "RZ0404730100",
+"nome_loja": "Headset Gamer Razer Kraken Kitty V2, Chroma RGB, 7.1, Driver 40mm, USB, Kitty Ears, Preto - RZ0404730100",
+"ean": "8887910060261",
+"imagem": "http://images6.kabum.com.br/produtos/fotos/581216/razer-kraken-kitty-v2-usb-headset-with-rgb-kitty-ears-black-rz0404730100-_1717773243_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Razer",
+"modelo_ui": "RZ0404730200",
+"nome_loja": "Headset Gamer Razer Kraken Kitty V2, Chroma RGB, 7.1, Driver 40mm, USB, Rosa - RZ0404730200",
+"ean": "8887910060285",
+"imagem": "http://images7.kabum.com.br/produtos/fotos/581217/razer-kraken-kitty-v2-usb-headset-with-rgb-kitty-ears-quartz-rz0404730200-_1718107277_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Rise Mode",
+"modelo_ui": "RMHSPSB",
+"nome_loja": "Headset Gamer Rise Mode Pure Sound, 7.1 Surround, Drivers 50mm, USB e P3 3.5mm, Preto - RM-HS-PS-B",
+"ean": "7894581692807",
+"imagem": "http://images2.kabum.com.br/produtos/fotos/582782/headset-gamer-rise-mode-pure-sound-7-1-surround-drivers-50mm-usb-c-preto-rm-hs-ps-b_1733232350_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Beats",
+"modelo_ui": "MUW33BEA",
+"nome_loja": "Fone de Ouvido Beats Solo 4, Wireless, Bluetooth Até 50 Horas, Rosa Crepúsculo - MUW33BE/A",
+"ean": "195949121777",
+"imagem": "http://images2.kabum.com.br/produtos/fotos/583342/headfone-sem-fio-beats-solo-4-wireless-ate-50-horas-rosa-crepusculo-muw33be-a_1724857706_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "JBL",
+"modelo_ui": "JBLSNDGEARFMSRPRL",
+"nome_loja": "Óculos de Sol com Som Bluetooth JBL Soundgear Frames Round, 2 Mics, Perolado - JBLSNDGEARFMSRPRL",
+"ean": "1200130010033",
+"imagem": "http://images4.kabum.com.br/produtos/fotos/587804/oculos-jbl-soundgear-frames-round-perolado-bluetooth-2-microfones-ate-8h-de-musica-ip54-jblsndgearfmsrprl_1729690632_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Redragon",
+"modelo_ui": "H376BR",
+"nome_loja": "Headset Gamer Redragon Aurora, 7.1, Driver 40mm, USB, Preto - H376BR",
+"ean": "6950376720399",
+"imagem": "http://images6.kabum.com.br/produtos/fotos/591066/headset-gamer-redragon-aurora-7-1-driver-40mm-usb-preto-h376br_1720019354_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Corsair",
+"modelo_ui": "CA9011286NA2",
+"nome_loja": "Headset Gamer Sem Fio Corsair HS65 Wireless, Dolby 7.1 Surround, USB Tipo-C, Wireless e Bluetooth, V2, Branco - CA-9011286-NA2",
+"ean": "840006676539",
+"imagem": "http://images8.kabum.com.br/produtos/fotos/593758/corsair-hs65-wireless-headset-white-v2-na-ca-9011286-na2_1729248029_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Corsair",
+"modelo_ui": "CA9011386NA",
+"nome_loja": "Headset Gamer Corsair HS35 v2, Neodímio de 50mm, Dolby 7.1 Surround, Com Adaptador USB, Silenciador, Preto - CA-9011386-NA",
+"ean": "840006680604",
+"imagem": "http://images0.kabum.com.br/produtos/fotos/593760/headset-gamer-corsair-hs35-v2-neodimio-de-50mm-dolby-7-1-surround-com-adaptador-usb-silenciador-preto-ca-9011386-na_1733327697_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Redragon",
+"modelo_ui": "H868W",
+"nome_loja": "Headset Gamer Sem Fio Redragon Mira 7.1, Bluetooth e 2.4GHz, Setup White, Branco - H868W",
+"ean": "6950376726551",
+"imagem": "http://images2.kabum.com.br/produtos/fotos/596282/headset-gamer-sem-fio-redragon-mira-7-1-rgb-bluetooth-2-4ghz-p3-branco-h868w_1738852557_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Corsair",
+"modelo_ui": "CA9011371NA",
+"nome_loja": "Headset Gamer Corsair Virtuoso PRO, Branco - CA-9011371-NA",
+"ean": "840006695295",
+"imagem": "http://images4.kabum.com.br/produtos/fotos/600104/headset-gamer-corsair-virtuoso-pro-branco-ca-9011371-na_1739465005_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Hyperx",
+"modelo_ui": "7G8F4AA",
+"nome_loja": "Headset Gamer Infantil HyperX Cloud Mini, Com Fio e Limitador de Volume, USB-C, Preto - 7G8F4AA",
+"ean": "197192348024",
+"imagem": "http://images5.kabum.com.br/produtos/fotos/612825/headset-gamer-sem-fio-hyperx-cloud-mini-wd-blk-hs-bluetooth-driver-30mm-preto-7g8f4aa_1729802937_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Beats",
+"modelo_ui": "MQTQ3BEA",
+"nome_loja": "Fone de Ouvido Beats Studio Pro, Wirelless, Bluetooth, Até 40hr, USB-C, Azul Marinho - MQTQ3BE/A",
+"ean": "194253715153",
+"imagem": "http://images4.kabum.com.br/produtos/fotos/613254/fone-de-ouvido-beats-studio-pro-wirelless-bluetooth-ate-40hr-usb-c-azul-marinho-mqtq3be-a_1723822092_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Beats",
+"modelo_ui": "MQTR3BEA",
+"nome_loja": "Fone de Ouvido Beats Studio Pro, Wirelless, Bluetooth, Até 40hr, USB-C, Arenito - MQTR3BE/A",
+"ean": "194253715245",
+"imagem": "http://images5.kabum.com.br/produtos/fotos/613255/fone-de-ouvido-beats-studio-pro-wirelless-bluetooth-ate-40hr-usb-c-arenito-mqtr3be-a_1723819882_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Beats",
+"modelo_ui": "MQTT3BEA",
+"nome_loja": "Fone de Ouvido Beats Studio Pro, Wirelless, Bluetooth, Até 40hr, USB-C, Marrom - MQTT3BE/A",
+"ean": "194253715337",
+"imagem": "http://images6.kabum.com.br/produtos/fotos/613256/fone-de-ouvido-beats-studio-pro-wirelless-bluetooth-ate-40hr-usb-c-marrom-mqtt3be-a_1724852771_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Havit",
+"modelo_ui": "H2002YG",
+"nome_loja": "Headset Gamer Profissional Sem Fio Havit H2002YG, Driver 50mm, Wireless, USB-C e 3.5mm, Preto",
+"ean": "6939119079819",
+"imagem": "http://images0.kabum.com.br/produtos/fotos/616940/headset-gamer-profissional-sem-fio-havit-h2002yg-driver-50mm-wireless-usb-c-e-3-5mm-preto_1722869070_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Hyperx",
+"modelo_ui": "7G8F1AA",
+"nome_loja": "Headset Gamer Infantil Sem Fio HyperX Cloud Mini Bluetooth, Limitador de Volume, Preto - 7G8F1AA",
+"ean": "197192347997",
+"imagem": "http://images8.kabum.com.br/produtos/fotos/621158/headset-gamer-sem-fio-hyperx-cloud-mini-bluetooth-driver-30mm-usb-c-preto-7g8f1aa_1729802776_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Hyperx",
+"modelo_ui": "7G8F2AA",
+"nome_loja": "Headset Gamer Infantil Sem Fio HyperX Cloud Mini Bluetooth, Limitador de Volume, Branco - 7G8F2AA",
+"ean": "197192348000",
+"imagem": "http://images9.kabum.com.br/produtos/fotos/621159/headset-gamer-sem-fio-hyperx-cloud-mini-bluetooth-driver-30mm-usb-c-branco-7g8f2aa_1729802442_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Machenike",
+"modelo_ui": "JJ02G1001",
+"nome_loja": "Headset Gamer Machenike GX30 com Drivers Duplos 50mm+13mm, Som Surround 7.1 2ª Geração, Unidade Estéreo Personalizada, Microfone Retrátil Omnidirecional, Cinza - JJ02G1001",
+"ean": "6975971295127",
+"imagem": "http://images8.kabum.com.br/produtos/fotos/621208/fone-de-ouvido-gamer-gx-30-com-fio_1746651662_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Machenike",
+"modelo_ui": "GX60",
+"nome_loja": "Headset Gamer Machenike GX60 Bluetooth 5.4, Som Surround 7.1, Drivers 53mm, Wireless 2.4Ghz 15ms, ANC -48dB, Bateria 98hrs, LED Azul Gelo - Cinza",
+"ean": "6975971296698",
+"imagem": "http://images0.kabum.com.br/produtos/fotos/621210/headset-gamer-sem-fio-machenike-gx60-surround-7-1-drivers-53mm-anc-led-blue-wireless-2-5ghz-bluetooth-5-4-cinza-jj02gx008_1755112973_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "HP",
+"modelo_ui": "8X228A6",
+"nome_loja": "Headset Poly Blackwire 3220 Stereo, USB-C, com Adaptador para USB-A, Preto - 8X228AA",
+"ean": "197498429373",
+"imagem": "http://images0.kabum.com.br/produtos/fotos/622500/headset-poly-blackwire-3220-stereo-usb-c-preto-8x228a6_1728327384_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "JBL",
+"modelo_ui": "28913780",
+"nome_loja": "Fone de Ouvido TWS JBL Live BUDS 3, Smart Case, Cancelamento de Ruído Pro, Preto - 28913780",
+"ean": "1200130012808",
+"imagem": "http://images4.kabum.com.br/produtos/fotos/627464/fone-de-ouvido-jbl-live-buds-3-bluetooth-cancelamento-de-ruido-preto-28913780_1727469098_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Corsair",
+"modelo_ui": "CA9011291NA",
+"nome_loja": "Headset Gamer sem Fio Corsair HS55 Wireless Core, 2.4GHz, Bluetooth, Preto - CA-9011291-NA",
+"ean": "840006694779",
+"imagem": "http://images7.kabum.com.br/produtos/fotos/633927/headset-gamer-corsair-hs55-wireless-core-ca-9011291-na_1732798499_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Force One",
+"modelo_ui": "FRAULU01",
+"nome_loja": "Headset Gamer Force One Luna Isolamento, Acústico Passivo, Multiplataforma, Plug De 35mm P3, Preto - FR.AU.LU.01",
+"ean": "684910291958",
+"imagem": "http://images6.kabum.com.br/produtos/fotos/670576/headset-gamer-force-one-luna-isolamento-acustico-passivo-multiplataforma-plug-de-35mm-p3-preto-fr-au-lu-01_1732705359_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Force One",
+"modelo_ui": "FRAUSU02",
+"nome_loja": "Headset Gamer Force One Supersonic 7.1 Surround, USB, Branco - FR.AU.SU.02",
+"ean": "684910291996",
+"imagem": "http://images9.kabum.com.br/produtos/fotos/670579/headset-gamer-force-one-supersonic-7-1-surround-usb-branco-fr-au-su-02_1732706924_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "JBL",
+"modelo_ui": "JBLQTUM100M2BLKBR",
+"nome_loja": "Headset Gamer Com Fio Quantum 100m2 Jbl Com Mic, Preto - JBLQTUM100M2BLKBR",
+"ean": "7898678590755",
+"imagem": "http://images2.kabum.com.br/produtos/fotos/670662/headset-gamer-com-fio-quantum-100m2-jbl-com-mic-preto-28913835_1737384092_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "JBL",
+"modelo_ui": "JBLQTUM100M2PURBR",
+"nome_loja": "Headset Gamer JBL Quantum 100m2, Com Mic, Drivers 40mm, Roxo - JBLQTUM100M2PURBR",
+"ean": "7898678590779",
+"imagem": "http://images3.kabum.com.br/produtos/fotos/670663/headset-gamer-com-fio-quantum-100m2-jbl-com-mic-roxo-28913837_1737384906_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "JBL",
+"modelo_ui": "JBLQTUM100M2CYNBR",
+"nome_loja": "Headset Gamer JBL Quantum 100M2, Microfone Removível, Leve e Confortável, Ciano - JBLQTUM100M2CYNBR",
+"ean": "7898678590762",
+"imagem": "http://images4.kabum.com.br/produtos/fotos/670664/headset-gamer-jbl-quantum-100m2-com-microfone-removivel-ciano-28913836_1737381347_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "JBL",
+"modelo_ui": "28913840",
+"nome_loja": "Headset Gamer Sem Fio Quantum 360 Wireless Jbl, Preto - 28913840",
+"ean": "1200130015618",
+"imagem": "http://images5.kabum.com.br/produtos/fotos/670665/headset-gamer-sem-fio-quantum-360-wireless-jbl-preto-28913840_1735646800_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Trust Gaming",
+"modelo_ui": "25331",
+"nome_loja": "Headset Gamer GXTrust 416 Zirox, Multiplataforma P3, PC PS5 Xbox, Preto - 25331",
+"ean": "8713439253313",
+"imagem": "http://images6.kabum.com.br/produtos/fotos/676706/headset-gamer-trust-gxt-416-zirox-leves-led-usb-a-preto-25331_1741692585_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Trust Gaming",
+"modelo_ui": "25447",
+"nome_loja": "Headset Gamer GXTrust 492 Carus, Multiplataforma P3, Microfone Destacável, Preto - 25447",
+"ean": "8713439254471",
+"imagem": "http://images7.kabum.com.br/produtos/fotos/676707/headset-trust-gaming-gxt492-carus-multiplataforma-preto-25447_1741697187_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Trust Gaming",
+"modelo_ui": "25448",
+"nome_loja": "Headset Gamer GXTrust 492W Carus, Multiplataforma P3, Setup White, Branco - 25448",
+"ean": "8713439254488",
+"imagem": "http://images8.kabum.com.br/produtos/fotos/676708/headset-trust-gaming-gxt492w-carus-multiplataforma-branco-25448_1741699945_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Trust Gaming",
+"modelo_ui": "25301",
+"nome_loja": "Headset Gamer GXTrust 489P Fayzo, Multiplataforma P3, PC e Consoles, Roxo - 25301",
+"ean": "8713439253016",
+"imagem": "http://images9.kabum.com.br/produtos/fotos/676709/headset-gamer-trust-gaming-gxt-489p-fayzo-multiplataforma-roxo-25301_1744909666_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Trust Gaming",
+"modelo_ui": "25303",
+"nome_loja": "Headset Gamer GXTrust 490P Fayzo 7.1 Surround, RGB, Setup Lilás, Lilás - 25303",
+"ean": "8713439253030",
+"imagem": "http://images0.kabum.com.br/produtos/fotos/676710/headset-gamer-trust-gaming-gxt-490p-fayzo-7-1-usb-a-branco-25303_1744640281_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "JBL",
+"modelo_ui": "JBLTOURPRO3BLK",
+"nome_loja": "Fone de Ouvido TWS JBL Tour Pro 3, Smart Charging Case, Cancelamento de Ruído, Preto - JBLTOURPRO3BLK",
+"ean": "1200130013836",
+"imagem": "http://images0.kabum.com.br/produtos/fotos/690300/fone-de-ouvido-jbl-tour-pro-3-bluetooth-5-3-smart-charging-case-cancelamento-de-ruido-ate-44-horas-de-bateria-preto-jbltourpro3blk_1735301701_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "JBL",
+"modelo_ui": "JBLWBUDS2BLU",
+"nome_loja": "Fone de Ouvido JBL Wave Buds 2, Cancelamento de Ruído, Bateria Até 40 Horas, Bluetooth 5.3, Conexão Multipontos, IP54, Azul - JBLWBUDS2BLU",
+"ean": "1200130015403",
+"imagem": "http://images2.kabum.com.br/produtos/fotos/690302/fone-de-ouvido-jbl-wave-buds-2-cancelamento-de-ruido-bateria-ate-40-horas-bluetooth-5-3-conexao-multipontos-ip54-azul-jblwbuds2blu_1735307042_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "JBL",
+"modelo_ui": "JBLWBUDS2WHT",
+"nome_loja": "Fone de Ouvido TWS JBL Wave Buds 2, Cancelamento de Ruído, Bateria 40h, Branco - JBLWBUDS2WHT",
+"ean": "1200130015380",
+"imagem": "http://images4.kabum.com.br/produtos/fotos/690304/fone-de-ouvido-jbl-wave-buds-2-cancelamento-de-ruido-bateria-ate-40-horas-bluetooth-5-3-conexao-multipontos-ip54-branco-jblwbuds2wht_1735313730_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Corsair",
+"modelo_ui": "CA9011390WW",
+"nome_loja": "Headset Gamer Corsair HS55 Surround v2, Branco - CA-9011390-WW",
+"ean": "840440482567",
+"imagem": "http://images6.kabum.com.br/produtos/fotos/690576/headset-gamer-corsair-hs55-surround-v2-branco-ca-9011390-ww_1755011776_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Sony",
+"modelo_ui": "1000044164",
+"nome_loja": "Headset Sem Fio Gamer Sony Pulse Elite, Bluetooth, PS5, Midnight Black - CFI-ZWH2L",
+"ean": "711719587910",
+"imagem": "http://images3.kabum.com.br/produtos/fotos/697723/headset-sem-fio-gamer-sony-pulse-elite-bluetooth-ps5-midnight-black-cfi-zwh2l_1736943025_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Sony",
+"modelo_ui": "1000044172",
+"nome_loja": "Fone de Ouvido Sem Fio Gamer Sony Pulse Explore, Bluetooth, Cancelamento de Ruído, PC, PS5 e Dispositivo Móvel Midnight Black - CFI-ZWE1L",
+"ean": "711719587996",
+"imagem": "http://images4.kabum.com.br/produtos/fotos/697724/fone-de-ouvido-sem-fio-gamer-sony-pulse-explore-bluetooth-cancelamento-de-ruido-pc-ps5-e-dispositivo-movel-midnight-black-cfi-zwe1l_1736944425_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Astro Gaming",
+"modelo_ui": "939002217",
+"nome_loja": "Headset Gamer Sem Fio Astro Gaming A50 LIGHTSPEED + Base Station (Gen 5) Com Tecnologia PLAYSYNC AUDIO, Bluetooth, Preto - 939-002217",
+"ean": "097855199621",
+"imagem": "http://images4.kabum.com.br/produtos/fotos/698804/headset-gamer-sem-fio-astro-gaming-a50-lightspeed-base-station-gen-5-com-tecnologia-playsync-audio-bluetooth-preto-939-002217_1781186731_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Razer",
+"modelo_ui": "RZ0404960200R3",
+"nome_loja": "Headset Gamer Sem Fio Razer BlackShark V2 HyperSpeed, Ultraleve, Cancelamento de Ruído, Bluetooth, NASA Packaging, Branco - RZ0404960200R3",
+"ean": "8886419378211",
+"imagem": "http://images2.kabum.com.br/produtos/fotos/706512/headset-gamer-sem-fio-razer-blackshark-v2-hyperspeed-ultraleve-cancelamento-de-ruido-bluetooth-nasa-packaging-branco-rz0404960200r3_1739443414_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Razer",
+"modelo_ui": "RZ0404430100",
+"nome_loja": "Headset Gamer Sem Fio Razer BARRACUDA X, Driver 40mm, Microfone Removível, Bateria de 50h, Multiplataforma, Wireless 2.4GHz, Bluetooth 5.2, Preto - RZ04-04430100",
+"ean": "8886419379867",
+"imagem": "http://images3.kabum.com.br/produtos/fotos/706513/headset-gamer-sem-fio-razer-barracuda-x-driver-40mm-microfone-removivel-bateria-de-50h-multiplataforma-wireless-2-4ghz-bluetooth-5-2-preto-rz04-04430100_1785269595_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Kalkan",
+"modelo_ui": "7898762150315",
+"nome_loja": "Headset Gamer Kalkan Munin, RGB, Surround 7.1, Adaptador USB Tipo-C, Preto - KLK00022",
+"ean": "7898762150315",
+"imagem": "http://images9.kabum.com.br/produtos/fotos/713689/headset-gamer-kalkan-munin-rgb-surround-7-1-adaptador-usb-tipo-c-preto-klk00022_1751305475_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "MSI",
+"modelo_ui": "MAESTRO300",
+"nome_loja": "Headset Gamer MSI Maestro 300, Drivers 40mm, USB-C, Preto - MAESTRO300",
+"ean": "824142374924",
+"imagem": "http://images7.kabum.com.br/produtos/fotos/715567/headset-gamer-msi-maestro-300-drivers-40mm-usb-c-preto-maestro300_1747224365_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "XT Racer",
+"modelo_ui": "XTH320",
+"nome_loja": "Headset Gamer XT Racer Supreme XTH-320, RGB, Drivers de 50mm, USB 2.0, Profissional, Preto - XTH-320",
+"ean": "7898708540798",
+"imagem": "http://images5.kabum.com.br/produtos/fotos/724695/headset-gamer-xt-racer-supreme-xth-320-rgb-drivers-de-50mm-usb-2-0-profissional-preto-xth-320_1745410812_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "XT Racer",
+"modelo_ui": "XTH300",
+"nome_loja": "Headset Gamer XT Racer Sound XTH-300, Drivers de 40mm, P3, Profissional, Preto - XTH-300",
+"ean": "7898708540811",
+"imagem": "http://images7.kabum.com.br/produtos/fotos/724697/headset-gamer-xt-racer-sound-xth-300-drivers-de-40mm-p3-profissional-preto-xth-300_1749235619_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Drop",
+"modelo_ui": "MDX366861",
+"nome_loja": "Headset Gamer Drop + EPOS H3X, Preto - MDX-36686-1",
+"ean": "810027789570",
+"imagem": "http://images4.kabum.com.br/produtos/fotos/728814/headset-gamer-drop-epos-h3x-preto-mdx-36686-1_1750251903_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Corsair",
+"modelo_ui": "CA9011379WW",
+"nome_loja": "Headset Gamer Sem Fio Corsair Void Wireless V2, RGB, Bluetooth, Dolby Atmos, Carbon - CA-9011379-WW",
+"ean": "840440484196",
+"imagem": "http://images5.kabum.com.br/produtos/fotos/728815/headset-gamer-sem-fio-corsair-void-wireless-v2-rgb-bluetooth-dolby-atmos-carbon-ca-9011379-ww_1756493328_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Aplus",
+"modelo_ui": "AH200",
+"nome_loja": "Headset Gamer Aplus Atis, RGB, Microfone Removível, USB e P3, Preto - AH200",
+"ean": "7898720166822",
+"imagem": "http://images0.kabum.com.br/produtos/fotos/729820/headset-gamer-aplus-atis-rgb-microfone-removivel-usb-e-p3-preto-ah200_1745328300_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Mchose",
+"modelo_ui": "MCG91",
+"nome_loja": "Headset Gamer MCHOSE G9 Series, Surround 7.1, Multiplataforma, Preto - MC-G9-1",
+"ean": "6977271151851",
+"imagem": "http://images9.kabum.com.br/produtos/fotos/730019/headset-gamer-mchose-g9-series-surround-7-1-multiplataforma-preto-mc-g9-1_1752497340_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "GXTrust",
+"modelo_ui": "25423",
+"nome_loja": "Headset Gamer GXTrust 416S Zirox para Nintendo Switch, P3, Design Leve, Azul e Vermelho - 25423",
+"ean": "8713439254235",
+"imagem": "http://images7.kabum.com.br/produtos/fotos/776547/headset-gamer-trust-gaming-gxt-416s-zirox-leve-adequado-para-switch-azul-e-vermelho-25423_1746810864_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Razer",
+"modelo_ui": "RZ0403240900R",
+"nome_loja": "Headset Gamer Razer BlackShark V2 X, Xbox Licensed, NASA Packaging, Conexão 3.5mm, Preto - RZ0403240900R",
+"ean": "7908842839204",
+"imagem": "http://images3.kabum.com.br/produtos/fotos/797573/headset-gamer-razer-blackshark-v2-x-xbox-licensed-usb-tipo-a-nasa-packaging-preto-rz0403240900r_1747339536_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Razer",
+"modelo_ui": "RZ0403241000R",
+"nome_loja": "Headset Gamer Razer BlackShark V2 X For PlayStation, Conexão 3.5mm, NASA + AP Packaging, Preto - RZ0403241000R",
+"ean": "7908842839211",
+"imagem": "http://images4.kabum.com.br/produtos/fotos/797574/headset-gamer-razer-blackshark-v2-x-for-playstation-usb-tipo-a-nasa-ap-packaging-preto-rz0403241000r_1747339408_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Razer",
+"modelo_ui": "RZ0403970100R",
+"nome_loja": "Headset Gamer Razer Kaira X, Para Xbox e PC, Drivers 50, Microfone Cardioide, Preto - RZ0403970100R",
+"ean": "7908842839228",
+"imagem": "http://images6.kabum.com.br/produtos/fotos/797576/headset-gamer-razer-kaira-x-para-xbox-e-pc-drivers-50-microfone-cardioide-preto-rz0403970100r_1747338022_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Razer",
+"modelo_ui": "RZ0405180100R",
+"nome_loja": "Headset Gamer Razer Kraken V4 X, 7.1 Surround, Microfone Cardioide, Preto - RZ0405180100R",
+"ean": "8887910060773",
+"imagem": "http://images9.kabum.com.br/produtos/fotos/797579/headset-gamer-razer-kraken-v4-x-7-1-surround-microfone-cardioide-preto-rz0405180100r_1747166374_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Mchose",
+"modelo_ui": "MCG95",
+"nome_loja": "Headset Gamer MCHOSE G9 Series, Surround 7.1, Multiplataforma, Branco - MC-G9-5",
+"ean": "6977271154166",
+"imagem": "http://images3.kabum.com.br/produtos/fotos/848533/headset-gamer-mchose-g9-series-mc-g9-5_1752502892_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "JBL",
+"modelo_ui": "28913852",
+"nome_loja": "Fone de Ouvido Sem Fio JBL Tune Flex, Bluetooth, Preto - 28913852",
+"ean": "1200130016233",
+"imagem": "http://images8.kabum.com.br/produtos/fotos/876278/fone-de-ouvido-sem-fio-bluetooth-tune-flex-jbl-preto-28913852_1751307642_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "JBL",
+"modelo_ui": "28913851",
+"nome_loja": "Fone de Ouvido TWS JBL Tune Buds 2, Bluetooth 5.3, Cancelamento de Ruído, Branco - 28913851",
+"ean": "1200130016363",
+"imagem": "http://images1.kabum.com.br/produtos/fotos/876281/fone-de-ouvido-bluetooth-sem-fio-tune-buds-2-jbl-branco-28913851_1751286766_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "JBL",
+"modelo_ui": "28913831",
+"nome_loja": "Fone de Ouvido JBL Infantil Junior 320, P2, Azul - 28913831",
+"ean": "1200130015847",
+"imagem": "http://images2.kabum.com.br/produtos/fotos/876282/fone-de-ouvido-com-fio-infantil-junior-320-jbl-azul-28913831_1751474690_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "JBL",
+"modelo_ui": "28913774",
+"nome_loja": "Fone de Ouvido JBL Tune 310C, USB-C, Branco - 28913774",
+"ean": "1200130011153",
+"imagem": "http://images7.kabum.com.br/produtos/fotos/876287/fone-de-ouvido-com-fio-tune-310c-usb-c-jbl-branco-28913774_1751309518_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "JBL",
+"modelo_ui": "28913775",
+"nome_loja": "Fone de Ouvido JBL Tune 310C, USB-C, Azul - 28913775",
+"ean": "1200130011160",
+"imagem": "http://images8.kabum.com.br/produtos/fotos/876288/fone-de-ouvido-com-fio-tune-310c-usb-c-jbl-azul-28913775_1751309935_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "JBL",
+"modelo_ui": "28913817",
+"nome_loja": "Fone de Ouvido Esportivo Endurance Race 2 JBL - Preto - 28913817",
+"ean": "1200130014291",
+"imagem": "http://images9.kabum.com.br/produtos/fotos/876289/fone-de-ouvido-esportivo-endurance-race-2-jbl-preto-28913817_1754078844_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "JBL",
+"modelo_ui": "28913819",
+"nome_loja": "Fone de Ouvido Esportivo JBL Endurance Race 2, Bluetooth: 5.3, Roxo - 28913819",
+"ean": "1200130014352",
+"imagem": "http://images1.kabum.com.br/produtos/fotos/876291/fone-de-ouvido-esportivo-endurance-race-2-jbl-roxo-28913819_1751310698_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Havit",
+"modelo_ui": "HVH2043UWHITEBLACK",
+"nome_loja": "Headset Gamer Havit H2043U, RGB, Led Efeito Streamer, Microfone omnidirecional, USB 7.1, Branco - HV-H2043U White/Black",
+"ean": "6939119080532",
+"imagem": "http://images7.kabum.com.br/produtos/fotos/882187/headset-gamer-havit-h2043u-rgb-led-efeito-streamer-microfone-omnidirecional-usb-7-1-branco-hv-h2043u-white-black_1750420047_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Havit",
+"modelo_ui": "FUXIH7BLACK",
+"nome_loja": "Headset Gamer Sem Fio Professional Fuxi-H7, RGB, Tri Mode, Bluetooth, Recarregável, USB-C, Preto - Fuxi-H7 Black",
+"ean": "6939119040000",
+"imagem": "http://images3.kabum.com.br/produtos/fotos/882193/headset-gamer-sem-fio-professional-fuxi-h7-rgb-tri-mode-bluetooth-recarregavel-usb-c-preto-fuxi-h7-black_1754917968_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Havit",
+"modelo_ui": "FUXIH7WHITE",
+"nome_loja": "Headset Gamer Sem Fio Professional Fuxi-H7, RGB, Tri Mode, Bluetooth, Recarregável, USB-C, Branco - Fuxi-H7 White",
+"ean": "6939119080594",
+"imagem": "http://images4.kabum.com.br/produtos/fotos/882194/headset-gamer-sem-fio-professional-fuxi-h7-rgb-tri-mode-bluetooth-recarregavel-usb-c-branco-fuxi-h7-white_1754918824_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Fortrek",
+"modelo_ui": "84983",
+"nome_loja": "Headset Gamer 7.1 Fortrek Wise, USB 2.0, Preto - 84983",
+"ean": "7898554608918",
+"imagem": "http://images0.kabum.com.br/produtos/fotos/882870/headset-gamer-7-1-fortrek-wise-usb-2-0-preto-84983_1752258990_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Fortrek",
+"modelo_ui": "84984",
+"nome_loja": "Headset Gamer 7.1 Fortrek Wise, USB 2.0, Branco - 84984",
+"ean": "7898554608925",
+"imagem": "http://images1.kabum.com.br/produtos/fotos/882871/headset-gamer-7-1-fortrek-wise-usb-2-0-branco-84984_1752259092_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Corsair",
+"modelo_ui": "CA9011383NA",
+"nome_loja": "Headset Gamer Corsair HS35 v2, Preto e Azul - CA-9011383-NA",
+"ean": "840006676164",
+"imagem": "http://images8.kabum.com.br/produtos/fotos/885388/headset-gamer-corsair-hs35-v2-preto-e-azul-ca-9011383-na_1753362363_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Corsair",
+"modelo_ui": "CA9011384NA",
+"nome_loja": "Headset Gamer Corsair HS35 v2, Preto e Vermelho - CA-9011384-NA",
+"ean": "840006676201",
+"imagem": "http://images9.kabum.com.br/produtos/fotos/885389/headset-gamer-corsair-hs35-v2-preto-e-vermelho-ca-9011384-na_1752780660_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Logitech G",
+"modelo_ui": "981001543",
+"nome_loja": "Headset Gamer Sem Fio Logitech G522 LIGHTSPEED LIGHTSYNC, RGB, Conectividade Tripla LIGHTSPEED, Bluetooth e com Fio USB, Preto - 981-001543",
+"ean": "097855205544",
+"imagem": "http://images3.kabum.com.br/produtos/fotos/887363/headset-gamer-sem-fio-logitech-g522-lightspeed-lightsync-rgb-conectividade-tripla-lightspeed-bluetooth-e-com-fio-usb-preto-981-001543_1781185196_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Logitech G",
+"modelo_ui": "981001549",
+"nome_loja": "Headset Gamer Sem Fio Logitech G522 LIGHTSPEED LIGHTSYNC, RGB, Conectividade Tripla LIGHTSPEED, Bluetooth e com Fio USB, Branco - 981-001549",
+"ean": "097855205575",
+"imagem": "http://images4.kabum.com.br/produtos/fotos/887364/headset-gamer-sem-fio-logitech-g522-lightspeed-lightsync-rgb-conectividade-tripla-lightspeed-bluetooth-e-com-fio-usb-branco-981-001549_1781185936_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Razer",
+"modelo_ui": "RZ0403970600",
+"nome_loja": "Headset Gamer Razer Kaira X, para Xbox e PC, Drivers de 50mm, P3, Verde - RZ0403970600",
+"ean": "7908842839068",
+"imagem": "http://images5.kabum.com.br/produtos/fotos/894865/headset-razer-kaira-x-xbox-e-pc-electric-volt-com-fio-rz0403970600_1753393827_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Razer",
+"modelo_ui": "RZ0404510100",
+"nome_loja": "Headset Gamer Razer Kraken Kitty V2 Pro, RGB, USB, Preto - RZ0404510100",
+"ean": "7908842851404",
+"imagem": "http://images5.kabum.com.br/produtos/fotos/895255/headset-razer-kraken-kitty-v2-pro-rgb-usb-preto-rz0404510100-_1753376884_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Razer",
+"modelo_ui": "RZ0404510200",
+"nome_loja": "Headset Gamer Razer Kraken Kitty V2 Pro, Chroma RGB, Som Surround 7.1, Drivers de 50mm, USB, Rosa - RZ0404510200",
+"ean": "7908842851411",
+"imagem": "http://images6.kabum.com.br/produtos/fotos/895256/headset-razer-kraken-kitty-v2-pro-rgb-usb-quartz-rz0404510200-_1753456819_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Razer",
+"modelo_ui": "RZ0403970400R",
+"nome_loja": "Headset Gamer Razer Kaira X, para Xbox e PC, Drivers de 50mm, P3, Azul - RZ0403970400R",
+"ean": "7908842818421",
+"imagem": "http://images7.kabum.com.br/produtos/fotos/895257/headset-razer-kaira-x-xbox-e-pc-azul-shock-rz0403970400r-_1753461042_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Razer",
+"modelo_ui": "RZ0403970500",
+"nome_loja": "Headset Gamer Razer Kaira X Xbox e PC, P3, Vermelho Pulse - RZ0403970500",
+"ean": "7908842839358",
+"imagem": "http://images9.kabum.com.br/produtos/fotos/895259/headset-razer-kaira-x-xbox-e-pc-p3-vermelho-pulse-rz0403970500-_1753381701_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Rapoo",
+"modelo_ui": "VH350S",
+"nome_loja": "Headset Gamer Rapoo VH350S, RGB, Microfone com Cancelamento de Ruído, Preto e Laranja - VH350S",
+"ean": "6940056131997",
+"imagem": "http://images2.kabum.com.br/produtos/fotos/900252/headset-gamer-rapoo-vh350s-rgb-microfone-com-cancelamento-de-ruido-preto-e-laranja-vh350s_1758308450_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Husky",
+"modelo_ui": "KGHG150WPT",
+"nome_loja": "Headset Gamer Sem Fio Husky Howl, Bluetooth e USB, 7.1 surround, Driver 40mm, Microfone Omnidirecional, Bateria 7h, Preto - KGHG150WPT",
+"ean": "7908222423870",
+"imagem": "http://images5.kabum.com.br/produtos/fotos/902915/headset-howl-kghg150w_1782820507_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Fifine",
+"modelo_ui": "H13W",
+"nome_loja": "Headset Gamer Fifine AmpliGame H13, 7.1 Surround, Microfone Removível, RGB, para PC/PS5/Xbox, Branco - H13W",
+"ean": "5410464334897",
+"imagem": "http://images9.kabum.com.br/produtos/fotos/910579/headset-gamer-fifine-ampligame-h13-7-1-surround-microfone-removivel-rgb-para-pc-ps5-xbox-branco-h13w_1758551609_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Fifine",
+"modelo_ui": "H16W",
+"nome_loja": "Headset Gamer Fifine AmpliGame H16, 7.1 Surround, Microfone com Cancelamento de Ruído, para PC/PS/MAC, Branco - H16W",
+"ean": "5410464334927",
+"imagem": "http://images2.kabum.com.br/produtos/fotos/910582/headset-gamer-fifine-ampligame-h16-7-1-surround-microfone-com-cancelamento-de-ruido-para-pc-ps-mac-branco-h16w_1758552539_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "JBL",
+"modelo_ui": "28914009",
+"nome_loja": "Fone de Ouvido On-Ear JBL Tune 520C, Conexão USB-C, Pure Bass, Branco - JBLT520CWHT",
+"ean": "1200130023262",
+"imagem": "http://images9.kabum.com.br/produtos/fotos/917479/fone-de-ouvido-com-fio-on-ear-tune-520c-jbl-branco-jblt520cwht_1758651697_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "JBL",
+"modelo_ui": "28913997",
+"nome_loja": "Headset Gamer Sem Fio JBL Quantum 950 Wireless, com Base Dock Station e Bateria Dupla, Preto - JBLQTUM950BLK",
+"ean": "1200130023996",
+"imagem": "http://images6.kabum.com.br/produtos/fotos/985056/headset-gamer-sem-fio-jbl-quantum-950-com-microfone-preto-jblqtum950blk_1764703233_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Razer",
+"modelo_ui": "RZ0405180200R3M1",
+"nome_loja": "Headset Gamer Razer Kraken V4 X, Som Surround 7.1, Conexão USB, Minecraft Edition - RZ04-05180200-R3M1",
+"ean": "8887910061534",
+"imagem": "http://images5.kabum.com.br/produtos/fotos/921135/headset-gamer-razer-kraken-v4-x-som-surround-7-1-conexao-usb-minecraft-edition-rz04-05180200-r3m1_1771855247_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Razer",
+"modelo_ui": "RZ0403241500",
+"nome_loja": "Headset Gamer Razer BlackShark V2 X Xbox, Drivers 50mm, Branco - RZ04-03241500",
+"ean": "8887910061640",
+"imagem": "http://images8.kabum.com.br/produtos/fotos/921148/headset-gamer-razer-blackshark-v2-x-xbox-drivers-50mm-branco-rz04-03241500-r3u1_1785269231_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Razer",
+"modelo_ui": "RZ0403241400R3UA",
+"nome_loja": "Headset Gamer Razer BlackShark V2 X, para PlayStation, com Fio, Quartz - RZ04-03241400-R3UA",
+"ean": "8887910061503",
+"imagem": "http://images3.kabum.com.br/produtos/fotos/921153/headset-gamer-razer-blackshark-v2-x-para-playstation-com-fio-quartz-rz04-03241400-r3ua_1765457422_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Razer",
+"modelo_ui": "RZ0404730600R3U1",
+"nome_loja": "Headset Gamer Razer Kraken Kitty V2, Chroma RGB, Conexão USB, Branco - RZ04-04730600-R3U1",
+"ean": "8887910060988",
+"imagem": "http://images4.kabum.com.br/produtos/fotos/921154/headset-gamer-razer-kraken-kitty-v2-chroma-rgb-conexao-usb-branco-rz04-04730600-r3u1_1765464843_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Razer",
+"modelo_ui": "RZ0403240900",
+"nome_loja": "Headset Gamer Razer BlackShark V2 X, Drivers 50mm, Microfone Cardioide, Preto - RZ04-03240900",
+"ean": "8887910060636",
+"imagem": "http://images9.kabum.com.br/produtos/fotos/921159/headset-gamer-razer-blackshark-v2-x-drivers-50mm-microfone-cardioide-preto-rz04-03240900-r3u1_1785268757_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Razer",
+"modelo_ui": "RZ0404430200",
+"nome_loja": "Headset Gamer Sem Fio Razer Barracuda X, Driver 40mm, Microfone Removível, Bateria 50h, Multiplataforma, Wireless 2.4GHz, Bluetooth, Mercury White - RZ04-04430200",
+"ean": "8886419379881",
+"imagem": "http://images1.kabum.com.br/produtos/fotos/921161/headset-gamer-sem-fio-razer-barracuda-x-driver-40mm-microfone-removivel-bateria-50h-multiplataforma-wireless-2-4ghz-bluetooth-mercury-white-rz04-04430200_1785269921_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Razer",
+"modelo_ui": "RZ0404960100R3U1",
+"nome_loja": "Headset Gamer Sem Fio Razer BlackShark V2 HyperSpeed, Preto - RZ04-04960100-R3U1",
+"ean": "8886419379553",
+"imagem": "http://images5.kabum.com.br/produtos/fotos/921165/headset-gamer-sem-fio-razer-blackshark-v2-hyperspeed-preto-rz04-04960100-r3u1_1765549145_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Razer",
+"modelo_ui": "RZ0403241200R3U1",
+"nome_loja": "Headset Gamer Razer BlackShark V2 X, para Xbox, com Fio, Quartz - RZ04-03241200-R3U1",
+"ean": "8887910061473",
+"imagem": "http://images4.kabum.com.br/produtos/fotos/921204/headset-gamer-razer-blackshark-v2-x-para-xbox-com-fio-quartz-rz04-03241200-r3u1_1772044180_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Husky",
+"modelo_ui": "HHO200PT",
+"nome_loja": "Headset Office Husky Facile 200, Conexão P3, Microfone Omnidirecional, Driver 40mm, Hastes Ajustáveis, Preto - HHO200PT",
+"ean": "7908222428127",
+"imagem": "http://images6.kabum.com.br/produtos/fotos/998156/headset-office-husky-facile-200-hho200pt_1789676586_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Husky",
+"modelo_ui": "HHO300PT",
+"nome_loja": "Headset Office Husky Vero 300, Conexão USB-A, Microfone Unidirecional, Hastes Ajustáveis, Controle de Volume, Preto - HHO300PT",
+"ean": "7908222428134",
+"imagem": "http://images7.kabum.com.br/produtos/fotos/998157/headset-office-husky-vero-300-hho300pt_1789677031_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Redragon",
+"modelo_ui": "H312",
+"nome_loja": "Headset Gamer Redragon Cybill, Surround, Drivers 50mm, USB, Preto - H312",
+"ean": "6950376721747",
+"imagem": "http://images5.kabum.com.br/produtos/fotos/998205/headset-gamer-redragon-cybill-preto-h312_1779802552_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Razer",
+"modelo_ui": "RZ0405420300",
+"nome_loja": "Headset Gamer Sem Fio Razer BlackShark V3 X HyperSpeed, Drivers 50mm, Branco - RZ04-05420300",
+"ean": "8887910061381",
+"imagem": "http://images6.kabum.com.br/produtos/fotos/998446/headset-gamer-sem-fio-razer-blackshark-v3-x-hyperspeed-drivers-50mm-branco-rz04-05420300_1784899132_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Redragon",
+"modelo_ui": "H888",
+"nome_loja": "Headset Gamer Redragon Luce, Som Surround 7.1, Drivers 50mm, Preto - H888",
+"ean": "6950376726261",
+"imagem": "http://images4.kabum.com.br/produtos/fotos/999064/headset-gamer-redragon-luce-som-surround-7-1-drivers-50mm-preto-h888_1779988657_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Razer",
+"modelo_ui": "RZ0405400600",
+"nome_loja": "Headset Gamer Razer BlackShark V3 Pro Sem Fio ANC, 2.4 GHz, Drivers 50mm, Bluetooth, Branco - RZ04-05400600",
+"ean": "8887910061251",
+"imagem": "http://images3.kabum.com.br/produtos/fotos/999203/headset-sem-fio-razer-blackshark-v3-pro-playstation-anc-drivers-50mm-branco-rz04-05400600_1776865412_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Razer",
+"modelo_ui": "RZ0405420100",
+"nome_loja": "Headset Gamer Razer BlackShark V3 X HyperSpeed Sem Fio, Drivers 50mm, Preto - RZ04-05420100",
+"ean": "8887910061343",
+"imagem": "http://images5.kabum.com.br/produtos/fotos/999205/headset-gamer-razer-blackshark-v3-x-hyperspeed-sem-fio-drivers-50mm-preto-rz04-05420100_1784752384_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Razer",
+"modelo_ui": "RZ0405420400",
+"nome_loja": "Headset Gamer Razer BlackShark V3 X HyperSpeed, Sem Fio, Drivers 50mm, PS5, Preto - RZ04-05420400",
+"ean": "8887910061398",
+"imagem": "http://images6.kabum.com.br/produtos/fotos/999206/headset-sem-fio-razer-blackshark-v3-x-hyperspeed-playstation-drivers-50mm-preto-rz04-05420400_1776966189_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Razer",
+"modelo_ui": "RZ0405420200",
+"nome_loja": "Headset Gamer Sem Fio Razer BlackShark V3 X HyperSpeed, Drivers 50mm, Preto - RZ04-05420200",
+"ean": "8887910061367",
+"imagem": "http://images7.kabum.com.br/produtos/fotos/999207/headset-gamer-sem-fio-razer-blackshark-v3-x-hyperspeed-drivers-50mm-preto-rz04-05420200_1784839177_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Razer",
+"modelo_ui": "RZ0405350100",
+"nome_loja": "Headset Gamer Razer Kraken Kitty V3 X, RGB Chroma, Iluminação nas Orelhas, USB, Quartz - RZ04-05350100",
+"ean": "8887910061107",
+"imagem": "http://images8.kabum.com.br/produtos/fotos/999208/headset-gamer-razer-kraken-kitty-v3-x-rgb-chroma-iluminacao-nas-orelhas-usb-quartz-rz04-05350100_1776968219_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Razer",
+"modelo_ui": "RZ0405350300",
+"nome_loja": "Headset Gamer Razer Kraken Kitty V3 X, RGB Chroma, Iluminação nas Orelhas, USB, Branco - RZ04-05350300",
+"ean": "8887910061145",
+"imagem": "http://images9.kabum.com.br/produtos/fotos/999209/headset-gamer-razer-kraken-kitty-v3-x-rgb-chroma-iluminacao-nas-orelhas-usb-branco-rz04-05350300_1777396955_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Razer",
+"modelo_ui": "RZ0405350200",
+"nome_loja": "Headset Gamer Razer Kraken Kitty V3 X, RGB Chroma, Iluminação nas Orelhas, USB, Preto - RZ04-05350200",
+"ean": "8887910061121",
+"imagem": "http://images0.kabum.com.br/produtos/fotos/999210/headset-gamer-razer-kraken-kitty-v3-x-rgb-chroma-iluminacao-nas-orelhas-usb-preto-rz04-05350200_1777395982_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Astro Gaming",
+"modelo_ui": "939002246",
+"nome_loja": "Headset Gamer Sem Fio Logitech G Astro A20 X LIGHTSPEED, Bluetooth, RGB LIGHTSYNC, PLAYSYNC AUDIO, PS5, Xbox, Switch e PC, Preto - 939-002246",
+"ean": "097855207968",
+"imagem": "http://images4.kabum.com.br/produtos/fotos/999554/headset-gamer-sem-fio-logitech-g-astro-a20-x-lightspeed-bluetooth-rgb-lightsync-playsync-audio-ps5-xbox-switch-e-pc-preto-939-002246_1781296606_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Astro Gaming",
+"modelo_ui": "939002252",
+"nome_loja": "Headset Gamer Sem Fio Logitech G Astro A20 X LIGHTSPEED, Bluetooth, RGB LIGHTSYNC, PLAYSYNC AUDIO, PS5, Xbox, Switch e PC, Branco - 939-002252",
+"ean": "097855208019",
+"imagem": "http://images5.kabum.com.br/produtos/fotos/999555/headset-gamer-sem-fio-logitech-g-astro-a20-x-lightspeed-bluetooth-rgb-lightsync-playsync-audio-ps5-xbox-switch-e-pc-branco-939-002252_1781297511_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Philco",
+"modelo_ui": "PFO09P",
+"nome_loja": "Fone de Ouvido Sem Fio Philco PFO09P, Bluetooth 5.4, Over-Ear, Preto - PFO09P",
+"ean": "7891356127458",
+"imagem": "http://images0.kabum.com.br/produtos/fotos/1003720/fone-de-ouvido-sem-fio-philco-pfo09p-bluetooth-5-4-over-ear-preto-pfo09p_1787323680_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Logitech G",
+"modelo_ui": "981001562",
+"nome_loja": "Headset Gamer Sem Fio Logitech G321 LIGHTSPEED, Bluetooth, Compatível com PC, PS4, PS5 e Nintendo Switch, Preto - 981-001562",
+"ean": "097855207449",
+"imagem": "http://images2.kabum.com.br/produtos/fotos/1003742/headset-gamer-sem-fio-logitech-g321-lightspeed-bluetooth-compativel-com-pc-ps4-ps5-e-nintendo-switch-preto-981-001562_1780672653_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Logitech G",
+"modelo_ui": "981001568",
+"nome_loja": "Headset Gamer Sem Fio Logitech G321 LIGHTSPEED, Bluetooth, Compatível com PC, PS4, PS5 e Nintendo Switch, Branco - 981-001568",
+"ean": "097855207456",
+"imagem": "http://images3.kabum.com.br/produtos/fotos/1003743/headset-gamer-sem-fio-logitech-g321-lightspeed-bluetooth-compativel-com-pc-ps4-ps5-e-nintendo-switch-branco-981-001568_1780672945_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Logitech G",
+"modelo_ui": "981001523",
+"nome_loja": "Headset Gamer Sem Fio Logitech G325 LIGHTSPEED, Bluetooth, Áudio 24 bits, Compatível com PC, PS4, PS5 e Nintendo Switch, Preto - 981-001523",
+"ean": "097855202727",
+"imagem": "http://images4.kabum.com.br/produtos/fotos/1003744/headset-gamer-sem-fio-logitech-g325-lightspeed-bluetooth-audio-24-bits-compativel-com-pc-ps4-ps5-e-nintendo-switch-preto-981-001523_1780670867_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Logitech G",
+"modelo_ui": "981001530",
+"nome_loja": "Headset Gamer Sem Fio Logitech G325 LIGHTSPEED, Bluetooth, Áudio 24 bits, Compatível com PC, PS4, PS5 e Nintendo Switch, Branco - 981-001530",
+"ean": "097855202758",
+"imagem": "http://images5.kabum.com.br/produtos/fotos/1003745/headset-gamer-sem-fio-logitech-g325-lightspeed-bluetooth-audio-24-bits-compativel-com-pc-ps4-ps5-e-nintendo-switch-branco-981-001530_1780671497_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "JBL",
+"modelo_ui": "JBLENDUPEAK4WHTBR2",
+"nome_loja": "Fone de Ouvido Esportivo TWS JBL Endurance Peak 4, Bluetooth, À Prova D'água, Branco - JBLENDUPEAK4WHTBR2",
+"ean": "1200130033414",
+"imagem": "http://images0.kabum.com.br/produtos/fotos/1004890/fone-de-ouvido-jbl-endurance-peak-4-tws-bluetooth-a-prova-d-agua-branco-jblendupeak4whtbr_1779727220_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "JBL",
+"modelo_ui": "28914169",
+"nome_loja": "Fone de Ouvido JBL Sense Lite, TWS, Bluetooth, Preto - JBLSENSELITEBLKBR",
+"ean": "1200130033520",
+"imagem": "http://images1.kabum.com.br/produtos/fotos/1004891/fone-de-ouvido-jbl-sense-lite-tws-bluetooth-preto-jblsenseliteblkbr_1779727555_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "JBL",
+"modelo_ui": "28914074",
+"nome_loja": "Fone de Ouvido JBL Tune 530C, On-Ear, Com Fio, USB-C, Preto - JBLT530CBLK",
+"ean": "1200130030055",
+"imagem": "http://images5.kabum.com.br/produtos/fotos/1004895/fone-de-ouvido-jbl-tune-530c-on-ear-com-fio-usb-c-preto-jblt530cblk_1779729841_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "JBL",
+"modelo_ui": "28914075",
+"nome_loja": "Fone de Ouvido On-Ear JBL Tune 530BT, Bluetooth, Bateria Longa Duração, Som Pure Bass, Preto - JBLT530BTBLKBR",
+"ean": "1200130033223",
+"imagem": "http://images6.kabum.com.br/produtos/fotos/1004896/fone-de-ouvido-jbl-tune-530bt-on-ear-bluetooth-preto-jblt530btblkbr_1779730271_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "JBL",
+"modelo_ui": "28914077",
+"nome_loja": "Fone de Ouvido JBL Tune 530BT, On-Ear, Bluetooth, Azul - JBLT530BTBLUBR",
+"ean": "1200130033247",
+"imagem": "http://images8.kabum.com.br/produtos/fotos/1004898/fone-de-ouvido-jbl-tune-530bt-on-ear-bluetooth-azul-jblt530btblubr_1779795537_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "JBL",
+"modelo_ui": "28914078",
+"nome_loja": "Fone de Ouvido On-Ear JBL Tune 530BT, Bluetooth, Bateria Longa DUração, Som Pure Bass, Bege - JBLT530BTBEGBR",
+"ean": "1200130033254",
+"imagem": "http://images9.kabum.com.br/produtos/fotos/1004899/fone-de-ouvido-jbl-tune-530bt-on-ear-bluetooth-bege-jblt530btbegbr_1779795728_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "JBL",
+"modelo_ui": "28914080",
+"nome_loja": "Fone de Ouvido Over-Ear JBL Tune 730BT, Bluetooth, Almofada Confortável, Preto - JBLT730BTBLKBR",
+"ean": "1200130034770",
+"imagem": "http://images1.kabum.com.br/produtos/fotos/1004901/fone-de-ouvido-jbl-tune-730bt-over-ear-bluetooth-preto-jblt730btblkbr_1779796171_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "JBL",
+"modelo_ui": "28914081",
+"nome_loja": "Fone de Ouvido Over-Ear JBL Tune 730BT, Bluetooth, Almofada Confortável, Branco - JBLT730BTWHTBR",
+"ean": "1200130034787",
+"imagem": "http://images2.kabum.com.br/produtos/fotos/1004902/fone-de-ouvido-jbl-tune-730bt-over-ear-bluetooth-branco-jblt730btwhtbr_1779796406_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "JBL",
+"modelo_ui": "28914104",
+"nome_loja": "Fone de Ouvido Over-Ear JBL Tune 780NC, Bluetooth com Cancelamento de Ruído ANC, Branco - JBLT780NCWHTBR",
+"ean": "1200130035937",
+"imagem": "http://images6.kabum.com.br/produtos/fotos/1004906/fone-de-ouvido-jbl-tune-780nc-over-ear-bluetooth-cancelamento-de-ruido-anc-branco-jblt780ncwhtbr_1779797380_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "JBL",
+"modelo_ui": "28914043",
+"nome_loja": "Fone de Ouvido Open-Ear JBL Soundgear Clips, Bluetooth, Design Aberto Leve, Cobre - JBLSNDGEARCLCOPBR",
+"ean": "1200130033544",
+"imagem": "http://images7.kabum.com.br/produtos/fotos/1004907/fone-de-ouvido-jbl-soundgear-clips-bluetooth-cobre-jblsndgearclcopbr_1779797697_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "JBL",
+"modelo_ui": "28914044",
+"nome_loja": "Fone de Ouvido Open-Ear JBL Soundgear Clips, Bluetooth, Design Aberto Leve, Preto - JBLSNDGEARCLBLKBR",
+"ean": "1200130033551",
+"imagem": "http://images8.kabum.com.br/produtos/fotos/1004908/fone-de-ouvido-jbl-soundgear-clips-bluetooth-preto-jblsndgearclblkbr_1779797765_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "JBL",
+"modelo_ui": "28914045",
+"nome_loja": "Fone de Ouvido Open-Ear JBL Soundgear Clips, Bluetooth, Design Aberto Leve, Branco - JBLSNDGEARCLWHTBR",
+"ean": "1200130033568",
+"imagem": "http://images9.kabum.com.br/produtos/fotos/1004909/fone-de-ouvido-jbl-soundgear-clips-bluetooth-branco-jblsndgearclwhtbr_1779797839_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Logitech",
+"modelo_ui": "981001504",
+"nome_loja": "Headset Sem Fio Logitech Zone Wireless 2 ES com Microfone Flip-to-mute, Cancelamento de ruído, Conexão Bluetooth, Grafite - 981-001504",
+"ean": "097855205025",
+"imagem": "http://images3.kabum.com.br/produtos/fotos/1005313/headset-sem-fio-logitech-zone-wireless-2-es-com-microfone-flip-to-mute-cancelamento-de-ruido-conexao-bluetooth-grafite-981-001504_1780314914_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Logitech",
+"modelo_ui": "981001596",
+"nome_loja": "Headset Sem Fio Logitech Zone Wireless 2 ES com Microfone Flip-to-mute, Cancelamento de ruído, Conexão Bluetooth, Branco - 981-001596",
+"ean": "097855207708",
+"imagem": "http://images4.kabum.com.br/produtos/fotos/1005314/headset-sem-fio-logitech-zone-wireless-2-es-com-microfone-flip-to-mute-cancelamento-de-ruido-conexao-bluetooth-branco-981-001596_1780315694_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Logitech",
+"modelo_ui": "981001597",
+"nome_loja": "Headset Sem Fio Logitech Zone Wireless 2 ES com Microfone Flip-to-mute, Cancelamento de ruído, Conexão Bluetooth, Rosa - 981-001597",
+"ean": "097855207715",
+"imagem": "http://images5.kabum.com.br/produtos/fotos/1005315/headset-sem-fio-logitech-zone-wireless-2-es-com-microfone-flip-to-mute-cancelamento-de-ruido-conexao-bluetooth-rosa-981-001597_1780316512_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Attack Shark",
+"modelo_ui": "L30PRO",
+"nome_loja": "Headset Gamer Sem Fio Attack Shark L30 Pro, Bluetooth, Som Surround, Preto - L30PRO",
+"ean": "6979033730205",
+"imagem": "http://images3.kabum.com.br/produtos/fotos/1020023/headset-gamer-sem-fio-attack-shark-l30-pro-bluetooth-som-surround-preto-l30pro_1784143015_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Attack Shark",
+"modelo_ui": "L30PRO",
+"nome_loja": "Headset Gamer Sem Fio Attack Shark L30 Pro, Bluetooth, Som Surround, Preto e Vermelho - L30PRO",
+"ean": "6979033730137",
+"imagem": "http://images4.kabum.com.br/produtos/fotos/1020024/headset-gamer-sem-fio-attack-shark-l30-pro-bluetooth-som-surround-preto-e-vermelho-l30pro_1784142753_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Attack Shark",
+"modelo_ui": "L30PRO",
+"nome_loja": "Headset Gamer Sem Fio Attack Shark L30 Pro, Bluetooth, Som Surround, Branco e Prata - L30PRO",
+"ean": "6979033730144",
+"imagem": "http://images5.kabum.com.br/produtos/fotos/1020025/headset-gamer-sem-fio-attack-shark-l30-pro-bluetooth-som-surround-branco-e-prata-l30pro_1784140379_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Attack Shark",
+"modelo_ui": "L80PRO",
+"nome_loja": "Headset Gamer Sem Fio Attack Shark L80 Pro, Bluetooth, Som Surround 7.1, Branco - L80PRO",
+"ean": "6972792470610",
+"imagem": "http://images7.kabum.com.br/produtos/fotos/1020027/headset-gamer-sem-fio-attack-shark-l80-pro-bluetooth-som-surround-7-1-branco-l80pro_1784138831_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Havit",
+"modelo_ui": "203012004099447",
+"nome_loja": "Headset Gamer Sem Fio Havit Fuxi-H8, Quad-Mode 2.4GHz, Bluetooth, USB, P3, Drivers 40mm, Som Surround, Preto - Fuxi-H8",
+"ean": "6939119039844",
+"imagem": "http://images9.kabum.com.br/produtos/fotos/1021189/headset-gamer-sem-fio-havit-fuxi-h8-quad-mode-2-4ghz-bluetooth-usb-p3-drivers-40mm-som-surround-preto-fuxi-h8_1792083889_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Havit",
+"modelo_ui": "2030120040100378",
+"nome_loja": "Headset Gamer Sem Fio Havit Fuxi-H8, Quad-Mode 2.4GHz, Bluetooth, USB, P3, Drivers 40mm, Som Surround, Branco - Fuxi-H8",
+"ean": "6939119043759",
+"imagem": "http://images0.kabum.com.br/produtos/fotos/1021190/headset-gamer-sem-fio-havit-fuxi-h8-quad-mode-2-4ghz-bluetooth-usb-p3-drivers-40mm-som-surround-branco-fuxi-h8_1793031134_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Havit",
+"modelo_ui": "HVGMHH2002DPROBKOCRE",
+"nome_loja": "Headset Gamer Sem Fio Havit H2002D Pro, Drivers 53mm, 2.4GHz, P3, Microfone Removível, Preto - HVGMH-H2002d PRO-BK+OC+RE",
+"ean": "6939119057558",
+"imagem": "http://images3.kabum.com.br/produtos/fotos/1021193/headset-gamer-havit-h2002d-pro-drivers-53mm-conexao-p3-microfone-removivel-preto-hvgmh-h2002d-pro-bk-oc-re_1793364456_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Havit",
+"modelo_ui": "HVGMHH2002DPROWG",
+"nome_loja": "Headset Gamer Sem Fio Havit H2002D Pro, Drivers 53mm, 2.4GHz, P3, Microfone Removível, Branco - HVGMH-H2002d PRO-WG",
+"ean": "6939119054854",
+"imagem": "http://images4.kabum.com.br/produtos/fotos/1021194/headset-gamer-havit-h2002d-pro-drivers-53mm-conexao-p3-microfone-removivel-branco-h2002d-pro_1793125328_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Havit",
+"modelo_ui": "203033000596937",
+"nome_loja": "Headset Gamer Sem Fio Havit Supernova-1 VENOM, Som Surround, Drivers 50mm, 2.4GHz, Bluetooth, Type-C, Branco - Supernova-1 (VENOM)",
+"ean": "6939119080358",
+"imagem": "http://images7.kabum.com.br/produtos/fotos/1021197/headset-gamer-havit-supernova-1-venom-som-surround-drivers-50mm-usb-e-p3-branco-supernova-1-venom-_1793031923_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Havit",
+"modelo_ui": "2030330005102874",
+"nome_loja": "Headset Gamer Sem Fio Havit Supernova-3 VENOM, Som Surround, Drivers 50mm, 2.4GHz, USB e P3, Branco - Supernova-3 (VENOM)",
+"ean": "6939119054342",
+"imagem": "http://images8.kabum.com.br/produtos/fotos/1021198/headset-gamer-havit-supernova-3-venom-som-surround-drivers-50mm-usb-e-p3-branco-supernova-3-venom-_1793292264_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Hyperx",
+"modelo_ui": "A59YZAA",
+"nome_loja": "Headset Gamer Sem Fio HyperX Cloud III S, DTS Headphone:X, Bateria até 120h, Preto - A59YZAA",
+"ean": "198415435590",
+"imagem": "http://images3.kabum.com.br/produtos/fotos/1023163/headset-gamer-sem-fio-hyperx-cloud-iii-s-dts-headphone-x-bateria-ate-120h-preto-a59yzaa_1777991356_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Hyperx",
+"modelo_ui": "A59Z0AA",
+"nome_loja": "Headset Gamer Sem Fio HyperX Cloud III S, DTS Headphone:X, Bateria até 120h, Preto e Vermelho - A59Z0AA",
+"ean": "198415435569",
+"imagem": "http://images4.kabum.com.br/produtos/fotos/1023164/headset-gamer-sem-fio-hyperx-cloud-iii-s-dts-headphone-x-bateria-ate-120h-preto-e-vermelho-a59z0aa_1782132691_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Hyperx",
+"modelo_ui": "AJ0T1AA",
+"nome_loja": "Headset Gamer Sem Fio HyperX Cloud Jet, Conexão 2.4GHz, Bluetooth, Microfone com Cancelamento de Ruído, Preto - AJ0T1AA",
+"ean": "198701202189",
+"imagem": "http://images5.kabum.com.br/produtos/fotos/1023165/headset-gamer-sem-fio-hyperx-cloud-jet-conexao-2-4ghz-bluetooth-microfone-com-cancelamento-de-ruido-preto-aj0t1aa_1781807490_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "JBL",
+"modelo_ui": "28913977",
+"nome_loja": "Fone de Ouvido Intra-auricular JBL C50HI, com Fio, com Microfone, Preto - JBLC50HIBLKE",
+"ean": "1200130022593",
+"imagem": "http://images6.kabum.com.br/produtos/fotos/929906/fone-de-ouvido-intra-auricular-jbl-c50hi-com-fio-com-microfone-preto-jblc50hiblke_1766066561_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Fortrek",
+"modelo_ui": "86950",
+"nome_loja": "Headset Gamer Fortrek Win, Driver 50mm, P3, USB, PC, PS4, PS5, Xbox Series, Switch, Mobile, Preto - 86950",
+"ean": "7898554609717",
+"imagem": "http://images8.kabum.com.br/produtos/fotos/1033258/headset-gamer-fortrek-win-driver-50mm-p3-usb-pc-ps4-ps5-xbox-series-switch-mobile-preto-86950_1781525072_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Razer",
+"modelo_ui": "RZ8503850100B3U1",
+"nome_loja": "Kit Gamer Razer Game on Mouse Deathadder Essential, 6400 DPI + Headset Kraken X Lite + Mouse Bungee V3 Chroma, Preto - RZ85-03850100-B3U1",
+"ean": "8887910063354",
+"imagem": "http://images3.kabum.com.br/produtos/fotos/937153/kit-gamer-razer-game-on-mouse-deathadder-essential-6400-dpi-headset-kraken-x-lite-mouse-bungee-v3-chroma-preto-rz85-03850100-b3u1_1772223001_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Havit",
+"modelo_ui": "FUXIH5DBLACKRED",
+"nome_loja": "Headset Gamer Havit Fuxi H5D RGB, Drivers 50mm, Conexão P3, Multiplataforma, Preto e Vermelho - Fuxi-H5D Black/Red",
+"ean": "06950676231038",
+"imagem": "http://images6.kabum.com.br/produtos/fotos/938476/headset-gamer-havit-fuxi-h5d-rgb-drivers-de-50mm-p3-multiplataforma-preto-e-vermelho-fuxi-h5d-black-red_1759527243_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Aiwa",
+"modelo_ui": "AWSHP03W",
+"nome_loja": "Headphone Bluetooth AIWA AWS-HP-03-W, Design Dobrável, Confortável com Microfone, Branco - AWS-HP-03-W",
+"ean": "7898578154989",
+"imagem": "http://images7.kabum.com.br/produtos/fotos/1040997/headphone-bluetooth-aiwa-aws-hp-03-w-design-dobravel-confortavel-com-microfone-branco-aws-hp-03-w_1794245625_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Rise Mode",
+"modelo_ui": "RMHSNV01FB",
+"nome_loja": "Headset Gamer Rise Mode Nova 01, Surround 7.1, Drivers de 40mm, Microfone Removível, USB, RGB, Preto - RM-HS-NV-01-FB",
+"ean": "7897133215769",
+"imagem": "http://images7.kabum.com.br/produtos/fotos/938727/headset-gamer-rise-mode-nova-01-7-1-surround-drivers-50mm-usb-preto-rm-hs-nv-01-fb_1785252855_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Rise Mode",
+"modelo_ui": "RMHSNV02FB",
+"nome_loja": "Headset Gamer Rise Mode Nova 02, Surround 7.1, Drivers de 40mm, Microfone Removível, USB, RGB, Preto, RM-HS-NV-02-FB",
+"ean": "7895584760555",
+"imagem": "http://images8.kabum.com.br/produtos/fotos/938728/headset-gamer-rise-mode-nova-02-drivers-53mm-p3-3-5mm-preto-rm-hs-nv-02-fb_1785253653_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Aiwa",
+"modelo_ui": "AWSHP05B",
+"nome_loja": "Headphone Bluetooth AIWA AWS-HP-05-B, Graves Potentes, Isolamento Acústico, Preto - AWS-HP-05-B",
+"ean": "7898578155634",
+"imagem": "http://images8.kabum.com.br/produtos/fotos/1040998/headphone-bluetooth-aiwa-aws-hp-05-b-graves-potentes-isolamento-acustico-preto-aws-hp-05-b_1794245265_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "JBL",
+"modelo_ui": "28914156",
+"nome_loja": "Headset Gamer JBL Quantum 250, Com Microfone, Branco - JBLQTUM250WHT",
+"ean": "1200130022166",
+"imagem": "http://images3.kabum.com.br/produtos/fotos/940133/headset-gamer-jbl-quantum-250-com-micicrofone-branco-jblqtum250wht_1762879450_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "GXTrust",
+"modelo_ui": "25557",
+"nome_loja": "Headset Gamer GXTrust 498P Forta Licenciado Oficial PS5, Áudio 3D, Drivers 50mm, P3, Rosa - 25557",
+"ean": "8713439255577",
+"imagem": "http://images3.kabum.com.br/produtos/fotos/1048333/headset-gamer-trust-forta-som-virtual-surround-5-1-drivers-50mm-p3-ps5-rosa-gxt498p_1795719916_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "GXTrust",
+"modelo_ui": "25556",
+"nome_loja": "Headset Gamer GXTrust 498B Forta Licenciado Oficial PS5, Áudio 3D, Drivers 50mm, P3, Azul - 25556",
+"ean": "8713439255560",
+"imagem": "http://images4.kabum.com.br/produtos/fotos/1048334/headset-gamer-trust-forta-som-virtual-surround-5-1-drivers-50mm-p3-ps5-azul-gxt498b_1795721578_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Logitech",
+"modelo_ui": "981001575",
+"nome_loja": "Headset Logitech H390, Controles de Áudio Integrado, Microfone com Redução de Ruído, USB-C, Preto - 981-001575",
+"ean": "097855205759",
+"imagem": "http://images3.kabum.com.br/produtos/fotos/944493/headset-logitech-h390-controles-de-audio-integrado-microfone-com-reducao-de-ruido-usb-c-preto-981-001575_1781529086_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Razer",
+"modelo_ui": "RZ0404730300R3M1",
+"nome_loja": "Headset Gamer Razer Kraken Kitty V2, Chroma RGB, Conexão USB, Gengar Edition - RZ04-04730300-R3M1",
+"ean": "8887910061756",
+"imagem": "http://images8.kabum.com.br/produtos/fotos/945758/headset-gamer-razer-kraken-kitty-v2-chroma-rgb-conexao-usb-gengar-edition-rz04-04730300-r3m1_1777385457_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "JBL",
+"modelo_ui": "28913994",
+"nome_loja": "Fone de Ouvido Intra-Auricular JBL Tune 110, com Fio e Microfone, Pure Bass, Preto - JBLT110BLKE",
+"ean": "1200130022722",
+"imagem": "http://images8.kabum.com.br/produtos/fotos/947298/fone-de-ouvido-intra-auricular-jbl-tune-110-com-fio-com-microfone-preto-jblt110blke_1766510821_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Fallen",
+"modelo_ui": "HE00062",
+"nome_loja": "Headset Gamer Sem Fio Fallen Morcego Pro Wireless, 7.1 Virtual, Surround, Bluetooth 5.2, Microfone Destacável, Preto - HE00062",
+"ean": "7908185704191",
+"imagem": "http://images4.kabum.com.br/produtos/fotos/949094/headset-gamer-fallen-morcego-pro-wireless-7-1-virtual-surround-bluetooth-5-2-microfone-destacavel-preto-he00062_1766502037_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Havit",
+"modelo_ui": "FUXIH3GREEN",
+"nome_loja": "Headset Gamer Sem Fio Havit Fuxi-H3, Drivers 40mm, Wireless, Bluetooth, USB-C e P2, Verde - Fuxi-H3 Green",
+"ean": "6939119055417",
+"imagem": "http://images0.kabum.com.br/produtos/fotos/1056600/headset-gamer-sem-fio-havit-fuxi-h3-drivers-40mm-wireless-bluetooth-usb-c-e-p2-verde-fuxi-h3-green_1793212934_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Havit",
+"modelo_ui": "FUXIH3PINK",
+"nome_loja": "Headset Gamer Sem Fio Havit Fuxi-H3, Drivers 40mm, Wireless, Bluetooth, USB-C e P2, Rosa - Fuxi-H3 Pink",
+"ean": "6939119055424",
+"imagem": "http://images1.kabum.com.br/produtos/fotos/1056601/headset-gamer-sem-fio-havit-fuxi-h3-drivers-40mm-wireless-bluetooth-usb-c-e-p2-rosa-fuxi-h3-pink_1793212411_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Havit",
+"modelo_ui": "HVH2002YGWHITE",
+"nome_loja": "Headset Gamer Sem Fio Havit HV-H2002YG, Drivers 50mm, Cancelamento de Ruído, Wireless, Bluetooth, USB-C e P2, Branco - HV-H2002YG White",
+"ean": "6939119039486",
+"imagem": "http://images3.kabum.com.br/produtos/fotos/1056603/headset-gamer-sem-fio-havit-hv-h2002yg-drivers-50mm-cancelamento-de-ruido-wireless-bluetooth-usb-c-e-p2-branco-hv-h2002yg-white_1793211677_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "JBL",
+"modelo_ui": "28914023",
+"nome_loja": "Fone de Ouvido Esportivo JBL Endurance Run 3, USB-C, À Prova de Suor, Branco - JBLENDURRUN3CWHT",
+"ean": "1200130027550",
+"imagem": "http://images6.kabum.com.br/produtos/fotos/952816/fone-de-ouvido-jbl-endurance-run-3-usb-c-branco-jblendurrun3cwht-_1766079953_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "JBL",
+"modelo_ui": "28914168",
+"nome_loja": "Fone de Ouvido JBL Endurance Zone, Intra-Auricular, Bluetooth, IPX7, Resistente à Água, Com Microfone, Preto - JBLENDUZONEBLKLBR",
+"ean": "1200130033391",
+"imagem": "http://images9.kabum.com.br/produtos/fotos/952819/fone-de-ouvido-jbl-endurance-run-3-bluetooth-preto-jblenduzoneblklbr_1766166744_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "JBL",
+"modelo_ui": "28914220",
+"nome_loja": "Fone de Ouvido Sem Fio JBL Live 780NC, Bluetooth, Cancelamento de Ruído, Champagne - JBLLIVE780NCCPGBR",
+"ean": "1200130038600",
+"imagem": "http://images6.kabum.com.br/produtos/fotos/1060746/fone-de-ouvido-sem-fio-jbl-live-780nc-bluetooth-cancelamento-de-ruido-champagne-jbllive780nccpgbr_1788964190_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "JBL",
+"modelo_ui": "28914175",
+"nome_loja": "Fone de Ouvido Sem Fio JBL Live Beam 4, True Wireless, Bluetooth, Recarregável, Resistente à Água, Preto - JBLLIVEBEAM4BLKBR2",
+"ean": "1200130035753",
+"imagem": "http://images7.kabum.com.br/produtos/fotos/1060747/fone-de-ouvido-sem-fio-jbl-live-beam-4-true-wireless-bluetooth-recarregavel-resistente-a-agua-preto-jbllivebeam4blkbr2_1787859474_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "JBL",
+"modelo_ui": "28914176",
+"nome_loja": "Fone de Ouvido Sem Fio JBL Live Beam 4, True Wireless, Bluetooth, Recarregável, Resistente à Água, Champagne - JBLLIVEBEAM4CPGBR2",
+"ean": "1200130035784",
+"imagem": "http://images8.kabum.com.br/produtos/fotos/1060748/fone-de-ouvido-sem-fio-jbl-live-beam-4-true-wireless-bluetooth-recarregavel-resistente-a-agua-champagne-jbllivebeam4cpgbr2_1787860480_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Aiwa",
+"modelo_ui": "AWSHP06S",
+"nome_loja": "Headphone Sem Fio Aiwa HP-06-S, Bluetooth, Cancelamento de Ruído ANC, ENC, Prata - AWS-HP-06-S",
+"ean": "7898578157072",
+"imagem": "http://images6.kabum.com.br/produtos/fotos/1065256/headphone-sem-fio-aiwa-hp-06-s-bluetooth-cancelamento-de-ruido-anc-enc-prata-aws-hp-06-s-_1789655234_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Aiwa",
+"modelo_ui": "AWSHP06S",
+"nome_loja": "Headphone Sem Fio Aiwa HP-06-DB, Bluetooth, Cancelamento de Ruído ANC, ENC, Azul - AWS-HP-06-DB",
+"ean": "7898578157065",
+"imagem": "http://images7.kabum.com.br/produtos/fotos/1065257/headphone-sem-fio-aiwa-hp-06-db-bluetooth-cancelamento-de-ruido-anc-enc-azul-aws-hp-06-db_1788465472_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "JBL",
+"modelo_ui": "28914211",
+"nome_loja": "Headset Gamer JBL Quantum 120, com Microfone, Roxo - JBLQTUM120PUR",
+"ean": "1200130036286",
+"imagem": "http://images7.kabum.com.br/produtos/fotos/1067187/headset-gamer-jbl-quantum-120-com-microfone-roxo-jblqtum120pur_1790703939_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "JBL",
+"modelo_ui": "28914209",
+"nome_loja": "Headset Gamer JBL Quantum 120, P2, Áudio Espacial, Microfone Removível, Preto - JBLQTUM120BLK",
+"ean": "1200130036262",
+"imagem": "http://images8.kabum.com.br/produtos/fotos/1067188/headset-gamer-jbl-quantum-120-p2-audio-espacial-microfone-removivel-coral-jblqtum120cor_1790613970_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "JBL",
+"modelo_ui": "28914210",
+"nome_loja": "Headset Gamer JBL Quantum 120, com Microfone, Gelo - JBLQTUM120ICE",
+"ean": "1200130036279",
+"imagem": "http://images9.kabum.com.br/produtos/fotos/1067189/headset-gamer-jbl-quantum-120-com-microfone-gelo-jblqtum120ice_1790704191_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Hyperx",
+"modelo_ui": "BS1T5AA",
+"nome_loja": "Headset Gamer HyperX Cloud Stinger 3, Drivers 50mm, P2 - Compatível com PC, PlayStation e Xbox, Preto - BS1T5AA",
+"ean": "199251514623",
+"imagem": "http://images6.kabum.com.br/produtos/fotos/1070746/headset-gamer-hyperx-cloud-stinger-3-drivers-50mm-p2-compativel-com-pc-playstation-e-xbox-preto-bs1t5aa_1791409324_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Apple",
+"modelo_ui": "MKFT4BZA",
+"nome_loja": "AirPods 5 Apple, Chip H2, Estojo de Recarga Sem Fio, Bluetooth 5.3, Branco - MKFT4BZ/A",
+"ean": "195951378589",
+"imagem": "http://images4.kabum.com.br/produtos/fotos/1072524/airpods-5-apple-estojo-de-recarga-sem-fio-bluetooth-5-3-mkft4bz-a_1789127860_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Apple",
+"modelo_ui": "MKFW4BZA",
+"nome_loja": "AirPods 5 Apple, Chip H2, Bluetooth 5.3, USB-C, Branco - MKFW4BZ/A",
+"ean": "195951378909",
+"imagem": "http://images5.kabum.com.br/produtos/fotos/1072525/airpods-5-apple-bluetooth-5-3-mkfw4bz-a_1789127573_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Logitech",
+"modelo_ui": "939002280",
+"nome_loja": "Headset Gamer Sem Fio Logitech G Astro A50 X LIGHTSPEED, Base Station, PRO-G GRAPHENE, Bluetooth, HDMI 2.1 Passthru, Vermelho - 939-002280",
+"ean": "097855215109",
+"imagem": "http://images4.kabum.com.br/produtos/fotos/1077194/headset-gamer-sem-fio-logitech-g-astro-a50-x-lightspeed-base-station-pro-g-graphene-bluetooth-hdmi-2-1-passthru-939-002280-vermelho_1793294928_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Logitech",
+"modelo_ui": "981001747",
+"nome_loja": "Headset Gamer Sem Fio Logitech G PRO X3 LIGHTSPEED, Microfone 48 kHz, Drivers de Grafeno 50 mm, Bluetooth, USB 3,5 mm, Branco - 981-001747",
+"ean": "097855213204",
+"imagem": "http://images8.kabum.com.br/produtos/fotos/1077198/headset-gamer-sem-fio-logitech-g-pro-x3-lightspeed-microfone-48-khz-drivers-de-grafeno-50-mm-bluetooth-usb-3-5-mm-branco-981-001747_1793365384_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Logitech",
+"modelo_ui": "981001755",
+"nome_loja": "Headset Gamer Sem Fio Logitech G PRO X3 LIGHTSPEED, Microfone 48 kHz, Drivers de Grafeno 50 mm, Bluetooth, USB, Magenta - 981-001755",
+"ean": "097855213228",
+"imagem": "http://images9.kabum.com.br/produtos/fotos/1077199/headset-gamer-sem-fio-logitech-g-pro-x3-lightspeed-microfone-48-khz-drivers-de-grafeno-50-mm-bluetooth-usb-magenta-981-001755_1793129246_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Havit",
+"modelo_ui": "HVH2232DWHITE",
+"nome_loja": "Headset Gamer Havit HV-H2232D, Drivers 50mm, RGB, P2 3.5mm e USB, Controle de Volume, Branco - HV-H2232D White",
+"ean": "6939119065652",
+"imagem": "http://images9.kabum.com.br/produtos/fotos/1080119/headset-gamer-havit-hv-h2232d-drivers-50mm-rgb-p2-3-5mm-e-usb-controle-de-volume-branco-hv-h2232d-white_1793305270_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "JBL",
+"modelo_ui": "28914085",
+"nome_loja": "Fone de Ouvido JBL Junior Free, True Wireless, Open-Ear, Kids, Bluetooth, com Limitador de Volume, Resistente à Água, Azul Esverdeado - JBLJRFREETELBR",
+"ean": "1200130047350",
+"imagem": "http://images2.kabum.com.br/produtos/fotos/1085182/fone-de-ouvido-infantil-jbl-junior-free-sem-fio-bluetooth-limite-de-volume-85db-azul-esverdeado-jbljrfreetelbr_1794484115_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "JBL",
+"modelo_ui": "28914086",
+"nome_loja": "Fone de Ouvido Infantil JBL Junior Free, Sem Fio, Bluetooth, Limite de Volume 85dB, Salmão - JBLJRFREEPEABR",
+"ean": "1200130047367",
+"imagem": "http://images3.kabum.com.br/produtos/fotos/1085183/fone-de-ouvido-infantil-jbl-junior-free-sem-fio-bluetooth-limite-de-volume-85db-salmao-jbljrfreepeabr_1794430618_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "GXTrust",
+"modelo_ui": "24715",
+"nome_loja": "Headset Gamer GXTrust 498 Forta Licenciado Oficial PS5, Áudio 3D, Drivers 50mm, P3, Preto - 24715",
+"ean": "8713439247152",
+"imagem": "http://images5.kabum.com.br/produtos/fotos/1087645/headset-gamer-trust-gxt-498-forta-drivers-50mm-p3-para-ps5-preto-gxt-498_1795720231_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+}
+]
+}

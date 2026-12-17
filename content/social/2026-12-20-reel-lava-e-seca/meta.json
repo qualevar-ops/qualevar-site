@@ -1,0 +1,36 @@
+{
+ "linha": 0,
+ "slug": "reel-lava-e-seca",
+ "data": "2026-12-20",
+ "hora": "19:00",
+ "serie": "Recursos que você talvez não precise",
+ "fixar": false,
+ "titulo": "Lava e seca vale a pena?",
+ "base": "instagram/reels/reel-lava-e-seca",
+ "arquivos": [
+  "reel.mp4",
+  "capa.jpg"
+ ],
+ "pin": null,
+ "capa": "capa.jpg",
+ "legendas": {
+  "instagram": "Lava e seca: para quem vale e para quem não vale. 👕\n\n🔗 Link na bio\n\n#qualevar #dicasdecompra #comprainteligente #comparativo #tecnologia #casa",
+  "facebook": "Lava e seca: para quem vale e para quem não vale. 👕\n\n👉 https://qualevar.com.br/lava-e-seca/?utm_source=facebook&utm_medium=social&utm_campaign=reel-lava-e-seca",
+  "pinterest": {
+   "titulo": "Lava e seca vale a pena?",
+   "descricao": "Lava e seca: para quem vale e para quem não vale. 👕",
+   "link": "https://qualevar.com.br/lava-e-seca/?utm_source=pinterest&utm_medium=social&utm_campaign=reel-lava-e-seca"
+  },
+  "youtube": {
+   "titulo": "Lava e seca vale a pena? #shorts",
+   "descricao": "Lava e seca: para quem vale e para quem não vale. 👕\n\nCompare no Qual Levar: https://qualevar.com.br/lava-e-seca/?utm_source=youtube&utm_medium=social&utm_campaign=reel-lava-e-seca\n\n#qualevar #dicasdecompra #comprainteligente #comparativo #tecnologia #casa"
+  }
+ },
+ "status": {
+  "instagram": "pendente",
+  "facebook": "pendente",
+  "youtube": "pendente"
+ },
+ "publicacoes": {},
+ "retirada": "2026-12-14"
+}

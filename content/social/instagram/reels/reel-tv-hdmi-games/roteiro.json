@@ -1,0 +1,38 @@
+{
+ "id": "reel-tv-hdmi-games",
+ "gancho": "PS5 na TV nova? *Confira isto*",
+ "duracao_s": 18.9,
+ "narrado": true,
+ "cenas": [
+  {
+   "foto": "sala-tv-moderna",
+   "texto": "PS5 na TV nova? *Confira isto*",
+   "fala": "Vai ligar o PS cinco na TV nova? Confira isto.",
+   "seg": 2.4
+  },
+  {
+   "foto": "sala-tv-minimal",
+   "texto": "1. Taxa *nativa* de 120 Hz",
+   "fala": "Primeiro: taxa nativa de cento e vinte hertz.",
+   "seg": 2.4
+  },
+  {
+   "foto": "sala-tv-clara",
+   "texto": "2. Entrada *HDMI 2.1*",
+   "fala": "Segundo: entrada HDMI dois ponto um.",
+   "seg": 2.4
+  },
+  {
+   "foto": "sala-tv-moderna",
+   "texto": "\"Motion rate\" *não é taxa nativa*",
+   "fala": "Motion rate é número de marketing. Não é taxa nativa.",
+   "seg": 2.8
+  },
+  {
+   "foto": "compra-celular",
+   "texto": "Filtre por *120 Hz nativo* no Qual Levar",
+   "fala": "No Qual Levar dá para filtrar por cento e vinte hertz nativo.",
+   "seg": 2.6
+  }
+ ]
+}

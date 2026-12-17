@@ -1,0 +1,36 @@
+{
+ "linha": 3,
+ "slug": "geladeira-estrelas-freezer",
+ "data": "2026-12-27",
+ "hora": "12:00",
+ "serie": "Não compre antes de saber disso",
+ "fixar": false,
+ "titulo": "As estrelas do freezer",
+ "base": "instagram/posts/geladeira-estrelas-freezer",
+ "arquivos": [
+  "slide-01.png",
+  "slide-02.png",
+  "slide-03.png"
+ ],
+ "pin": "slide-01.png",
+ "capa": null,
+ "legendas": {
+  "instagram": "O que significam as estrelas do freezer? ⭐ Faz diferença para quem congela comida por meses.\n\n🔗 Link na bio\n\n#qualevar #dicasdecompra #comprainteligente #comparativo #tecnologia #casa",
+  "facebook": "O que significam as estrelas do freezer? ⭐ Faz diferença para quem congela comida por meses.\n\n👉 https://qualevar.com.br/geladeiras/entenda/?utm_source=facebook&utm_medium=social&utm_campaign=geladeira-estrelas-freezer",
+  "pinterest": {
+   "titulo": "As estrelas do freezer",
+   "descricao": "O que significam as estrelas do freezer? ⭐ Faz diferença para quem congela comida por meses.",
+   "link": "https://qualevar.com.br/geladeiras/entenda/?utm_source=pinterest&utm_medium=social&utm_campaign=geladeira-estrelas-freezer"
+  },
+  "youtube": {
+   "titulo": "As estrelas do freezer #shorts",
+   "descricao": "O que significam as estrelas do freezer? ⭐ Faz diferença para quem congela comida por meses.\n\nCompare no Qual Levar: https://qualevar.com.br/geladeiras/entenda/?utm_source=youtube&utm_medium=social&utm_campaign=geladeira-estrelas-freezer\n\n#qualevar #dicasdecompra #comprainteligente #comparativo #tecnologia #casa"
+  }
+ },
+ "status": {
+  "instagram": "pendente",
+  "facebook": "pendente",
+  "pinterest": "pendente"
+ },
+ "publicacoes": {}
+}

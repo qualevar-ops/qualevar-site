@@ -1,0 +1,63 @@
+name: visual
+# Regressão visual do site publicado: abre as páginas em 9 larguras (360 a 2560 px) e falha se encontrar
+# rolagem horizontal, cards espremidos, conteúdo saindo dos cards, sobreposição ou imagens deformadas.
+# Roda depois de cada publicação (aplicar-pacote/promover), todo dia e sob demanda; guarda as capturas.
+on:
+  workflow_dispatch:
+    inputs:
+      alvo:
+        description: "producao ou previa"
+        default: "producao"
+  workflow_run:
+    workflows: ["aplicar-pacote", "promover"]
+    types: [completed]
+  schedule:
+    - cron: "41 10 * * *"
+permissions:
+  contents: read
+jobs:
+  visual:
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - name: Escolher o endereço
+        id: alvo
+        run: |
+          RAMO="${{ github.event.workflow_run.head_branch }}"
+          if [ "${{ github.event_name }}" = "workflow_run" ]; then
+            if [ "${{ github.event.workflow_run.name }}" = "promover" ] || [ "$RAMO" = "main" ]; then RAMO=main; fi
+          elif [ "${{ github.event.inputs.alvo }}" = "previa" ]; then RAMO=reformulacao; else RAMO=main; fi
+          if [ "$RAMO" = "main" ]; then echo "base=https://qualevar.com.br" >> $GITHUB_OUTPUT; else echo "base=https://reformulacao.qualevar.pages.dev" >> $GITHUB_OUTPUT; fi
+          echo "ramo=$RAMO" >> $GITHUB_OUTPUT
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ steps.alvo.outputs.ramo }}
+          fetch-depth: 2
+      - name: Esperar a publicação deste commit
+        run: |
+          V=$(git rev-parse HEAD | cut -c1-8); V2=$(git rev-parse HEAD~1 | cut -c1-8)
+          for i in $(seq 1 40); do
+            if curl -fsSL "${{ steps.alvo.outputs.base }}/?v=$RANDOM" | grep -Eq "v=($V|$V2)"; then echo "publicado: $V"; exit 0; fi
+            sleep 20
+          done
+          echo "a versão $V ainda não apareceu; seguindo com a que está no ar"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Instalar o Playwright
+        run: |
+          npm i --no-save playwright@1
+          npx playwright install --with-deps chromium
+      - name: Verificar
+        run: BASE="${{ steps.alvo.outputs.base }}" node tests/visual/verificar.mjs visual-out
+      - name: Resumo
+        if: always()
+        run: cat visual-out/relatorio.md >> $GITHUB_STEP_SUMMARY || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        continue-on-error: true
+        with:
+          name: capturas-${{ steps.alvo.outputs.ramo }}-${{ github.run_number }}
+          path: visual-out
+          retention-days: 3

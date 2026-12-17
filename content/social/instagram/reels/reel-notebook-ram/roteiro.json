@@ -1,0 +1,28 @@
+{
+ "id": "reel-notebook-ram",
+ "gancho": "Notebook: *8 ou 16 GB?*",
+ "duracao_s": 16.4,
+ "narrado": true,
+ "cenas": [
+  {
+   "ean": "198156745156",
+   "texto": "Notebook: *8 ou 16 GB?*",
+   "fala": "Notebook para estudar ou trabalhar: oito ou dezesseis gigas de memória?"
+  },
+  {
+   "ean": "198156745156",
+   "texto": "8 GB: *o básico*",
+   "fala": "Com oito, dá para o básico do dia a dia."
+  },
+  {
+   "ean": "4711474722379",
+   "texto": "16 GB: *sem travar*",
+   "fala": "Com muitas abas, reuniões e planilhas juntas, dezesseis evita travadas."
+  },
+  {
+   "foto": "compra-celular",
+   "texto": "Escolha pelo *seu uso*",
+   "fala": "Escolha pelo seu uso. Qual Levar, link na bio."
+  }
+ ]
+}

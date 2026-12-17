@@ -1,0 +1,1 @@
+{"name":"qualevar-coleta","private":true,"scripts":{"build":"echo 'sem etapa de build'","deploy":"wrangler deploy"},"devDependencies":{"wrangler":"^4"}}

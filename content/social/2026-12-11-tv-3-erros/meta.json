@@ -1,0 +1,44 @@
+{
+ "linha": 3,
+ "slug": "tv-3-erros",
+ "data": "2026-12-11",
+ "hora": "12:00",
+ "serie": "Não compre antes de saber disso",
+ "fixar": false,
+ "titulo": "3 erros ao escolher uma TV",
+ "base": "instagram/posts/tv-3-erros",
+ "arquivos": [
+  "slide-01.png",
+  "slide-02.png",
+  "slide-03.png",
+  "slide-04.png"
+ ],
+ "pin": "slide-01.png",
+ "capa": null,
+ "legendas": {
+  "instagram": "Três erros que fazem muita gente se arrepender da TV nova. 📺 Salve para consultar na hora da compra.\n\n🔗 Link na bio\n\n#qualevar #dicasdecompra #comprainteligente #comparativo #tecnologia #casa",
+  "facebook": "Três erros que fazem muita gente se arrepender da TV nova. 📺 Salve para consultar na hora da compra.\n\n👉 https://qualevar.com.br/televisores/?utm_source=facebook&utm_medium=social&utm_campaign=tv-3-erros",
+  "pinterest": {
+   "titulo": "3 erros ao escolher uma TV",
+   "descricao": "Três erros que fazem muita gente se arrepender da TV nova. 📺 Salve para consultar na hora da compra.",
+   "link": "https://qualevar.com.br/televisores/?utm_source=pinterest&utm_medium=social&utm_campaign=tv-3-erros"
+  },
+  "youtube": {
+   "titulo": "3 erros ao escolher uma TV #shorts",
+   "descricao": "Três erros que fazem muita gente se arrepender da TV nova. 📺 Salve para consultar na hora da compra.\n\nCompare no Qual Levar: https://qualevar.com.br/televisores/?utm_source=youtube&utm_medium=social&utm_campaign=tv-3-erros\n\n#qualevar #dicasdecompra #comprainteligente #comparativo #tecnologia #casa"
+  }
+ },
+ "status": {
+  "instagram": "publicado",
+  "facebook": "aguardando_credencial",
+  "pinterest": "aguardando_credencial"
+ },
+ "publicacoes": {
+  "instagram": {
+   "id": "18149672992585034",
+   "link": "https://www.instagram.com/p/Dg0IS18Dbus/",
+   "story": "18041509781904143",
+   "em": "2026-12-11T16:12:44.131Z"
+  }
+ }
+}

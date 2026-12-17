@@ -1,0 +1,30 @@
+name: catalogos
+# Catálogos de fontes abertas para categorias novas: Anatel (celulares, relógios) e Open Food Facts (creatina, whey).
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Coletar catálogos abertos
+        id: coleta
+        run: python3 scripts/catalogos.py
+        continue-on-error: true
+      - name: Gravar no ramo de origem
+        run: |
+          git config user.name qualevar-bot
+          git config user.email qualevar-bot@users.noreply.github.com
+          git add -A data/catalogos ops/catalogos-perfil.md
+          git commit -m "catalogos: Anatel e Open Food Facts ($(date -u +%F)) [CF-Pages-Skip]" || echo "sem mudancas"
+          git pull --rebase -X theirs origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+      - name: Sinalizar falha parcial
+        if: steps.coleta.outcome == 'failure'
+        run: exit 1

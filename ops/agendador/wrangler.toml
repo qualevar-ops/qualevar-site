@@ -1,0 +1,10 @@
+# Referência para quem preferir publicar pela linha de comando (wrangler deploy).
+# Pelo painel do Cloudflare: Workers & Pages > Create > Worker "qualevar-agendador", colar worker.js,
+# Settings > Triggers > Cron Triggers (os 5 abaixo) e Settings > Variables > Secret GH_TOKEN.
+name = "qualevar-agendador"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+[triggers]
+crons = ["5 15,17,19,22 * * *", "35 15,17,19,22 * * *", "49 14,21 * * *", "11 11,17,23 * * *", "23 9,15,21 * * *"]

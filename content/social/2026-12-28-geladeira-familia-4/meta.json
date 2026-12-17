@@ -1,0 +1,36 @@
+{
+ "linha": 3,
+ "slug": "geladeira-familia-4",
+ "data": "2026-12-28",
+ "hora": "12:00",
+ "serie": "O melhor para cada perfil",
+ "fixar": false,
+ "titulo": "Qual geladeira levar?",
+ "base": "instagram/posts/geladeira-familia-4",
+ "arquivos": [
+  "slide-01.png",
+  "slide-02.png",
+  "slide-03.png"
+ ],
+ "pin": "slide-01.png",
+ "capa": null,
+ "legendas": {
+  "instagram": "Geladeira para uma família de 4: o que olhar antes de comprar. 🧊 Salve para usar no dia da compra!\n\n🔗 Link na bio\n\n#qualevar #dicasdecompra #comprainteligente #comparativo #tecnologia #casa",
+  "facebook": "Geladeira para uma família de 4: o que olhar antes de comprar. 🧊 Salve para usar no dia da compra!\n\n👉 https://qualevar.com.br/geladeiras/?utm_source=facebook&utm_medium=social&utm_campaign=geladeira-familia-4",
+  "pinterest": {
+   "titulo": "Qual geladeira levar?",
+   "descricao": "Geladeira para uma família de 4: o que olhar antes de comprar. 🧊 Salve para usar no dia da compra!",
+   "link": "https://qualevar.com.br/geladeiras/?utm_source=pinterest&utm_medium=social&utm_campaign=geladeira-familia-4"
+  },
+  "youtube": {
+   "titulo": "Qual geladeira levar? #shorts",
+   "descricao": "Geladeira para uma família de 4: o que olhar antes de comprar. 🧊 Salve para usar no dia da compra!\n\nCompare no Qual Levar: https://qualevar.com.br/geladeiras/?utm_source=youtube&utm_medium=social&utm_campaign=geladeira-familia-4\n\n#qualevar #dicasdecompra #comprainteligente #comparativo #tecnologia #casa"
+  }
+ },
+ "status": {
+  "instagram": "pendente",
+  "facebook": "pendente",
+  "pinterest": "pendente"
+ },
+ "publicacoes": {}
+}

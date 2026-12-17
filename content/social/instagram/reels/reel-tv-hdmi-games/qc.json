@@ -1,0 +1,17 @@
+{
+ "gerado_em": "2026-12-15T10:26:23.298Z",
+ "slides": {
+  "capa": {
+   "erros": [
+    "contraste 1.0:1: \"Qual Levar\"",
+    "contraste 1.0:1: \"PS5 na TV nova? Confira isto\"",
+    "contraste 1.5:1: \"Confira isto\"",
+    "fora da área segura: \"Na dúvida, compare.\"",
+    "contraste 1.5:1: \"Na dúvida, compare.\""
+   ],
+   "avisos": [],
+   "corrigido": false,
+   "tentativas": 3
+  }
+ }
+}

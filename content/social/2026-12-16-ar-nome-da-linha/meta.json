@@ -1,0 +1,38 @@
+{
+ "linha": 3,
+ "slug": "ar-nome-da-linha",
+ "data": "2026-12-16",
+ "hora": "12:00",
+ "serie": "Mais caro é melhor?",
+ "fixar": false,
+ "titulo": "Nome da linha não é eficiência",
+ "base": "instagram/posts/ar-nome-da-linha",
+ "arquivos": [
+  "slide-01.png",
+  "slide-02.png",
+  "slide-03.png",
+  "slide-04.png"
+ ],
+ "pin": "slide-01.png",
+ "capa": null,
+ "legendas": {
+  "instagram": "WindFree, Dual Inverter, Color Adapt… nome de linha é posicionamento comercial. O consumo aparece num número da etiqueta do Inmetro. ❄️\n\n🔗 Link na bio\n\n#qualevar #dicasdecompra #comprainteligente #comparativo #tecnologia #casa",
+  "facebook": "WindFree, Dual Inverter, Color Adapt… nome de linha é posicionamento comercial. O consumo aparece num número da etiqueta do Inmetro. ❄️\n\n👉 https://qualevar.com.br/ar-condicionado/marcas/?utm_source=facebook&utm_medium=social&utm_campaign=ar-nome-da-linha",
+  "pinterest": {
+   "titulo": "Nome da linha não é eficiência",
+   "descricao": "WindFree, Dual Inverter, Color Adapt… nome de linha é posicionamento comercial. O consumo aparece num número da etiqueta do Inmetro. ❄️",
+   "link": "https://qualevar.com.br/ar-condicionado/marcas/?utm_source=pinterest&utm_medium=social&utm_campaign=ar-nome-da-linha"
+  },
+  "youtube": {
+   "titulo": "Nome da linha não é eficiência #shorts",
+   "descricao": "WindFree, Dual Inverter, Color Adapt… nome de linha é posicionamento comercial. O consumo aparece num número da etiqueta do Inmetro. ❄️\n\nCompare no Qual Levar: https://qualevar.com.br/ar-condicionado/marcas/?utm_source=youtube&utm_medium=social&utm_campaign=ar-nome-da-linha\n\n#qualevar #dicasdecompra #comprainteligente #comparativo #tecnologia #casa"
+  }
+ },
+ "status": {
+  "instagram": "pendente",
+  "facebook": "pendente",
+  "pinterest": "pendente"
+ },
+ "publicacoes": {},
+ "bloqueio": "controle visual: contraste 1.0:1: \"Qual Levar\"; contraste 1.0:1: \"Nome da linha não é eficiência\"; contraste 1.5:1: \"não é eficiência\""
+}

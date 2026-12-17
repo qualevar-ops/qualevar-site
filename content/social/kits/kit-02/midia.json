@@ -1,0 +1,61 @@
+{
+ "versao": 1,
+ "arquivos": {
+  "feed/03_comparativo_tv.envio.1080.jpg": {
+   "sha256": "91f3d2f4fcbcf0e10c7f91af874aabd925ccaced554f79ceaa15cca711d0fd6e",
+   "bytes": 538638,
+   "mime": "image/jpeg",
+   "src_sha256": "4e2576442d9964ee06f9435f82c8639a76acef2b6c61d8602e1367050cfe8846",
+   "w": 1080,
+   "h": 1350
+  },
+  "feed/01_ar_condicionado.envio.1080.jpg": {
+   "sha256": "1c8524763a5318c4478a4981db93b3138238e414e0b3348f413cdc7567ca7729",
+   "bytes": 545197,
+   "mime": "image/jpeg",
+   "src_sha256": "9d640f29d7a4c801f5d1565238435e6d46a9e4f2980aad65ef4fff43a2df0bd4",
+   "w": 1080,
+   "h": 1350
+  },
+  "feed/06_tv_sala.envio.1080.jpg": {
+   "sha256": "2ed283a5b2f5730e1a26d13b7ed4cdcbed08ca05b1dbf3c81be74714cdf5f3cf",
+   "bytes": 665775,
+   "mime": "image/jpeg",
+   "src_sha256": "7a56d678ac23c456b449677eafe7eace78e1fb16b68908a893c394b1a50f01ac",
+   "w": 1080,
+   "h": 1350
+  },
+  "feed/05_geladeira.envio.1080.jpg": {
+   "sha256": "90d3ce25a03f1f3c4e63031a7a2d0fa40f483eba254f9c78f69ff5d2d63ec4e9",
+   "bytes": 598360,
+   "mime": "image/jpeg",
+   "src_sha256": "31bbb6a85752b8f06f427ce23804f7b968f81b4c3977c4fb3395f192866d8868",
+   "w": 1080,
+   "h": 1350
+  },
+  "feed/04_pixels.envio.1080.jpg": {
+   "sha256": "9098046b094033d4db8bfd5efcd8cdb435041b07a02518040e632bd8aef0f4fd",
+   "bytes": 788073,
+   "mime": "image/jpeg",
+   "src_sha256": "6c7a82b49da4986a8759fe1905a21596b525dd302e7a959e95d9e3307742d637",
+   "w": 1080,
+   "h": 1350
+  },
+  "feed/02_lavadora.envio.1080.jpg": {
+   "sha256": "883ada7b3e86e971e1d58aef9f4f297d7300512660a72da6aceea3e8e0e63516",
+   "bytes": 636043,
+   "mime": "image/jpeg",
+   "src_sha256": "7408f7fd1a389297e44edfc72ef3297f8074e38fcb0004d707ab41ee2798b616",
+   "w": 1080,
+   "h": 1350
+  }
+ },
+ "publicos": {
+  "feed/03_comparativo_tv.envio.1080.jpg": "kits/kit-02/feed/03_comparativo_tv.envio.1080.91f3d2f4fcbc.jpg",
+  "feed/01_ar_condicionado.envio.1080.jpg": "kits/kit-02/feed/01_ar_condicionado.envio.1080.1c8524763a53.jpg",
+  "feed/06_tv_sala.envio.1080.jpg": "kits/kit-02/feed/06_tv_sala.envio.1080.2ed283a5b2f5.jpg",
+  "feed/05_geladeira.envio.1080.jpg": "kits/kit-02/feed/05_geladeira.envio.1080.90d3ce25a03f.jpg",
+  "feed/04_pixels.envio.1080.jpg": "kits/kit-02/feed/04_pixels.envio.1080.9098046b0940.jpg",
+  "feed/02_lavadora.envio.1080.jpg": "kits/kit-02/feed/02_lavadora.envio.1080.883ada7b3e86.jpg"
+ }
+}

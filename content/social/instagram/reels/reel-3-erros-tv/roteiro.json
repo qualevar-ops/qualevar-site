@@ -1,0 +1,33 @@
+{
+ "id": "reel-3-erros-tv",
+ "gancho": "3 erros ao comprar *TV*",
+ "duracao_s": 19.9,
+ "narrado": true,
+ "cenas": [
+  {
+   "foto": "sala-tv-moderna",
+   "texto": "3 erros ao comprar *TV*",
+   "fala": "Três erros que fazem você se arrepender da TV nova."
+  },
+  {
+   "foto": "sala-tv-clara",
+   "texto": "1. Não medir *a distância*",
+   "fala": "Um: escolher o tamanho sem medir a distância do sofá."
+  },
+  {
+   "foto": "sala-tv-minimal",
+   "texto": "2. Cair nos *Hz efetivos*",
+   "fala": "Dois: confiar em hertz efetivos. O que vale é a taxa nativa."
+  },
+  {
+   "foto": "sala-tv-moderna",
+   "texto": "3. Pagar por *8K*",
+   "fala": "Três: pagar por oito K. Quase não existe conteúdo."
+  },
+  {
+   "foto": "compra-celular",
+   "texto": "Acerte de primeira: *Qual Levar*",
+   "fala": "Acerte de primeira com o Qual Levar. Link na bio."
+  }
+ ]
+}

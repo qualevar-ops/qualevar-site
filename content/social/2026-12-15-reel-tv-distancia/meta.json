@@ -1,0 +1,35 @@
+{
+ "linha": 3,
+ "slug": "reel-tv-distancia",
+ "data": "2026-12-15",
+ "hora": "19:00",
+ "serie": "Antes de comprar",
+ "fixar": false,
+ "titulo": "Sua TV está do tamanho certo?",
+ "base": "instagram/reels/reel-tv-distancia",
+ "arquivos": [
+  "reel.mp4",
+  "capa.jpg"
+ ],
+ "pin": null,
+ "capa": "capa.jpg",
+ "legendas": {
+  "instagram": "Tamanho de TV não é gosto: é distância. Para 4K, uma faixa confortável fica entre tamanho÷33 e tamanho÷24 (em metros). Nas páginas de cada tamanho no site tem a conta pronta. 📺\n\n🔗 Link na bio\n\n#qualevar #smarttv #dicasdecompra #casa #televisao",
+  "facebook": "Tamanho de TV não é gosto: é distância. Para 4K, uma faixa confortável fica entre tamanho÷33 e tamanho÷24 (em metros). Nas páginas de cada tamanho no site tem a conta pronta. 📺\n\n👉 https://qualevar.com.br/televisores/?utm_source=facebook&utm_medium=social&utm_campaign=reel-tv-distancia",
+  "pinterest": {
+   "titulo": "Sua TV está do tamanho certo?",
+   "descricao": "Tamanho de TV não é gosto: é distância. Para 4K, uma faixa confortável fica entre tamanho÷33 e tamanho÷24 (em metros). Nas páginas de cada tamanho no site tem a conta pronta. 📺",
+   "link": "https://qualevar.com.br/televisores/?utm_source=pinterest&utm_medium=social&utm_campaign=reel-tv-distancia"
+  },
+  "youtube": {
+   "titulo": "Sua TV está do tamanho certo? #shorts",
+   "descricao": "Tamanho de TV não é gosto: é distância. Para 4K, uma faixa confortável fica entre tamanho÷33 e tamanho÷24 (em metros). Nas páginas de cada tamanho no site tem a conta pronta. 📺\n\nCompare no Qual Levar: https://qualevar.com.br/televisores/?utm_source=youtube&utm_medium=social&utm_campaign=reel-tv-distancia\n\n#qualevar #smarttv #dicasdecompra #casa #televisao"
+  }
+ },
+ "status": {
+  "instagram": "pendente",
+  "facebook": "pendente",
+  "youtube": "pendente"
+ },
+ "publicacoes": {}
+}

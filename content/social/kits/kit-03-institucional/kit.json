@@ -1,0 +1,156 @@
+{
+ "id": "kit-03-institucional",
+ "reprovado": false,
+ "calendario": true,
+ "recebido_em": "2026-12-16T11:11:27.813Z",
+ "aprovacao": {
+  "aprovado_em": "2026-12-16",
+  "inicio": null
+ },
+ "prioridade": {
+  "fixar": true
+ },
+ "pecas": [
+  {
+   "n": 1,
+   "dia_relativo": 1,
+   "formato": "feed",
+   "arquivos": [
+    "feed/01/slide-01.png",
+    "feed/01/slide-02.png",
+    "feed/01/slide-03.png",
+    "feed/01/slide-04.png",
+    "feed/01/slide-05.png"
+   ],
+   "legenda": "Comprar bem é saber escolher. O Qual Levar ajuda você a entender tecnologias, comparar produtos e consultar ofertas disponíveis antes de decidir. Conheça nosso guia independente de compras. Acesse pelo link da bio. #QualLevar #CompraConsciente",
+   "hashtags": "",
+   "data_fixa": "2026-12-16",
+   "hora_fixa": "12:00",
+   "envio_videos": {},
+   "arquivos_envio": [
+    "feed/01/slide-01.envio.1080.jpg",
+    "feed/01/slide-02.envio.1080.jpg",
+    "feed/01/slide-03.envio.1080.jpg",
+    "feed/01/slide-04.envio.1080.jpg",
+    "feed/01/slide-05.envio.1080.jpg"
+   ],
+   "validacao": {
+    "erros": [],
+    "avisos": [
+     "feed/01/slide-01.png: PNG 1080×1350; versão de envio em JPEG 1080×1350 (mesma arte, só redimensionada)",
+     "feed/01/slide-02.png: PNG 1080×1350; versão de envio em JPEG 1080×1350 (mesma arte, só redimensionada)",
+     "feed/01/slide-03.png: PNG 1080×1350; versão de envio em JPEG 1080×1350 (mesma arte, só redimensionada)",
+     "feed/01/slide-04.png: PNG 1080×1350; versão de envio em JPEG 1080×1350 (mesma arte, só redimensionada)",
+     "feed/01/slide-05.png: PNG 1080×1350; versão de envio em JPEG 1080×1350 (mesma arte, só redimensionada)"
+    ]
+   },
+   "status": "publicado",
+   "data": "2026-12-16",
+   "hora": "12:00",
+   "ig": {
+    "id": "18134310781841601",
+    "permalink": "https://www.instagram.com/p/DhA5Ysiicha/",
+    "publicado_em": "2026-12-16T15:12:12+0000"
+   },
+   "metricas": {},
+   "tentativas": 1
+  },
+  {
+   "n": 2,
+   "dia_relativo": 2,
+   "formato": "feed",
+   "arquivos": [
+    "feed/02/slide-01.png",
+    "feed/02/slide-02.png",
+    "feed/02/slide-03.png",
+    "feed/02/slide-04.png",
+    "feed/02/slide-05.png",
+    "feed/02/slide-06.png"
+   ],
+   "legenda": "Não sabe por onde começar? Escolha uma categoria, entenda o que importa para sua rotina, compare modelos e consulte as ofertas disponíveis. Acesse o Qual Levar pelo link da bio. #QualLevar #GuiaDeCompras",
+   "hashtags": "",
+   "data_fixa": "2026-12-16",
+   "hora_fixa": "14:00",
+   "envio_videos": {},
+   "arquivos_envio": [
+    "feed/02/slide-01.envio.1080.jpg",
+    "feed/02/slide-02.envio.1080.jpg",
+    "feed/02/slide-03.envio.1080.jpg",
+    "feed/02/slide-04.envio.1080.jpg",
+    "feed/02/slide-05.envio.1080.jpg",
+    "feed/02/slide-06.envio.1080.jpg"
+   ],
+   "validacao": {
+    "erros": [],
+    "avisos": [
+     "feed/02/slide-01.png: PNG 1080×1350; versão de envio em JPEG 1080×1350 (mesma arte, só redimensionada)",
+     "feed/02/slide-02.png: PNG 1080×1350; versão de envio em JPEG 1080×1350 (mesma arte, só redimensionada)",
+     "feed/02/slide-03.png: PNG 1080×1350; versão de envio em JPEG 1080×1350 (mesma arte, só redimensionada)",
+     "feed/02/slide-04.png: PNG 1080×1350; versão de envio em JPEG 1080×1350 (mesma arte, só redimensionada)",
+     "feed/02/slide-05.png: PNG 1080×1350; versão de envio em JPEG 1080×1350 (mesma arte, só redimensionada)",
+     "feed/02/slide-06.png: PNG 1080×1350; versão de envio em JPEG 1080×1350 (mesma arte, só redimensionada)"
+    ]
+   },
+   "status": "publicado",
+   "data": "2026-12-16",
+   "hora": "14:00",
+   "ig": {
+    "id": "18103114286390820",
+    "permalink": "https://www.instagram.com/p/DhBGWROiQTR/",
+    "publicado_em": "2026-12-16T17:05:34+0000"
+   },
+   "metricas": {},
+   "tentativas": 1
+  },
+  {
+   "n": 3,
+   "dia_relativo": 3,
+   "formato": "feed",
+   "arquivos": [
+    "feed/03/slide-01.png",
+    "feed/03/slide-02.png",
+    "feed/03/slide-03.png",
+    "feed/03/slide-04.png",
+    "feed/03/slide-05.png"
+   ],
+   "legenda": "Sua escolha vem primeiro. Nenhuma loja paga posição no nosso ranking. Podemos receber comissões por compras realizadas pelos nossos links. Nosso compromisso é explicar as diferenças para ajudar você a decidir. Conheça nossa metodologia no site. #QualLevar #Transparência",
+   "hashtags": "",
+   "data_fixa": "2026-12-16",
+   "hora_fixa": "16:00",
+   "envio_videos": {},
+   "arquivos_envio": [
+    "feed/03/slide-01.envio.1080.jpg",
+    "feed/03/slide-02.envio.1080.jpg",
+    "feed/03/slide-03.envio.1080.jpg",
+    "feed/03/slide-04.envio.1080.jpg",
+    "feed/03/slide-05.envio.1080.jpg"
+   ],
+   "validacao": {
+    "erros": [],
+    "avisos": [
+     "feed/03/slide-01.png: PNG 1080×1350; versão de envio em JPEG 1080×1350 (mesma arte, só redimensionada)",
+     "feed/03/slide-02.png: PNG 1080×1350; versão de envio em JPEG 1080×1350 (mesma arte, só redimensionada)",
+     "feed/03/slide-03.png: PNG 1080×1350; versão de envio em JPEG 1080×1350 (mesma arte, só redimensionada)",
+     "feed/03/slide-04.png: PNG 1080×1350; versão de envio em JPEG 1080×1350 (mesma arte, só redimensionada)",
+     "feed/03/slide-05.png: PNG 1080×1350; versão de envio em JPEG 1080×1350 (mesma arte, só redimensionada)"
+    ]
+   },
+   "status": "publicado",
+   "data": "2026-12-16",
+   "hora": "16:00",
+   "ig": {
+    "id": "18650878576051767",
+    "permalink": "https://www.instagram.com/p/DhBUnogkVsN/",
+    "publicado_em": "2026-12-16T19:10:17+0000"
+   },
+   "metricas": {},
+   "tentativas": 1
+  }
+ ],
+ "resumo": {
+  "pecas": 3,
+  "erros": 0,
+  "avisos": 16,
+  "dias_repetidos": []
+ }
+}

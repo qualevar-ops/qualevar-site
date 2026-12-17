@@ -1,0 +1,5 @@
+aw_deep_link,product_name,aw_product_id,merchant_product_id,merchant_image_url,aw_image_url,large_image,merchant_name,merchant_id,merchant_product_category_path,category_name,search_price,currency,product_price_old,rrp_price,in_stock,stock_status,is_for_sale,last_updated,brand_name,model_number,mpn,product_model,ean,product_GTIN,condition,delivery_cost,data_feed_id
+https://www.awin1.com/pclick.php?p=1&a=3175996&m=17590,"Smart TV Samsung 55"" Neo QLED QN55QN90FAGXZD",1,A1,https://img.exemplo/a.jpg,,,Fastshop BR,17590,TVs > Smart TV,TV,"5.499,90",BRL,"6.999,00",,1,,1,2026-12-03 10:00:00,Samsung,QN55QN90FAGXZD,,,7892509123456,,new,0,1
+https://www.awin1.com/pclick.php?p=2&a=3175996&m=17665,Smart TV LG 65 UA8550,2,B2,,https://img.exemplo/b.jpg,,Carrefour BR,17665,Eletrônicos > TV,TV,3299.00,BRL,,,0,,1,2026-12-03 10:00:00,LG,65UA8550PSA,,,,,new,,2
+https://www.awin1.com/pclick.php?p=3&a=3175996&m=17729,Fone de ouvido XYZ,3,C3,,,,Kabum BR,17729,Áudio > Fones de ouvido,Audio,199.9,BRL,,,yes,,1,2026-12-03 10:00:00,Marca,XYZ123,,,,,new,,3
+http://inseguro.exemplo/x,Produto,4,D4,,,,Loja,1,,,10,BRL,,,1,,1,,M,,,,,,new,,4

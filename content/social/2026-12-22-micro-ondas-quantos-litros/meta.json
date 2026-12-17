@@ -1,0 +1,36 @@
+{
+ "linha": 3,
+ "slug": "micro-ondas-quantos-litros",
+ "data": "2026-12-22",
+ "hora": "12:00",
+ "serie": "Recursos que você talvez não precise",
+ "fixar": false,
+ "titulo": "Quantos litros você precisa?",
+ "base": "instagram/posts/micro-ondas-quantos-litros",
+ "arquivos": [
+  "slide-01.png",
+  "slide-02.png",
+  "slide-03.png"
+ ],
+ "pin": "slide-01.png",
+ "capa": null,
+ "legendas": {
+  "instagram": "Micro-ondas grande nem sempre é melhor. 🍽️ O tamanho certo depende do que você coloca dentro.\n\n🔗 Link na bio\n\n#qualevar #dicasdecompra #comprainteligente #comparativo #tecnologia #casa",
+  "facebook": "Micro-ondas grande nem sempre é melhor. 🍽️ O tamanho certo depende do que você coloca dentro.\n\n👉 https://qualevar.com.br/micro-ondas/escolher/?utm_source=facebook&utm_medium=social&utm_campaign=micro-ondas-quantos-litros",
+  "pinterest": {
+   "titulo": "Quantos litros você precisa?",
+   "descricao": "Micro-ondas grande nem sempre é melhor. 🍽️ O tamanho certo depende do que você coloca dentro.",
+   "link": "https://qualevar.com.br/micro-ondas/escolher/?utm_source=pinterest&utm_medium=social&utm_campaign=micro-ondas-quantos-litros"
+  },
+  "youtube": {
+   "titulo": "Quantos litros você precisa? #shorts",
+   "descricao": "Micro-ondas grande nem sempre é melhor. 🍽️ O tamanho certo depende do que você coloca dentro.\n\nCompare no Qual Levar: https://qualevar.com.br/micro-ondas/escolher/?utm_source=youtube&utm_medium=social&utm_campaign=micro-ondas-quantos-litros\n\n#qualevar #dicasdecompra #comprainteligente #comparativo #tecnologia #casa"
+  }
+ },
+ "status": {
+  "instagram": "pendente",
+  "facebook": "pendente",
+  "pinterest": "pendente"
+ },
+ "publicacoes": {}
+}

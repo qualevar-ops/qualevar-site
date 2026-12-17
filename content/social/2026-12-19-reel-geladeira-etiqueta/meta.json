@@ -1,0 +1,35 @@
+{
+ "linha": 3,
+ "slug": "reel-geladeira-etiqueta",
+ "data": "2026-12-19",
+ "hora": "19:00",
+ "serie": "Antes de comprar",
+ "fixar": false,
+ "titulo": "Mesmo tamanho, conta diferente",
+ "base": "instagram/reels/reel-geladeira-etiqueta",
+ "arquivos": [
+  "reel.mp4",
+  "capa.jpg"
+ ],
+ "pin": null,
+ "capa": "capa.jpg",
+ "legendas": {
+  "instagram": "Duas geladeiras do mesmo tamanho podem gastar bem diferente. A etiqueta do Inmetro mostra o consumo em kWh por mês: compare esse número, não só a letra da classe. 🧊\n\n🔗 Link na bio\n\n#qualevar #geladeira #contadeluz #economiadeenergia #casa",
+  "facebook": "Duas geladeiras do mesmo tamanho podem gastar bem diferente. A etiqueta do Inmetro mostra o consumo em kWh por mês: compare esse número, não só a letra da classe. 🧊\n\n👉 https://qualevar.com.br/geladeiras/?utm_source=facebook&utm_medium=social&utm_campaign=reel-geladeira-etiqueta",
+  "pinterest": {
+   "titulo": "Mesmo tamanho, conta diferente",
+   "descricao": "Duas geladeiras do mesmo tamanho podem gastar bem diferente. A etiqueta do Inmetro mostra o consumo em kWh por mês: compare esse número, não só a letra da classe. 🧊",
+   "link": "https://qualevar.com.br/geladeiras/?utm_source=pinterest&utm_medium=social&utm_campaign=reel-geladeira-etiqueta"
+  },
+  "youtube": {
+   "titulo": "Mesmo tamanho, conta diferente #shorts",
+   "descricao": "Duas geladeiras do mesmo tamanho podem gastar bem diferente. A etiqueta do Inmetro mostra o consumo em kWh por mês: compare esse número, não só a letra da classe. 🧊\n\nCompare no Qual Levar: https://qualevar.com.br/geladeiras/?utm_source=youtube&utm_medium=social&utm_campaign=reel-geladeira-etiqueta\n\n#qualevar #geladeira #contadeluz #economiadeenergia #casa"
+  }
+ },
+ "status": {
+  "instagram": "pendente",
+  "facebook": "pendente",
+  "youtube": "pendente"
+ },
+ "publicacoes": {}
+}

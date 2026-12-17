@@ -1,0 +1,43 @@
+{
+ "gerado_em": "2026-12-15T10:16:01.653Z",
+ "slides": {
+  "1": {
+   "erros": [
+    "contraste 1.0:1: \"Qual Levar\"",
+    "contraste 1.0:1: \"3 itens que o gamer confere\"",
+    "contraste 1.5:1: \"o gamer confere\"",
+    "contraste 1.5:1: \"Arraste para o lado →\""
+   ],
+   "avisos": [
+    "fonte de 24 px: \"1/4\"",
+    "fonte de 24 px: \"TV para videogame\""
+   ],
+   "corrigido": false,
+   "tentativas": 0
+  },
+  "2": {
+   "erros": [],
+   "avisos": [
+    "fonte de 24 px: \"2/4\""
+   ],
+   "corrigido": false,
+   "tentativas": 0
+  },
+  "3": {
+   "erros": [],
+   "avisos": [
+    "fonte de 24 px: \"3/4\""
+   ],
+   "corrigido": false,
+   "tentativas": 0
+  },
+  "4": {
+   "erros": [],
+   "avisos": [
+    "fonte de 24 px: \"4/4\""
+   ],
+   "corrigido": false,
+   "tentativas": 0
+  }
+ }
+}

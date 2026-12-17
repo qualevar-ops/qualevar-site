@@ -1,0 +1,3083 @@
+{
+"categoria": "tenis-corrida",
+"descricao": "Produtos vistos nos catálogos das lojas parceiras.",
+"produtos": [
+{
+"marca": "Nike",
+"modelo_ui": "056401IJN388",
+"nome_loja": "Tênis Nike Vomero 18 Masculino",
+"ean": "198488802589",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/056401IJ_887be420_6c51_41d0_a01f_8c74f12e28d5_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "09773651N428",
+"nome_loja": "Tênis Nike Air Zoom Pegasus 42 Masculino",
+"ean": "198729743756",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/09773651_305d39ae_f7a0_4372_bbc9_11312a1a7ca9_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "09769715N374",
+"nome_loja": "Tênis Nike Air Zoom Pegasus 42 Feminino",
+"ean": "198960937433",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/09769715_fb4fc5e7_cd8f_433f_a3b7_a4acb670e516_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "059366NIN376",
+"nome_loja": "Tênis Nike Vomero Plus Feminino",
+"ean": "198959502086",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/059366NI_2da6ebb7_eebb_4500_b638_ad10ee477457_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "097736IGN387",
+"nome_loja": "Tênis Nike Air Zoom Pegasus 42 Masculino",
+"ean": "198730398198",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/097736IG_b0b0703c_faf5_4e35_afcd_d161f3b51532_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "05936658N417",
+"nome_loja": "Tênis Nike Vomero Plus Feminino",
+"ean": "198959508668",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/05936658_a351e1bf_48ae_40b0_ba46_2469cb98deac_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "056401IIN372",
+"nome_loja": "Tênis Nike Vomero 18 Masculino",
+"ean": "197863393407",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/056401II_1db8a7f2_14a3_47ab_b7d9_1efb4479cf13_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "02939854N352",
+"nome_loja": "Tênis Nike Pegasus Plus Feminino",
+"ean": "197863028910",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/02939854_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "056357NDN358",
+"nome_loja": "Tênis Nike Air Zoom Pegasus 41 Premium Feminino",
+"ean": "197601528160",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/056357ND_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "09757851N341",
+"nome_loja": "Women's Air Pegasus 2005",
+"ean": "197862755305",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/09757851_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "058764A1N460",
+"nome_loja": "Tênis Nike Pegasus 41 Premium Masculino",
+"ean": "197600693418",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/058764A1_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "056401IKN370",
+"nome_loja": "Tênis Nike Vomero 18 Masculino",
+"ean": "197863392240",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/056401IK_854c798f_ba45_4792_9913_6e5a8afb3d38_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "05633551N451",
+"nome_loja": "Tênis Nike ZoomX VaporFly 3 Masculino",
+"ean": "197601790161",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/05633551_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "05843651N460",
+"nome_loja": "Tênis Nike ZoomX VaporFly 4 Masculino",
+"ean": "197863001678",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/05843651_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "058436P1N441",
+"nome_loja": "Tênis Nike ZoomX VaporFly 4 Masculino",
+"ean": "197863036090",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/058436P1_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "05844215N346",
+"nome_loja": "Tênis Nike ZoomX VaporFly 4 Feminino",
+"ean": "197863002644",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/05844215_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike Sportswear",
+"modelo_ui": "0816000LN348",
+"nome_loja": "Women's Air Pegasus 2005",
+"ean": "197859039104",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/0816000L_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "02987351N412",
+"nome_loja": "Tênis Nike Zoom Vomero 5 Masculino",
+"ean": "198480895022",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/02987351_4271bd3d_b144_484b_b7fb_66122453687d_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "06072552N357",
+"nome_loja": "Tênis Nike Vomero 18 Feminino",
+"ean": "198482079291",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/06072552_c9389724_7871_4ab9_8734_813a64248549_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "056401IEN413",
+"nome_loja": "Tênis Nike Vomero 18 Masculino",
+"ean": "198482083021",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/056401IE_acc94a3e_be13_4a04_937f_090c3c3aafd9_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "06072551N358",
+"nome_loja": "Tênis Nike Vomero 18 Feminino",
+"ean": "198482080372",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/06072551_52c06717_fd23_46d4_b78f_c8202071e89d_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "05843652N469",
+"nome_loja": "Tênis Nike ZoomX VaporFly 4 Masculino",
+"ean": "198486152419",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/05843652_48742d77_0710_405f_98d3_6135806eca18_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "05844251N348",
+"nome_loja": "Tênis Nike ZoomX VaporFly 4 Feminino",
+"ean": "198485470491",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/05844251_d9c0539f_395e_4766_a5f3_0bc699058f2c_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "05936651N346",
+"nome_loja": "Tênis Nike Vomero Plus Feminino",
+"ean": "198481417162",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/05936651_95678b0c_3211_4aec_aeea_92a4fff68a77_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "059366IDN345",
+"nome_loja": "Tênis Nike Vomero Plus Feminino",
+"ean": "198481502172",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/059366ID_5937feab_ca8e_42cd_b03f_e99c3f9c2c5d_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "059241IDN378",
+"nome_loja": "Tênis Nike Vomero Plus Masculino",
+"ean": "198481429349",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/059241ID_d8fd2398_7ff6_4032_8b8b_599570e607e9_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "0564010LN385",
+"nome_loja": "Tênis Nike Vomero 18 Masculino",
+"ean": "198481387366",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/0564010L_a632d2ae_87b0_485f_8273_b8c8d2943dab_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "060725IFN348",
+"nome_loja": "Tênis Nike Vomero 18 Feminino",
+"ean": "197863392752",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/060725IF_b3b73957_209a_492f_b1d9_9ed6adf96344_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "05936652N345",
+"nome_loja": "Tênis Nike Vomero Plus Feminino",
+"ean": "198483526473",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/05936652_9c0ca45c_93fb_4e5d_8694_a1002a5b013d_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "059366IEN344",
+"nome_loja": "Tênis Nike Vomero Plus Feminino",
+"ean": "198483531767",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/059366IE_c37f3525_b500_4ceb_a8f7_43adb44b578b_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "081337IDN375",
+"nome_loja": "Tênis Nike Vomero Plus Masculino",
+"ean": "198487146219",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/081337ID_8c85129f_c667_4879_9f41_544229de99a4_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "081429NXN349",
+"nome_loja": "Tênis Nike Vomero Plus SE Feminino",
+"ean": "198486278508",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/081429NX_fe2d48d6_ab8d_4270_a9fd_62e0c5d5ef97_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "06072553N349",
+"nome_loja": "Tênis Nike Vomero 18 Feminino",
+"ean": "198483665110",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/06072553_9b1136e0_421e_4579_96f2_fc1e38bb53f7_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "058442MTN349",
+"nome_loja": "Tênis Nike ZoomX VaporFly 4 Feminino",
+"ean": "198486779050",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/058442MT_6aabc33c_dc5a_464e_9fba_f3c0082a5497_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "06074151N370",
+"nome_loja": "Tênis Nike Vomero Plus Masculino",
+"ean": "198481574131",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/06074151_f42fc89a_1da0_4dcb_9b6c_29c860c4608f_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "081331IDN371",
+"nome_loja": "Tênis Nike Vomero Plus Masculino",
+"ean": "198487151916",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/081331ID_916b641e_3743_41bc_b467_e7b4a9459c98_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike Sportswear",
+"modelo_ui": "080098IDN372",
+"nome_loja": "Nike Zoom Vomero 5 SE Reflective",
+"ean": "198482394004",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/080098ID_e1b936c2_e338_4d11_91f0_82decfa8f5e6_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "081329IDN376",
+"nome_loja": "Tênis Nike Vomero 18 Masculino",
+"ean": "198487160406",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/081329ID_63bf1dd8_a2c7_4bcb_a3f0_0f95d45b6f3f_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "060725A1N341",
+"nome_loja": "Tênis Nike Vomero 18 Feminino",
+"ean": "198486942775",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/060725A1_39d1568f_b755_42ec_a2cb_c52ef08f05c8_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "056401MTN409",
+"nome_loja": "Tênis Nike Vomero 18 Masculino",
+"ean": "198486940900",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/056401MT_48241ee5_055c_408f_b745_160d1f41121c_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "056401NYN371",
+"nome_loja": "Tênis Nike Vomero 18 Masculino",
+"ean": "198486918961",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/056401NY_a5da797c_907d_41b3_bcdb_ea3dd9000ab3_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "060725IDN371",
+"nome_loja": "Tênis Nike Vomero 18 Feminino",
+"ean": "198486895446",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/060725ID_24c871ac_c0c9_4a25_a350_339664edc98c_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike Sportswear",
+"modelo_ui": "0068617TN389",
+"nome_loja": "Tênis Nike Zoom Vomero 5 Masculino",
+"ean": "192501310211",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/0068617T_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "081388NXN374",
+"nome_loja": "Tênis Nike Vomero Plus SE Masculino",
+"ean": "198487253658",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/081388NX_ed61a995_1af4_48b9_b098_ab9966fb0d58_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "081378NXN377",
+"nome_loja": "Tênis Nike ZoomX VaporFly 4 Masculino",
+"ean": "198487252408",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/081378NX_f4d3cce9_facb_4092_965c_b52a7bc0ce2f_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "05640156N373",
+"nome_loja": "Tênis Nike Vomero 18 Masculino",
+"ean": "198488028910",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/05640156_7c6f39bb_e26e_4220_805d_c9239a2abd65_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "060725A2N340",
+"nome_loja": "Tênis Nike Vomero 18 Feminino",
+"ean": "198487989120",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/060725A2_89d3c049_ff1e_426a_898b_fdc1c1cd1cfc_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "0962430LN358",
+"nome_loja": "Tênis Nike Vomero Plus SE Feminino",
+"ean": "198727675868",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/0962430L_4b41b499_6c5c_43c2_a3ab_ed9fc87e41c2_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "09692551N355",
+"nome_loja": "Tênis Nike Vomero Plus Feminino",
+"ean": "198487990966",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/09692551_94cb39bc_bd78_497e_a457_56274cd018a4_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "059366NEN349",
+"nome_loja": "Tênis Nike Vomero Plus Feminino",
+"ean": "198730560465",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/059366NE_8cf9676d_8483_400d_b051_3881be65bb8b_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "056401A1N392",
+"nome_loja": "Tênis Nike Vomero 18 Masculino",
+"ean": "198488006338",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/056401A1_49c42553_ebbc_4f1b_ab28_c31eeb30d1a6_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "058442A1N348",
+"nome_loja": "Tênis Nike ZoomX VaporFly 4 Feminino",
+"ean": "198726639144",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/058442A1_65576223_9700_418f_9e89_1cf8ccdb0a20_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "097255BPN341",
+"nome_loja": "Tênis Nike Vomero 18 SE Feminino",
+"ean": "198488056241",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/097255BP_c8f0019b_cfa0_4fac_b1a7_5b58856bad62_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "09704551N348",
+"nome_loja": "Tênis Nike Vomero 18 Feminino",
+"ean": "198487988154",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/09704551_bc631fa7_b740_43e3_81aa_50daec277f55_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "058442NDN342",
+"nome_loja": "Tênis Nike ZoomX VaporFly 4 Feminino",
+"ean": "198726696192",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/058442ND_b5c3da5f_8ba0_439e_9650_54b45d8d5022_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "060725P3N344",
+"nome_loja": "Tênis Nike Vomero 18 Feminino",
+"ean": "198487991116",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/060725P3_d493be59_9396_4824_a9ad_19d1ada0a8d8_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "096633IDN387",
+"nome_loja": "Tênis Nike Vomero 18 Realtree Masculino",
+"ean": "198726348930",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/096633ID_849e5b87_1141_4c31_94cb_68e1a2372728_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "06072557N345",
+"nome_loja": "Tênis Nike Vomero 18 Feminino",
+"ean": "198487997644",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/06072557_cee0f016_93a0_49f8_90e4_4b1595cc7aad_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "06072554N355",
+"nome_loja": "Tênis Nike Vomero 18 Feminino",
+"ean": "198729565815",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/06072554_210d7cf1_f5b2_4ae0_8250_c18d01e185ea_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "060725P2N345",
+"nome_loja": "Tênis Nike Vomero 18 Feminino",
+"ean": "198730406640",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/060725P2_94d6195f_66b9_4bc1_8ab7_0488bb543101_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "095488IDN375",
+"nome_loja": "Tênis Nike Vomero Plus Realtree Masculino",
+"ean": "198726363155",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/095488ID_e11bc32d_d9db_4afe_9091_4488aa28f590_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "094769NXN375",
+"nome_loja": "Tênis Nike ZoomX VaporFly 4 Premium Masculino",
+"ean": "198727662707",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/094769NX_60df4b2d_54f9_4543_a1e6_1dfe905e8355_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "059366NDN340",
+"nome_loja": "Tênis Nike Vomero Plus Feminino",
+"ean": "198729745873",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/059366ND_2648b57d_9e33_465c_9b12_6e1fde71c012_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "05924117N375",
+"nome_loja": "Tênis Nike Vomero Plus Masculino",
+"ean": "198729801425",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/05924117_84eef927_221a_42ee_b2e8_c3cc8863c24a_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "059241NYN372",
+"nome_loja": "Tênis Nike Vomero Plus Masculino",
+"ean": "198729851093",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/059241NY_52edf9b5_8129_4fb5_88fc_314de0148d64_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "059366IFN343",
+"nome_loja": "Tênis Nike Vomero Plus Feminino",
+"ean": "198729834256",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/059366IF_6b2a0e51_0b68_48ba_bdc8_b9cb2f80fdd4_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "0592410LN379",
+"nome_loja": "Tênis Nike Vomero Plus Masculino",
+"ean": "198729793416",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/0592410L_3f54e5c4_5e90_49e4_91e6_bc1c1f770208_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "059366P1N341",
+"nome_loja": "Tênis Nike Vomero Plus Feminino",
+"ean": "198730383576",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/059366P1_f9c4f190_d5c6_4f07_b64e_39d740a6b569_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "059366P4N355",
+"nome_loja": "Tênis Nike Vomero Plus Feminino",
+"ean": "198729785640",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/059366P4_dad9e3f5_af1c_462f_8d7b_34b2906e516c_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "09571815N372",
+"nome_loja": "Tênis Nike ZoomX VaporFly 4 Glam Masculino",
+"ean": "198487994353",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/09571815_83c55a36_3152_41dc_94f9_39a21be42b50_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "09675815N346",
+"nome_loja": "Tênis Nike ZoomX VaporFly 4 Glam Feminino",
+"ean": "198487988055",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/09675815_36a09df6_b314_4cea_8709_81b96c6448c0_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "059241IPN376",
+"nome_loja": "Tênis Nike Vomero Plus Masculino",
+"ean": "198959585355",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/059241IP_93b1bbb3_52c2_4af4_a4c3_da4969c68439_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "029991NXN343",
+"nome_loja": "Tênis Nike Pegasus Premium Feminino",
+"ean": "198729790262",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/029991NX_6d73b620_9e06_4ca7_992a_ae1a2c673591_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "0965840LN376",
+"nome_loja": "Tênis Nike Vomero 18 SE Masculino",
+"ean": "198727670450",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/0965840L_0534b706_7662_4c22_82e5_cdd7eaa79965_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "056401IHN373",
+"nome_loja": "Tênis Nike Vomero 18 Masculino",
+"ean": "198729834287",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/056401IH_4a66a4ec_3952_417e_97f8_42b9e2ea4c9a_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "0607255HN340",
+"nome_loja": "Tênis Nike Vomero 18 Feminino",
+"ean": "198959765160",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/0607255H_4a95a1e3_79d0_415d_b7bf_6381a0b6f233_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "0564017VN414",
+"nome_loja": "Tênis Nike Vomero 18 Masculino",
+"ean": "198959722811",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/0564017V_5dae4d6b_1bad_403e_a47c_f42395b3fb36_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "056401ISN372",
+"nome_loja": "Tênis Nike Vomero 18 Masculino",
+"ean": "198959504219",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/056401IS_9fec81d6_dcac_4a8b_bd6d_768ba941cd15_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "098751IDN362",
+"nome_loja": "Tênis Nike Vomero 18 SE Feminino",
+"ean": "198959514270",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/098751ID_e65efec6_a2be_447a_a624_6847abe80e7d_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "098753IDN353",
+"nome_loja": "Tênis Nike Vomero Plus SE Feminino",
+"ean": "198959515185",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/098753ID_b3b32e67_3889_4758_af04_f628fc2dfe44_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "058406MTN392",
+"nome_loja": "Tênis Nike ZoomX Streakfly 2",
+"ean": "198959743908",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/058406MT_bc979dd9_39e9_4a15_bca4_8a7f0468e3d6_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "09769759N354",
+"nome_loja": "Tênis Nike Air Zoom Pegasus 42 Feminino",
+"ean": "198960936856",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/09769759_c18a3689_8c07_49ba_8d3e_60f046bb4faa_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "0593665EN348",
+"nome_loja": "Tênis Nike Vomero Plus Feminino",
+"ean": "198959715196",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/0593665E_0826ff9c_ebbb_414e_9417_3ac0967707bc_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "104954IDN396",
+"nome_loja": "Tênis Nike Air Zoom Pegasus Premium 42 SE Masculino",
+"ean": "198963088774",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/104954ID_eaecf812_e38d_49fa_a4c4_2c0982f638ab_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "10493151N358",
+"nome_loja": "Tênis Nike Air Zoom Pegasus Premium 42 Feminino",
+"ean": "198963094430",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/10493151_b8fd3062_40c7_4a7d_bf9d_ac067abad36b_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike Sportswear",
+"modelo_ui": "10970915N361",
+"nome_loja": "Tênis Nike Zoom Vomero 5 Masculino",
+"ean": "198729047908",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/10970915_5e10c794_890b_4c2b_ba5a_762daf83d6f3_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "097736IMN381",
+"nome_loja": "Tênis Nike Air Zoom Pegasus 42 Masculino",
+"ean": "198960416488",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/097736IM_fde9d83c_a3be_491e_8eea_9da794ea6a2d_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "056401IRN380",
+"nome_loja": "Tênis Nike Vomero 18 Masculino",
+"ean": "198959716667",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/056401IR_fe30266b_6dfa_45b2_bbef_5da8e0ef81fe_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "10494351N360",
+"nome_loja": "Tênis Nike Vomero Plus Feminino",
+"ean": "198963092023",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/10494351_1afc5f9c_358f_4d3e_b0ca_5ee70c640e73_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "097736ION372",
+"nome_loja": "Tênis Nike Air Zoom Pegasus 42 Masculino",
+"ean": "198960370681",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/097736IO_895a1680_2f69_4d7c_94be_29b794ad92b8_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "110099IDN375",
+"nome_loja": "Tênis Nike ZoomX VaporFly 4 Masculino",
+"ean": "198959743731",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/110099ID_b4475c37_7f2e_4596_964a_724ab81bf9b3_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "058442NXN342",
+"nome_loja": "Tênis Nike ZoomX VaporFly 4 Feminino",
+"ean": "198959741713",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/058442NX_16b67bd8_07a7_4024_a94b_2c9512e6dfa9_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "105525IEN431",
+"nome_loja": "Tênis Nike Pegasus 42 EasyOn Masculino",
+"ean": "198959731554",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/105525IE_4014a795_5307_4169_90a7_538e6c68348d_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "0607255GN341",
+"nome_loja": "Tênis Nike Vomero 18 Feminino",
+"ean": "198959712706",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/0607255G_720ab326_8041_4c5d_8cb7_429f759a83dd_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "0564011AN376",
+"nome_loja": "Tênis Nike Vomero 18 Masculino",
+"ean": "198729803788",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/0564011A_04841398_0726_4fae_82b5_04d518470aa5_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "11009915N374",
+"nome_loja": "Tênis Nike ZoomX VaporFly 4 Masculino",
+"ean": "198959739314",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/11009915_b29360fb_8767_4292_884f_4e24a13780ec_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "080215IEN383",
+"nome_loja": "Tênis Nike Zoom Vomero 5 Feminino",
+"ean": "198487655551",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/080215IE_49441d2b_6c57_4734_9657_b347553fb15c_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "097736INN373",
+"nome_loja": "Tênis Nike Air Zoom Pegasus 42 Masculino",
+"ean": "198960420065",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/097736IN_88c5ad61_d189_484f_b7b1_8965940f36b3_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "09767151N378",
+"nome_loja": "Tênis Nike ZoomX VaporFly Next 4 Masculino",
+"ean": "198729815378",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/09767151_c6f96646_8bbf_45f3_a93c_0f55c76a25a4_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "02939856N350",
+"nome_loja": "Tênis Nike Pegasus Plus Feminino",
+"ean": "198729862884",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/02939856_eb53308e_baa3_4fa5_8644_fae2e5c1dff4_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "097798NXN347",
+"nome_loja": "Nike ACG Pegasus Trail Feminino",
+"ean": "198959908352",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/097798NX_1988816a_a813_4316_91ca_012f6b04bb94_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "080157NYN347",
+"nome_loja": "Tênis Nike Vomero Premium Feminino",
+"ean": "198965081919",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/080157NY_977d9820_92b0_4b7f_81f1_5734b7f7593c_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "097736IDN373",
+"nome_loja": "Tênis Nike Air Zoom Pegasus 42 Masculino",
+"ean": "198729823984",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/097736ID_90e4c91b_d158_454c_8f2e_85d5fbea86d2_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "097697MTN346",
+"nome_loja": "Tênis Nike Air Zoom Pegasus 42 Feminino",
+"ean": "198958995773",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/097697MT_f5497306_e5b9_45bd_9070_da2a9d19bdef_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "097736IEN389",
+"nome_loja": "Tênis Nike Air Zoom Pegasus 42 Masculino",
+"ean": "198729848222",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/097736IE_a9997347_7c57_460b_9127_07f96d898ddd_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "097697NDN349",
+"nome_loja": "Tênis Nike Air Zoom Pegasus 42 Feminino",
+"ean": "198729719348",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/097697ND_3172256f_b942_4f13_8b6b_7e74458e811a_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "097697IEN343",
+"nome_loja": "Tênis Nike Air Zoom Pegasus 42 Feminino",
+"ean": "198729792525",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/097697IE_3edac151_1477_447c_a994_1557de68f8de_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "097798IDN359",
+"nome_loja": "Nike ACG Pegasus Trail Feminino",
+"ean": "198730314808",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/097798ID_4a7304c7_18a1_4d94_8324_4377bdf426f5_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "106929IDN394",
+"nome_loja": "Tênis Nike Vomero 18 Masculino",
+"ean": "198729282521",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/106929ID_397748ce_37cf_4948_bf3c_9e4e5d5766cf_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "0564017UN378",
+"nome_loja": "Tênis Nike Vomero 18 Masculino",
+"ean": "198959371156",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/0564017U_f3b82c84_c63d_45b7_9c85_62cfdcc1ebe9_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "060725NXN345",
+"nome_loja": "Tênis Nike Vomero 18 Feminino",
+"ean": "198729730312",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/060725NX_4edff223_30a8_427c_9100_8f448936d93f_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "05843653N376",
+"nome_loja": "Tênis Nike ZoomX VaporFly 4 Masculino",
+"ean": "198729881694",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/05843653_3a38cbc3_3462_4e1f_9b25_bee7efe3c754_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "05640158N371",
+"nome_loja": "Tênis Nike Vomero 18 Masculino",
+"ean": "198729861160",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/05640158_76a25358_be34_4326_8379_336a56a1dc29_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "058436NXN372",
+"nome_loja": "Tênis Nike ZoomX VaporFly 4 Masculino",
+"ean": "198729878731",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/058436NX_ca72a69d_169d_4dd3_8f57_a2e53258d019_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "060725NDN352",
+"nome_loja": "Tênis Nike Vomero 18 Feminino",
+"ean": "198959504936",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/060725ND_5751e0e4_397a_48e8_974a_5b66cbc528b5_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "05844252N347",
+"nome_loja": "Tênis Nike ZoomX VaporFly 4 Feminino",
+"ean": "198729685636",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/05844252_96fe4e6f_9c32_4865_85bd_cad48d63cb99_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "09773652N397",
+"nome_loja": "Tênis Nike Air Zoom Pegasus 42 Masculino",
+"ean": "198729779809",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/09773652_19c05b94_420c_4ee7_a0e8_a6850c577900_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "0592415BN374",
+"nome_loja": "Tênis Nike Vomero Plus Masculino",
+"ean": "198959391871",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/0592415B_c5dd4235_7e3c_42a3_8072_a1b51d201bdc_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "0564015BN397",
+"nome_loja": "Tênis Nike Vomero 18 Masculino",
+"ean": "198959499188",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/0564015B_06200b2d_b630_4e8e_8387_96deeebbaff8_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "059241ION377",
+"nome_loja": "Tênis Nike Vomero Plus Masculino",
+"ean": "198959393752",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/059241IO_7d11a523_4db1_47a1_9569_69f9ef2a044b_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "097736ILN375",
+"nome_loja": "Tênis Nike Air Zoom Pegasus 42 Masculino",
+"ean": "198960660966",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/097736IL_50da5102_a1c8_46bb_9b67_98bc9a0dfade_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "0977360LN381",
+"nome_loja": "Tênis Nike Air Zoom Pegasus 42 Masculino",
+"ean": "198729728654",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/0977360L_9c790987_e55c_4a00_ae34_baecd1f6c9c7_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "09773657N385",
+"nome_loja": "Tênis Nike Air Zoom Pegasus 42 Masculino",
+"ean": "198960715000",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/09773657_be51312f_0af4_4434_92d1_303074a3031b_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "0593665CN371",
+"nome_loja": "Tênis Nike Vomero Plus Feminino",
+"ean": "198959373808",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/0593665C_e4b09047_451e_4a46_90ce_75e0107751b2_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "0593665DN363",
+"nome_loja": "Tênis Nike Vomero Plus Feminino",
+"ean": "198959533592",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/0593665D_30f9104a_a887_45c5_ae77_845609c28d71_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "097697NEN355",
+"nome_loja": "Tênis Nike Air Zoom Pegasus 42 Feminino",
+"ean": "198960930489",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/097697NE_e57199dd_3939_477f_ab96_de52d79e3594_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "09766851N374",
+"nome_loja": "Tênis Nike Vomero Plus Masculino",
+"ean": "198729880635",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/09766851_426f5336_bed4_4a54_a022_2445239f6c9f_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "06072516N355",
+"nome_loja": "Tênis Nike Vomero 18 Feminino",
+"ean": "198959510180",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/06072516_cd589108_b9f7_408a_a4d1_cfd3a3a93e8c_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "10555952N354",
+"nome_loja": "Tênis Nike Pegasus 42 EasyOn Feminino",
+"ean": "198959749351",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/10555952_d193c8ae_236b_4397_8e23_5ee6ff8cf67e_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "09769754N342",
+"nome_loja": "Tênis Nike Air Zoom Pegasus 42 Feminino",
+"ean": "198729732323",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/09769754_e1be97c2_f96f_49c6_9d98_0d63fe9cf9b1_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "10692451N376",
+"nome_loja": "Tênis Nike ZoomX Streakfly 2 Masculino",
+"ean": "198729869401",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/10692451_39966ed3_f2c8_4485_9b82_23ee514c33b2_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "107490IDN370",
+"nome_loja": "Tênis Nike Vomero 18 Masculino",
+"ean": "198967024686",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/107490ID_04a3ec78_59d6_4411_8518_0f3abf786690_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "09773951N371",
+"nome_loja": "Tênis Nike Vomero 18 Masculino",
+"ean": "198729718662",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/09773951_a1b0eafc_ca51_40f8_8973_0f1c8d7dbbcf_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "106930IDN376",
+"nome_loja": "Tênis Nike Air Zoom Pegasus 42 Masculino",
+"ean": "198729332790",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/106930ID_46bc7a61_c8eb_4441_b872_699df1dba422_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "080162BPN405",
+"nome_loja": "Tênis Nike Vomero Premium Masculino",
+"ean": "198966965331",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/080162BP_b7d3eef0_f538_40ad_b725_944949488148_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "080157IGN357",
+"nome_loja": "Tênis Nike Vomero Premium Feminino",
+"ean": "198960572436",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/080157IG_14021733_6177_4dce_b00f_d2f0c46ad285_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "080157IFN372",
+"nome_loja": "Tênis Nike Vomero Premium Feminino",
+"ean": "198960529843",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/080157IF_ab70f85d_2c0f_4fee_9e7d_50df07989c8e_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "080162IFN398",
+"nome_loja": "Tênis Nike Vomero Premium Masculino",
+"ean": "198967028806",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/080162IF_dd17cd01_66fd_48e9_95b5_54ab98a3a816_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "107466NDN392",
+"nome_loja": "Tênis Nike Air Zoom Pegasus 42 SE Feminino",
+"ean": "198966158962",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/107466ND_a7fe2c31_fa54_4520_b398_c09969146c43_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "107776IDN353",
+"nome_loja": "Tênis Nike Air Zoom Pegasus 42 Feminino",
+"ean": "198967051675",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/107776ID_eb303156_d311_47fb_b594_ed809f511937_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "107247P1N345",
+"nome_loja": "Tênis Nike Pegasus Plus 2 Feminino",
+"ean": "198966582569",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/107247P1_4b251140_c695_4b90_978e_741321e606e1_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "107247NXN344",
+"nome_loja": "Tênis Nike Pegasus Plus 2 Feminino",
+"ean": "198966694729",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/107247NX_c0c5d9a3_912e_4480_960e_f31857635f15_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "107247IFN347",
+"nome_loja": "Tênis Nike Pegasus Plus 2 Feminino",
+"ean": "198966749078",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/107247IF_18092b10_7859_4ce9_8488_90caae97d09d_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "10732515N383",
+"nome_loja": "Tênis Nike Pegasus Plus 2 Masculino",
+"ean": "198966754119",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/10732515_610981de_25dc_4859_838d_bb2cae25c4e1_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "107247IEN348",
+"nome_loja": "Tênis Nike Pegasus Plus 2 Feminino",
+"ean": "198966721104",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/107247IE_8ce601f8_6def_45cb_b430_dfc384ffd058_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "107247IDN349",
+"nome_loja": "Tênis Nike Pegasus Plus 2 Feminino",
+"ean": "198966684300",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/107247ID_0559e4b5_eeed_4fee_9ecd_f52952947ac4_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "10732552N384",
+"nome_loja": "Tênis Nike Pegasus Plus 2 Masculino",
+"ean": "198966703834",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/10732552_e2905c4e_5243_4487_b1ee_333f9299ca61_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "097813IEN387",
+"nome_loja": "Tênis Nike Pegasus Trail Masculino",
+"ean": "198966675872",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/097813IE_87730a4a_f5f0_45bf_ade3_a00c7892ece7_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "030034IPN377",
+"nome_loja": "Tênis Nike Pegasus Premium Masculino",
+"ean": "198966341074",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/030034IP_34b3b18e_0b27_4a8b_89f0_735a2b7185f8_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "107325P1N380",
+"nome_loja": "Tênis Nike Pegasus Plus 2 Masculino",
+"ean": "198966563117",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/107325P1_3111ff78_02a0_4a8b_9c29_3bb54e10d1de_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "107718IDN373",
+"nome_loja": "Tênis Nike Air Zoom Pegasus 42 Masculino",
+"ean": "198966987180",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/107718ID_dedef823_6564_4e7d_b1eb_3b49dc2674d4_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "030034ION392",
+"nome_loja": "Tênis Nike Pegasus Premium Masculino",
+"ean": "198967081382",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/030034IO_a58a7bf2_4898_46dc_a405_f74774c27719_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "0300347UN387",
+"nome_loja": "Tênis Nike Pegasus Premium Masculino",
+"ean": "198966310308",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/0300347U_f83af2a6_ef08_4ac1_9a32_094a818ec7f4_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "097697IFN373",
+"nome_loja": "Tênis Nike Air Zoom Pegasus 42 Feminino",
+"ean": "198966155633",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/097697IF_efda9533_04b5_4d43_8d29_f118f846f40f_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "097798NDN347",
+"nome_loja": "Nike ACG Pegasus Trail Feminino",
+"ean": "198966667983",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/097798ND_d0485096_ca44_475e_aef3_96a8a1c2dc70_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "1073250LN385",
+"nome_loja": "Tênis Nike Pegasus Plus 2 Masculino",
+"ean": "199778621446",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/1073250L_52c4a825_f70f_43fa_b92a_f13e51758f01_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "1073253XN384",
+"nome_loja": "Tênis Nike Pegasus Plus 2 Masculino",
+"ean": "199778620579",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/1073253X_7257144d_6d65_44fb_819d_d5029c9fa2db_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "107445IDN370",
+"nome_loja": "Tênis Nike Vomero Plus Masculino",
+"ean": "198966200500",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/107445ID_53b36fe3_129a_4bf8_8226_2018a8db6d6f_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "107792P1N340",
+"nome_loja": "Tênis Nike Pegasus 42 Premium Feminino",
+"ean": "198966995741",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/107792P1_1fc642b5_5cca_4d75_9c46_30afc972dd01_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "107325IEN376",
+"nome_loja": "Tênis Nike Pegasus Plus 2 Masculino",
+"ean": "198966713765",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/107325IE_081e8a4f_7514_4b7a_9239_7bdb168406a5_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "056401IQN374",
+"nome_loja": "Tênis Nike Vomero 18 Masculino",
+"ean": "198966903241",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/056401IQ_26f930b1_ce3b_466f_b72b_c1534932b26f_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "097697IGN341",
+"nome_loja": "Tênis Nike Air Zoom Pegasus 42 Feminino",
+"ean": "198966974005",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/097697IG_e234f284_8f32_44e8_96ea_63970972f262_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "107769IDN391",
+"nome_loja": "Tênis Nike Air Zoom Pegasus 42 Masculino",
+"ean": "198967038959",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/107769ID_0e9594f7_1401_4f50_808a_1fd9021f9197_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "05844253N346",
+"nome_loja": "Tênis Nike ZoomX VaporFly 4 Feminino",
+"ean": "198966164055",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/05844253_a93c943e_30c7_46b5_8c6e_4074eae110f0_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "104901IFN378",
+"nome_loja": "Tênis Nike ACG Pegasus Trail GTX Masculino",
+"ean": "198966676619",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/104901IF_a8ecc6a1_5031_485d_8971_4c20f56237ac_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "097736IFN395",
+"nome_loja": "Tênis Nike Air Zoom Pegasus 42 Masculino",
+"ean": "198967008778",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/097736IF_80052af1_0882_4869_a274_7d3fd38c19fb_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "097697IJN362",
+"nome_loja": "Tênis Nike Air Zoom Pegasus 42 Feminino",
+"ean": "198960930953",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/097697IJ_d178246c_1f11_4786_b7ae_b2cfb68780e9_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "03165751N341",
+"nome_loja": "Tênis Nike Vomero 5 Infantil",
+"ean": "197601052221",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/03165751_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "03108951N384",
+"nome_loja": "Tênis Nike Air Pegasus 2005",
+"ean": "197596256277",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/03108951_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "073017P1N412",
+"nome_loja": "Tênis Nike Air Zoom Pegasus 41 Masculino",
+"ean": "197593765239",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/073017P1_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "05860552N382",
+"nome_loja": "Tênis Nike Zoom Vomero 5 Feminino",
+"ean": "198481725540",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/05860552_e65771b3_f539_4c7d_9150_df9a0a505844_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "05949451N348",
+"nome_loja": "Tênis Nike Zoom Vomero 5 SE Feminino",
+"ean": "198481725700",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/05949451_4ffb9ac2_d327_4669_9a59_923476b3a89a_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "0595720LN376",
+"nome_loja": "Tênis Nike Pegasus Plus LV8 Masculino",
+"ean": "198482588335",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/0595720L_41d2e349_f5ad_42d0_a4f4_be3ca954ff95_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "061078IDN407",
+"nome_loja": "Tênis Nike Pegasus Premium",
+"ean": "198482077426",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/061078ID_b1ec8e13_14bc_4f55_a264_463babadc1b8_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "0250745A0346",
+"nome_loja": "Tênis Nike React Infinity Run FK 3 Feminino",
+"ean": "196604449977",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/0250745A_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "02650051N371",
+"nome_loja": "Tênis Nike Air Zoom Pegasus 40 PRM Feminino",
+"ean": "196609183968",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/02650051_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "022620IDN363",
+"nome_loja": "Tênis Nike Pegasus Turbo Feminino",
+"ean": "196151817571",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/022620ID_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "059366NIN383",
+"nome_loja": "Tênis Nike Vomero Plus Feminino",
+"ean": "198959403604",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/059366NI_2da6ebb7_eebb_4500_b638_ad10ee477457_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "09773651N411",
+"nome_loja": "Tênis Nike Air Zoom Pegasus 42 Masculino",
+"ean": "198729714718",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/09773651_305d39ae_f7a0_4372_bbc9_11312a1a7ca9_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "05936658N387",
+"nome_loja": "Tênis Nike Vomero Plus Feminino",
+"ean": "198959523784",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/05936658_a351e1bf_48ae_40b0_ba46_2469cb98deac_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Nike",
+"modelo_ui": "080162IEN429",
+"nome_loja": "Tênis Nike Vomero Premium Masculino - azul",
+"ean": "198967022330",
+"imagem": "https://imgnike-a.akamaihd.net/1500x1500/080162IE_bccb181e_cc9b_4683_8acd_c51c0f162fe4_bgclean.jpg",
+"lojas": [
+"Nike"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+}
+]
+}

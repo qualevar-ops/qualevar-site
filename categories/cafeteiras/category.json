@@ -1,0 +1,130 @@
+{
+  "id": "cafeteiras",
+  "nome": "Cafeteiras",
+  "nome_singular": "cafeteira",
+  "descricao": "Cafeteiras à venda no Brasil, com as características da ficha oficial do fabricante.",
+  "atributos": [
+    {
+      "id": "marca",
+      "label": "Marca",
+      "tipo": "texto",
+      "obrigatorio": true,
+      "origem": "fabricante"
+    },
+    {
+      "id": "modelo_ui",
+      "label": "Modelo",
+      "tipo": "texto",
+      "obrigatorio": true,
+      "origem": "fabricante"
+    },
+    {
+      "id": "tipo_br",
+      "label": "Tipo",
+      "tipo": "texto",
+      "obrigatorio_para_recomendar": true,
+      "origem": "fabricante"
+    },
+    {
+      "id": "entrada",
+      "label": "Café usado",
+      "tipo": "texto",
+      "origem": "fabricante"
+    },
+    {
+      "id": "pressao_bar",
+      "label": "Pressão",
+      "tipo": "numero",
+      "unidade": "bar",
+      "origem": "fabricante"
+    },
+    {
+      "id": "reservatorio_l",
+      "label": "Reservatório de água",
+      "tipo": "numero",
+      "unidade": "L",
+      "origem": "fabricante"
+    },
+    {
+      "id": "potencia_w",
+      "label": "Potência",
+      "tipo": "numero",
+      "unidade": "W",
+      "origem": "fabricante"
+    },
+    {
+      "id": "moedor",
+      "label": "Moedor embutido",
+      "tipo": "texto",
+      "origem": "fabricante"
+    },
+    {
+      "id": "leite",
+      "label": "Vaporizador de leite",
+      "tipo": "texto",
+      "origem": "fabricante"
+    },
+    {
+      "id": "xicaras",
+      "label": "Xícaras por vez",
+      "tipo": "numero",
+      "origem": "fabricante"
+    }
+  ],
+  "validacoes": [],
+  "variantes": {
+    "chave": [
+      "marca",
+      "modelo_ui"
+    ],
+    "exige_campos": [],
+    "prefixo_modelo_min": 99
+  },
+  "perfil": {
+    "icone": "cafeteira",
+    "titulo": "{marca} {nome_fabricante}",
+    "grupo": {
+      "campos": [
+        "tipo_br"
+      ]
+    },
+    "metrica": {
+      "campo": "adequacao",
+      "ordem": "desc",
+      "rotulo": "Indicação",
+      "unidade": "",
+      "explicacao": "adequação ao uso do dia a dia"
+    },
+    "desempate": [],
+    "consumo_kwh_ano": null,
+    "resumo": [
+      "tipo_br"
+    ],
+    "perguntas": [],
+    "termo_loja": "cafeteira {marca} {modelo}"
+  },
+  "fontes": [
+    {
+      "id": "open-icecat",
+      "nome": "Fichas oficiais dos fabricantes (Open Icecat), modelos com mercado Brasil",
+      "url": "https://icecat.biz",
+      "versao": "",
+      "data_referencia": "",
+      "coletado_em": "",
+      "metodo": "extração determinística da ficha técnica fornecida pelo fabricante ao Open Icecat (scripts/icecat.py)"
+    }
+  ],
+  "afiliados": [
+    "amazon",
+    "mercadolivre",
+    "magalu"
+  ],
+  "quality_gate": {
+    "min_produtos_recomendaveis": 40,
+    "min_marcas": 8,
+    "exige_verificacao_deterministica": true,
+    "max_idade_fonte_dias": 120,
+    "max_inconsistencias_pct": 5,
+    "min_completude_pct": 60
+  }
+}

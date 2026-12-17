@@ -1,0 +1,72 @@
+{
+ "data": "2026-12-07",
+ "periodo": {
+  "desde": "2026-12-01",
+  "ate": "2026-12-08"
+ },
+ "perfil": {
+  "usuario": "qualevar",
+  "seguidores": 3,
+  "seguindo": 14,
+  "publicacoes": 3
+ },
+ "semana": {
+  "alcance": null,
+  "visualizacoes": null,
+  "contas_engajadas": null,
+  "interacoes": null,
+  "visitas_perfil": null,
+  "cliques_site": null,
+  "seguir_deixar": null,
+  "alcance_seguidores": null,
+  "alcance_nao_seguidores": null
+ },
+ "publicacoes": [
+  {
+   "id": "18104268296688450",
+   "tipo": "FEED",
+   "link": "https://www.instagram.com/p/Dgqu-ztFzK8/",
+   "data": "2026-12-08T00:38:07+0000",
+   "legenda": "Passo a passo para comparar no Qual Levar: escolha a categoria, filtre pelo que importa e ",
+   "curtidas": 0,
+   "comentarios": 0,
+   "alcance": null,
+   "visualizacoes": null,
+   "salvamentos": null,
+   "compartilhamentos": null,
+   "interacoes": null
+  },
+  {
+   "id": "17889840429504370",
+   "tipo": "FEED",
+   "link": "https://www.instagram.com/p/Dgqu7nFlwOC/",
+   "data": "2026-12-08T00:37:41+0000",
+   "legenda": "Escolher bem não é escolher o mais caro nem o que tem mais recursos. É escolher o que serv",
+   "curtidas": 0,
+   "comentarios": 0,
+   "alcance": null,
+   "visualizacoes": null,
+   "salvamentos": null,
+   "compartilhamentos": null,
+   "interacoes": null
+  },
+  {
+   "id": "18098169296187663",
+   "tipo": "FEED",
+   "link": "https://www.instagram.com/p/Dgqu4Fnl___/",
+   "data": "2026-12-08T00:37:13+0000",
+   "legenda": "Muita opção, muita sigla, pouca clareza. O Qual Levar existe para isso: você conta como va",
+   "curtidas": 0,
+   "comentarios": 0,
+   "alcance": null,
+   "visualizacoes": null,
+   "salvamentos": null,
+   "compartilhamentos": null,
+   "interacoes": null
+  }
+ ],
+ "erros": [
+  "(#10) Application does not have permission for this action",
+  "(#10) Application does not have permission for this action"
+ ]
+}

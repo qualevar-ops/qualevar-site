@@ -1,0 +1,151 @@
+// Guias de compra: linguagem simples, resposta curta primeiro e detalhes em seções expansíveis.
+// Conhecimento geral sobre tecnologia; nenhum dado de produto inventado. Regras práticas são identificadas como tal.
+
+export const GUIAS = [
+  {
+    id: 'oled-qled-mini-led-ou-led', cat: 'televisores', titulo: 'OLED, QLED, Mini LED ou LED: qual a diferença?',
+    resumo: 'Entenda as tecnologias de tela e qual combina com a sua sala e o seu orçamento.',
+    curta: 'LED é a mais barata. QLED dá cores mais vivas. Mini LED controla a luz por zonas, com contraste melhor e potencial de brilho alto, conforme o modelo. OLED tem o preto perfeito, a melhor para filmes no escuro.',
+    visual: 'tecnologias',
+    secoes: [
+      { t: 'LED (LCD): a tela mais comum', h: '<p>Quase toda TV “LED” é uma tela de cristal líquido (LCD) iluminada por trás por LEDs. É a opção mais barata e funciona bem para TV aberta, notícias e uso geral.</p><p><b>Limitação:</b> a luz de fundo vaza, então o preto vira um cinza escuro em sala apagada. Entre LEDs, telas com painel <b>VA</b> têm mais contraste; painéis <b>IPS</b> perdem menos cor quando vistos de lado.</p>' },
+      { t: 'QLED: LED com cores mais vivas', h: '<p>É uma TV LED com uma camada de “pontos quânticos” que deixa as cores mais saturadas e o brilho mais alto. Nomes parecidos de cada marca seguem a mesma ideia.</p><p><b>Impacto prático:</b> imagem mais viva em sala clara. O contraste continua dependendo do painel e do controle de luz.</p>' },
+      { t: 'Mini LED: contraste melhor e potencial de brilho alto', h: '<p>Usa milhares de LEDs minúsculos atrás da tela, divididos em zonas que acendem e apagam separadamente. Assim, partes escuras ficam escuras e partes claras ficam muito claras.</p><p><b>Para quem:</b> salas iluminadas, esportes de dia e HDR. <b>Limitação:</b> pode surgir um leve halo de luz em volta de objetos claros sobre fundo preto.</p>' },
+      { t: 'OLED: cada ponto acende sozinho', h: '<p>Não tem luz de fundo: cada pixel produz a própria luz e pode desligar por completo. O resultado é preto perfeito, contraste máximo e ótimo ângulo de visão.</p><p><b>Para quem:</b> filmes e séries em ambiente escuro, e quem quer a melhor imagem. <b>Limitações:</b> costuma custar mais e, em geral, brilha menos que um bom Mini LED em sala muito clara. Imagens fixas por muitas horas, todos os dias, podem marcar a tela; os modelos atuais têm proteções contra isso.</p>' },
+      { t: 'Qual escolher?', h: '<ul><li><b>Sala clara e uso geral:</b> QLED ou Mini LED.</li><li><b>Filmes no escuro:</b> OLED.</li><li><b>Orçamento apertado:</b> LED com painel VA.</li><li><b>Videogame:</b> qualquer tecnologia com 120 Hz nativos e HDMI 2.1, se for PS5 ou Xbox Series X.</li></ul>' },
+    ],
+    cta: { texto: 'Descobrir a TV certa para mim', href: '/televisores/escolher/' },
+  },
+  {
+    id: 'tv-120-hz-vale-a-pena', cat: 'televisores', titulo: 'Quando vale a pena comprar uma TV de 120 Hz?',
+    resumo: 'O que é taxa de atualização, quem aproveita e como não cair em números de propaganda.',
+    curta: 'Vale para quem joga no PS5, no Xbox Series X ou no PC e para quem vê muito esporte. Para novelas, notícias e streaming, 60 Hz dá conta.',
+    secoes: [
+      { t: 'O que são os Hz da tela', h: '<p>É quantas vezes por segundo a tela atualiza a imagem. Uma TV de 60 Hz mostra até 60 imagens por segundo; uma de 120 Hz, até 120. Mais atualizações deixam movimentos rápidos mais suaves e nítidos.</p>' },
+      { t: 'Quem aproveita', h: '<ul><li><b>Videogames atuais:</b> PS5, Xbox Series X e PC rodam jogos a 120 quadros por segundo. Para isso, a TV precisa de 120 Hz nativos e entrada HDMI 2.1.</li><li><b>Esportes:</b> a bola e a câmera em movimento ficam mais limpas.</li><li><b>Filmes, séries e TV aberta:</b> são produzidos com 24 a 60 quadros por segundo. O ganho é pequeno.</li></ul>' },
+      { t: 'Cuidado com “Hz efetivos”', h: '<p>Termos como “Motion Rate 120”, “120 Hz efetivos” ou “Clear Motion” costumam indicar uma tela de 60 Hz com processamento. Procure na ficha técnica a expressão <b>“taxa de atualização nativa”</b>.</p><p>No registro do Inmetro aparece um campo “Frequência (Hz)”, mas ele se refere à rede elétrica (50/60 Hz), não à tela.</p>' },
+      { t: 'O que mais olhar se você joga', h: '<ul><li><b>HDMI 2.1:</b> necessário para 4K a 120 quadros.</li><li><b>VRR:</b> sincroniza a tela com o videogame e evita “cortes” na imagem.</li><li><b>ALLM (modo jogo automático):</b> reduz o atraso entre o controle e a tela.</li></ul>' },
+    ],
+    cta: { texto: 'Ver que TV combina com meu uso', href: '/televisores/escolher/' },
+  },
+  {
+    id: 'tamanho-ideal-da-tv', cat: 'televisores', titulo: 'Qual o tamanho ideal da TV para a sua sala?',
+    resumo: 'Calcule em segundos o tamanho de tela pela distância do sofá.',
+    curta: 'Multiplique a distância do sofá em metros por 24 para um tamanho confortável e por 33 para uma experiência de cinema. A 2,5 m, de cerca de 60 a 82 polegadas.',
+    calc: 'tv',
+    secoes: [
+      { t: 'De onde vem a conta', h: '<p>Recomendações de cinema e de engenharia de vídeo usam o <b>ângulo de visão</b>: a tela deve ocupar de 30° (confortável) a 40° (imersivo) do seu campo de visão. Convertendo para uma tela 16:9, dá cerca de 24 a 33 polegadas por metro de distância.</p>' },
+      { t: 'E se a TV ficar grande demais?', h: '<p>Muito perto, você precisa mexer a cabeça para acompanhar a cena e passa a perceber defeitos da imagem. Se ficou em dúvida entre dois tamanhos e o orçamento é limitado, um tamanho abaixo com imagem melhor costuma agradar mais.</p>' },
+      { t: 'Resolução importa', h: '<p>Para sentar perto de telas grandes, a TV precisa ser 4K. Em telas até 40 polegadas, Full HD ainda é suficiente na distância normal.</p>' },
+      { t: 'Medidas físicas', h: '<p>As polegadas medem a diagonal. Uma TV de 55" tem cerca de 1,22 m de largura e 0,69 m de altura, sem contar bordas e pés. Confira o espaço do rack e a distância entre os pés no anúncio.</p>' },
+    ],
+    cta: { texto: 'Ver TVs do tamanho certo', href: '/televisores/escolher/' },
+  },
+  {
+    id: '4k-full-hd-ou-8k', cat: 'televisores', titulo: '4K, Full HD ou 8K: qual resolução escolher?',
+    resumo: 'Quando a resolução faz diferença e quando é só número na caixa.',
+    curta: '4K para telas de 43 polegadas ou mais. Full HD só em TVs pequenas. 8K ainda não compensa: quase não há conteúdo e a diferença é difícil de ver em casa.',
+    secoes: [
+      { t: 'O que é resolução', h: '<p>É a quantidade de pontos (pixels) da imagem. Full HD tem cerca de 2 milhões; 4K, cerca de 8 milhões; 8K, cerca de 33 milhões. Mais pixels deixam a imagem nítida mesmo de perto em telas grandes.</p>' },
+      { t: 'Quando 4K faz diferença', h: '<p>Em telas a partir de 43 polegadas e em streaming de boa qualidade. Muitos canais de TV aberta ainda transmitem em resolução menor; a TV amplia a imagem, e a qualidade desse ajuste varia entre modelos.</p>' },
+      { t: 'Por que não 8K', h: '<p>Há pouquíssimo conteúdo em 8K, e a distância normal de um sofá não permite perceber a diferença em relação ao 4K. O dinheiro rende mais em uma tela com melhor contraste e brilho.</p>' },
+      { t: 'Resolução não é qualidade de imagem', h: '<p>Uma TV 4K barata pode ter imagem pior que uma Full HD boa. Contraste, brilho e cores pesam mais na experiência do que o número de pixels.</p>' },
+    ],
+    cta: { texto: 'Encontrar minha TV', href: '/televisores/escolher/' },
+  },
+  {
+    id: 'geladeira-inverter-ou-convencional', cat: 'geladeiras', titulo: 'Geladeira inverter ou convencional: qual a diferença?',
+    resumo: 'O que muda no compressor, no barulho e na conta de luz.',
+    curta: 'O compressor inverter ajusta a velocidade em vez de ligar e desligar. Costuma ser mais silencioso e estável. Mas, para saber qual gasta menos, compare o consumo em kWh/mês da etiqueta.',
+    secoes: [
+      { t: 'Como funciona a convencional', h: '<p>O compressor trabalha em velocidade única: liga até atingir a temperatura e desliga. O ciclo se repete o dia todo.</p>' },
+      { t: 'Como funciona a inverter', h: '<p>O compressor varia a rotação conforme a necessidade. Trabalha mais devagar na maior parte do tempo e acelera quando a porta é aberta ou entram alimentos.</p><p><b>Vantagens comuns:</b> menos ruído, temperatura mais estável e, em geral, menor consumo. <b>Limitações:</b> costuma ser mais cara, e o conserto da placa eletrônica pode custar mais.</p>' },
+      { t: 'O que realmente importa na conta', h: '<p>O consumo medido pelo Inmetro já inclui o efeito do compressor. Uma convencional eficiente pode gastar menos que uma inverter maior ou mal projetada. Por isso, compare os <b>kWh/mês</b> entre modelos do mesmo tipo e tamanho.</p>' },
+    ],
+    cta: { texto: 'Ver as geladeiras que gastam menos', href: '/geladeiras/escolher/' },
+  },
+  {
+    id: 'tamanho-de-geladeira', cat: 'geladeiras', titulo: 'Qual o tamanho de geladeira ideal para a sua família?',
+    resumo: 'Litros por pessoa, tipos de geladeira e o que observar no freezer.',
+    curta: 'Regra prática de mercado: até 300 L para 1 ou 2 pessoas, 300 a 450 L para 3 ou 4, e acima de 450 L para 5 ou mais. Quem congela muito deve preferir duas portas.',
+    secoes: [
+      { t: 'Tamanho por número de pessoas', h: '<table class="mini"><tr><th>Pessoas</th><th>Capacidade</th></tr><tr><td>1 a 2</td><td>200 a 300 L</td></tr><tr><td>3 a 4</td><td>300 a 450 L</td></tr><tr><td>5 ou mais</td><td>acima de 450 L</td></tr></table><p class="tiny muted">Regra prática de mercado, não norma técnica. Quem faz compras grandes ou cozinha muito pode subir uma faixa.</p>' },
+      { t: 'Uma porta, duplex ou inverse', h: '<ul><li><b>Uma porta:</b> mais barata, com um pequeno congelador interno.</li><li><b>Duplex:</b> freezer separado em cima; mais espaço para congelados.</li><li><b>Inverse:</b> freezer embaixo e geladeira na altura dos olhos, mais cômoda para quem abre a parte fria muitas vezes.</li></ul>' },
+      { t: 'Frost free vale a pena?', h: '<p>Para a maioria, sim: não forma gelo e dispensa descongelar. O consumo de cada modelo aparece na etiqueta, então dá para escolher um frost free eficiente.</p>' },
+      { t: 'Freezer: as estrelas', h: '<p>Três estrelas indicam −18 °C ou menos, bom para guardar congelados por meses. Quatro estrelas também congelam alimentos frescos rapidamente.</p>' },
+      { t: 'Falta de energia', h: '<p>O Inmetro mede por quantas horas a geladeira segura a temperatura desligada. Se a luz cai com frequência onde você mora, prefira modelos com mais horas de retenção.</p>' },
+    ],
+    cta: { texto: 'Descobrir minha geladeira', href: '/geladeiras/escolher/' },
+  },
+  {
+    id: 'capacidade-de-lavadora', cat: 'lavadoras', titulo: 'Qual capacidade de lavadora para uma família de quatro pessoas?',
+    resumo: 'Quantos quilos escolher, o que é a capacidade e quando pensar em edredons.',
+    curta: 'Para 3 ou 4 pessoas, de 11 a 14 kg. Se você lava edredom em casa, prefira 12 kg ou mais e confira no manual se o modelo aceita.',
+    secoes: [
+      { t: 'O que significam os quilos', h: '<p>É o peso máximo de roupa seca por lavagem. Uma carga típica de uma família de quatro, com toalhas e lençóis, passa fácil de 8 kg.</p>' },
+      { t: 'Tabela prática', h: '<table class="mini"><tr><th>Pessoas</th><th>Capacidade</th></tr><tr><td>1 a 2</td><td>8 a 11 kg</td></tr><tr><td>3 a 4</td><td>11 a 14 kg</td></tr><tr><td>5 ou mais</td><td>14 kg ou mais</td></tr></table><p class="tiny muted">Regra prática de mercado. Lavar mais vezes por semana permite uma máquina menor.</p>' },
+      { t: 'Capacidade maior gasta mais?', h: '<p>Por ciclo, sim. Mas, se evita lavagens extras, compensa. Para comparar, usamos <b>litros de água por quilo</b> de roupa.</p>' },
+      { t: 'O que o Inmetro mede', h: '<p>Além de água e energia, o Inmetro mede a <b>eficiência de lavagem</b> (quanto a máquina remove de uma sujeira padronizada) e, em parte dos modelos, quanta umidade fica na roupa depois de centrifugar. São os únicos dados oficiais de desempenho e estão nas nossas classificações.</p>' },
+    ],
+    cta: { texto: 'Encontrar a lavadora certa', href: '/lavadoras/escolher/' },
+  },
+  {
+    id: 'abertura-superior-frontal-ou-lava-e-seca', cat: 'lavadoras', titulo: 'Abertura superior, frontal ou lava e seca?',
+    resumo: 'Vantagens e limitações de cada tipo de máquina.',
+    curta: 'Superior é mais barata e mais rápida. Frontal costuma gastar menos água e tratar melhor a roupa, mas demora mais. Lava e seca só compensa para quem não tem onde estender.',
+    secoes: [
+      { t: 'Abertura superior', h: '<p>A mais vendida no Brasil. Ciclos mais curtos, fácil de colocar roupa e geralmente mais barata. Costuma usar mais água por quilo.</p>' },
+      { t: 'Abertura frontal', h: '<p>Lava girando o tambor na horizontal, com menos água. Costuma centrifugar mais forte e tratar melhor os tecidos. Ciclos mais longos e preço maior. Pode ser embutida sob a bancada.</p>' },
+      { t: 'Lava e seca', h: '<p>Faz tudo numa máquina só. A capacidade de secagem costuma ser menor que a de lavagem, e secar gasta muita energia e tempo. Vale para apartamentos sem área de serviço ou varal.</p>' },
+      { t: 'Tanquinho (semiautomática)', h: '<p>Barata e simples, mas exige trabalho manual para enxaguar e torcer. Não comparamos com as automáticas porque o uso é diferente.</p>' },
+    ],
+    cta: { texto: 'Ver qual tipo combina comigo', href: '/lavadoras/escolher/' },
+  },
+  {
+    id: 'ar-condicionado-inverter', cat: 'ar-condicionado', titulo: 'Ar-condicionado inverter: o que é e quando compensa?',
+    resumo: 'Como funciona, quanto economiza e o que mais olhar.',
+    curta: 'O inverter ajusta a potência em vez de ligar e desligar, gasta menos e mantém a temperatura mais estável. Hoje é a escolha certa para quem usa várias horas por dia.',
+    secoes: [
+      { t: 'Como funciona', h: '<p>O compressor muda de velocidade: trabalha forte para gelar e depois reduz para manter a temperatura. O modelo convencional liga e desliga o tempo todo.</p>' },
+      { t: 'O que é IDRS', h: '<p>É o índice de eficiência usado na etiqueta atual do Inmetro: quanto frio o aparelho entrega para cada unidade de energia ao longo de uma estação. Quanto maior, mais eficiente.</p>' },
+      { t: 'Calor extremo', h: '<p>A capacidade cai quando faz muito calor lá fora. O Inmetro mede a capacidade a 35 °C. Em cidades muito quentes, prefira modelos que mantêm mais dessa capacidade.</p>' },
+      { t: 'Instalação conta muito', h: '<p>Tubulação longa, vazamento de gás ou unidade externa mal posicionada derrubam o desempenho. Confira as regras de garantia do fabricante sobre a instalação.</p>' },
+    ],
+    cta: { texto: 'Calcular os BTUs e ver modelos', href: '/ar-condicionado/escolher/' },
+  },
+  {
+    id: 'tamanho-de-micro-ondas', cat: 'micro-ondas', titulo: 'Qual o tamanho de micro-ondas ideal?',
+    resumo: 'Litros, potência e as medidas que a ficha técnica nem sempre deixa claras.',
+    curta: 'Cerca de 20 L para 1 ou 2 pessoas que só esquentam comida; 25 a 32 L para famílias; acima de 30 L para travessas grandes. Confira sempre o diâmetro do prato.',
+    secoes: [
+      { t: 'Litros por uso', h: '<table class="mini"><tr><th>Uso</th><th>Capacidade</th></tr><tr><td>1 ou 2 pessoas, esquentar</td><td>18 a 25 L</td></tr><tr><td>Família</td><td>25 a 32 L</td></tr><tr><td>Travessas grandes</td><td>30 L ou mais</td></tr></table><p class="tiny muted">Regra prática de mercado.</p>' },
+      { t: 'Potência', h: '<p>Mais watts aquecem mais rápido. Para quem cozinha ou descongela muito, faz diferença no dia a dia.</p>' },
+      { t: 'O que conferir no anúncio', h: '<p>Medidas externas, folga para ventilação e o diâmetro do prato giratório. Essas informações não estão no registro do Inmetro.</p>' },
+    ],
+    cta: { texto: 'Ver o micro-ondas certo', href: '/micro-ondas/escolher/' },
+  },
+  {
+    id: 'quando-vale-pagar-mais', cat: null, titulo: 'Quando vale a pena pagar mais por um produto?',
+    resumo: 'Um jeito simples de decidir se o modelo superior compensa.',
+    curta: 'Vale pagar mais quando a diferença resolve algo que você usa todo dia, quando se paga em economia de energia ou água, ou quando evita trocar o produto antes do tempo.',
+    secoes: [
+      { t: '1. O recurso resolve um problema seu?', h: '<p>120 Hz para quem joga, frost free para quem odeia descongelar, lava e seca para quem não tem varal. Se o recurso não muda a sua rotina, não pague por ele.</p>' },
+      { t: '2. A diferença se paga?', h: '<p>Em geladeiras e ar-condicionado, a eficiência pode devolver parte do preço na conta de luz. Nas páginas de cada produto, mostramos quanto o mais eficiente economiza por ano em relação aos demais do mesmo grupo.</p>' },
+      { t: '3. O que você perde ao economizar', h: '<p>Capacidade pequena demais obriga a usar mais vezes; tela pequena demais para a sala frustra. Errar no tamanho costuma sair mais caro do que pagar um pouco a mais.</p>' },
+      { t: '4. Garantia e assistência', h: '<p>Para produtos caros e de uso longo, assistência técnica na sua cidade pesa tanto quanto o preço.</p>' },
+    ],
+    cta: { texto: 'Começar pelo assistente', href: '/#categorias' },
+  },
+  {
+    id: 'como-ler-a-etiqueta-do-inmetro', cat: null, titulo: 'Como ler a etiqueta do Inmetro',
+    resumo: 'O que significam as letras, os números e por que olhar os kWh.',
+    curta: 'A letra resume a eficiência, mas o número de consumo (kWh) é o que compara de verdade dois modelos parecidos. Compare sempre produtos do mesmo tipo e tamanho.',
+    secoes: [
+      { t: 'A letra', h: '<p>A classe A indica os mais eficientes dentro das regras vigentes para aquela categoria. Quando o Inmetro atualiza as regras, a mesma geladeira pode mudar de letra sem mudar nada no aparelho.</p>' },
+      { t: 'O consumo em kWh', h: '<p>Mostra quanta energia o aparelho gasta em condições padronizadas de ensaio. Multiplique pelo preço do kWh da sua conta de luz para ter uma ideia do custo.</p>' },
+      { t: 'Os outros números', h: '<p>Cada categoria tem informações próprias: litros de água nas lavadoras, capacidade em BTU no ar-condicionado, volume nas geladeiras. Usamos esses dados para formar grupos comparáveis.</p>' },
+      { t: 'Etiqueta atual e anterior', h: '<p>Em geladeiras, convivem duas metodologias de medição. Os consumos não são comparáveis entre si, por isso separamos os modelos pela etiqueta.</p>' },
+    ],
+    cta: { texto: 'Ver categorias', href: '/#categorias' },
+  },
+];

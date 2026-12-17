@@ -1,0 +1,533 @@
+{
+"categoria": "tablets",
+"descricao": "Produtos vistos nos catálogos das lojas parceiras.",
+"produtos": [
+{
+"marca": "Xencelabs",
+"modelo_ui": "BPH1212WA",
+"nome_loja": "Mesa Digitalizadora Xencelabs Pen Tablet Medio, Com Caneta, Tela 5.8\", Preto - BPH1212W-A",
+"ean": "0850013593507",
+"imagem": "http://images0.kabum.com.br/produtos/fotos/499110/mesa-digitalizadora-xencelabs-pen-tablet-medio-com-caneta-tela-5-8-preto-bph1212w-a_1714399771_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Huion",
+"modelo_ui": "KT2201",
+"nome_loja": "Mesa Digitalizadora Huion Kamvas Slate 22\", Tela Full HD, Função Tablet Android, Wi-Fi e Bluetooth - KT2201",
+"ean": "6930444805340",
+"imagem": "http://images3.kabum.com.br/produtos/fotos/504953/mesa-digitalizadora-com-tela-huion-kamvas-slate-22-com-caneta-pw500-21-5-bluetooth-kt2201_1713905079_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Apple",
+"modelo_ui": "MX2D3AMA",
+"nome_loja": "Caneta Apple Pencil Pro, iPadOS 17.5 ou posterior, Bluetooth, Branco - MX2D3AM/A",
+"ean": "195949573040",
+"imagem": "http://images5.kabum.com.br/produtos/fotos/581385/caneta-apple-pencil-pro_1715775987_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Apple",
+"modelo_ui": "MD4D4BZA",
+"nome_loja": "iPad Apple 11\" A16, Wi-Fi, 128GB, Câmera 12MP, Amarelo - MD4D4BZ/A",
+"ean": "195950086591",
+"imagem": "http://images4.kabum.com.br/produtos/fotos/726364/ipad-apple-11-a16-wi-fi-128gb-camera-12mp-amarelo-md4d4bz-a_1741954943_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Apple",
+"modelo_ui": "MD4E4BZA",
+"nome_loja": "iPad Apple 11\" A16, Wi-Fi, 128GB, Câmera 12MP, Rosa - MD4E4BZ/A",
+"ean": "195950086829",
+"imagem": "http://images5.kabum.com.br/produtos/fotos/726365/ipad-apple-11-a16-wi-fi-128gb-camera-12mp-rosa-md4e4bz-a_1741955072_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Apple",
+"modelo_ui": "MD4P4BZA",
+"nome_loja": "iPad Apple 11\" A16, Wi-Fi, 256GB, Câmera 12MP, Rosa - MD4P4BZ/A",
+"ean": "195950087741",
+"imagem": "http://images9.kabum.com.br/produtos/fotos/726369/ipad-apple-11-a16-wi-fi-256gb-camera-12mp-rosa-md4p4bz-a_1741956981_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Apple",
+"modelo_ui": "MD4Q4BZA",
+"nome_loja": "iPad Apple 11\" A16, Wi-Fi, 512GB, Chip A16, Câmera 12MP, iPadOS 18, Prateado - MD4Q4BZ/A",
+"ean": "195950087970",
+"imagem": "http://images0.kabum.com.br/produtos/fotos/726370/ipad-apple-11-a16-wi-fi-512gb-camera-12mp-prateado-md4q4bz-a_1742208490_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Apple",
+"modelo_ui": "MD4Y4BZA",
+"nome_loja": "iPad Apple 11\" A16, Wi-Fi, 512GB, Chip A16, Câmera 12MP, iPadOS 18, Azul - MD4Y4BZ/A",
+"ean": "195950088205",
+"imagem": "http://images1.kabum.com.br/produtos/fotos/726371/ipad-apple-11-a16-wi-fi-512gb-camera-12mp-azul-md4y4bz-a_1742208670_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Apple",
+"modelo_ui": "MD5A4BZA",
+"nome_loja": "iPad Apple 11\" A16, Wi-Fi, 512GB, Câmera 12MP, Amarelo - MD5A4BZ/A",
+"ean": "195950088434",
+"imagem": "http://images2.kabum.com.br/produtos/fotos/726372/ipad-apple-11-a16-wi-fi-512gb-camera-12mp-amarelo-md5a4bz-a_1742208946_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Apple",
+"modelo_ui": "MD5C4BZA",
+"nome_loja": "iPad Apple 11\"\" A16, Wi-Fi, 512GB, Câmera 12MP, Rosa - MD5C4BZ/A",
+"ean": "195950088663",
+"imagem": "http://images3.kabum.com.br/produtos/fotos/726373/ipad-apple-11-a16-wi-fi-512gb-camera-12mp-rosa-md5c4bz-a_1742209028_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Apple",
+"modelo_ui": "MCNL4BZA",
+"nome_loja": "iPad Air Apple 13\" 128 GB, Chip M3, Wi-Fi, Câmera Traseira 12MP, Roxo - MCNL4BZ/A",
+"ean": "195949975936",
+"imagem": "http://images6.kabum.com.br/produtos/fotos/726616/ipad-air-apple-13-128-gb-chip-m3-wi-fi-camera-traseira-12mp-roxo-mcnl4bz-a_1742297530_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "XP-Pen",
+"modelo_ui": "ACK08A",
+"nome_loja": "Teclado Magnético Xp-pen, para Tablet Magic Drawing Pad, ANSI US, Preto - ACK08-A",
+"ean": "850052635671",
+"imagem": "http://images1.kabum.com.br/produtos/fotos/882201/teclado-magnetico-xp-pen-para-tablet-magic-drawing-pad-ansi-us-preto-ack08-a_1751923346_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Apple",
+"modelo_ui": "MH304BZA",
+"nome_loja": "iPad Air Apple 11\" 128 GB, Chip M4, Wi-Fi, Câmera Traseira 12 MP, Cinza-espacial - MH304BZ/A",
+"ean": "195950823479",
+"imagem": "http://images0.kabum.com.br/produtos/fotos/1012730/ipad-air-apple-11-128-gb-chip-m4-wi-fi-camera-traseira-12-mp-cinza-espacial-mh304bz-a_1772719152_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Apple",
+"modelo_ui": "MH344BZA",
+"nome_loja": "iPad Air Apple 11\" 128 GB, Chip M4, Wi-Fi, Câmera Traseira 12 MP, Roxo - MH344BZ/A",
+"ean": "195950824162",
+"imagem": "http://images3.kabum.com.br/produtos/fotos/1012733/ipad-air-apple-11-128-gb-chip-m4-wi-fi-camera-traseira-12-mp-roxo-mh344bz-a_1772722068_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Apple",
+"modelo_ui": "MDWQ4BZA",
+"nome_loja": "iPad Pro de 11\" Chip M5, Wi-Fi, 1TB, Câmera 12MP. Vidro Convencional, Prateado - MDWQ4BZ/A",
+"ean": "195950396416",
+"imagem": "http://images6.kabum.com.br/produtos/fotos/946426/ipad-pro-de-11-chip-m5-wi-fi-1tb-camera-12mp-vidro-convencional-prateado-mdwq4bz-a_1761743314_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Apple",
+"modelo_ui": "MDWP4BZA",
+"nome_loja": "iPad Pro de 11\" Chip M5, Wi-Fi, 1TB, Câmera 12MP. Vidro Convencional, Preto-espacial - MDWP4BZ/A",
+"ean": "195950396195",
+"imagem": "http://images7.kabum.com.br/produtos/fotos/946427/ipad-pro-de-11-chip-m5-wi-fi-1tb-camera-12mp-vidro-convencional-preto-espacial-mdwp4bz-a_1761743612_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Apple",
+"modelo_ui": "MDWT4BZA",
+"nome_loja": "iPad Pro de 11\" Chip M5, Wi-Fi, 1TB, Câmera 12MP. Vidro Nano-Texture, Prateado - MDWT4BZ/A",
+"ean": "195950396850",
+"imagem": "http://images8.kabum.com.br/produtos/fotos/946428/ipad-pro-de-11-chip-m5-wi-fi-1tb-camera-12mp-vidro-nano-texture-prateado-mdwt4bz-a_1761743947_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Apple",
+"modelo_ui": "MDWR4BZA",
+"nome_loja": "iPad Pro de 11\" Chip M5, Wi-Fi, 1TB, Câmera 12MP. Vidro Nano-Texture, Preto-espacial - MDWR4BZ/A",
+"ean": "195950396638",
+"imagem": "http://images9.kabum.com.br/produtos/fotos/946429/ipad-pro-de-11-chip-m5-wi-fi-1tb-camera-12mp-vidro-nano-texture-preto-espacial-mdwr4bz-a_1761745238_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Apple",
+"modelo_ui": "MDWV4BZA",
+"nome_loja": "iPad Pro de 11\" Chip M5, Wi-Fi, 2TB, Câmera 12MP. Vidro Convencional, Prateado - MDWV4BZ/A",
+"ean": "195950397291",
+"imagem": "http://images0.kabum.com.br/produtos/fotos/946430/ipad-pro-de-11-chip-m5-wi-fi-2tb-camera-12mp-vidro-convencional-prateado-mdwv4bz-a_1761745571_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Apple",
+"modelo_ui": "MDWU4BZA",
+"nome_loja": "iPad Pro de 11\" Chip M5, Wi-Fi, 2TB, Câmera 12MP. Vidro Convencional, Preto-espacial - MDWU4BZ/A",
+"ean": "195950397079",
+"imagem": "http://images3.kabum.com.br/produtos/fotos/946433/ipad-pro-de-11-chip-m5-wi-fi-2tb-camera-12mp-vidro-convencional-preto-espacial-mdwu4bz-a_1761745754_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Apple",
+"modelo_ui": "MDWX4BZA",
+"nome_loja": "iPad Pro de 11\" Chip M5, Wi-Fi, 2TB, Câmera 12MP. Vidro Nano-Texture, Prateado - MDWX4BZ/A",
+"ean": "195950397734",
+"imagem": "http://images4.kabum.com.br/produtos/fotos/946434/ipad-pro-de-11-chip-m5-wi-fi-2tb-camera-12mp-vidro-nano-texture-prateado-mdwx4bz-a_1761746159_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Apple",
+"modelo_ui": "MDWW4BZA",
+"nome_loja": "iPad Pro de 11\" Chip M5, Wi-Fi, 2TB, Câmera 12MP. Vidro Nano-Texture, Preto-espacial - MDWW4BZ/A",
+"ean": "195950397512",
+"imagem": "http://images5.kabum.com.br/produtos/fotos/946435/ipad-pro-de-11-chip-m5-wi-fi-2tb-camera-12mp-vidro-nano-texture-preto-espacial-mdww4bz-a_1761747514_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Apple",
+"modelo_ui": "MDYT4BZA",
+"nome_loja": "iPad Pro de 13\"\" Chip M5, Wi-Fi, 2TB, Câmera 12MP. Vidro Convencional, Preto-espacial - MDYT4BZ/A",
+"ean": "195950399752",
+"imagem": "http://images6.kabum.com.br/produtos/fotos/946456/ipad-pro-de-13-chip-m5-wi-fi-2tb-camera-12mp-vidro-convencional-preto-espacial-mdyt4bz-a_1761845879_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Apple",
+"modelo_ui": "MDYW4BZA",
+"nome_loja": "iPad Pro de 13\" Chip M5, Wi-Fi, 2TB, Câmera 12MP. Vidro Nano-Texture, Prateado - MDYW4BZ/A",
+"ean": "195950400410",
+"imagem": "http://images7.kabum.com.br/produtos/fotos/946457/ipad-pro-de-13-chip-m5-wi-fi-2tb-camera-12mp-vidro-nano-texture-prateado-mdyw4bz-a_1761846591_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Apple",
+"modelo_ui": "MDYV4BZA",
+"nome_loja": "iPad Pro de 13\" Chip M5, Wi-Fi, 2TB, Câmera 12MP. Vidro Nano-Texture, Preto-espacial - MDYV4BZ/A",
+"ean": "195950400199",
+"imagem": "http://images8.kabum.com.br/produtos/fotos/946458/ipad-pro-de-13-chip-m5-wi-fi-2tb-camera-12mp-vidro-nano-texture-preto-espacial-mdyv4bz-a_1761848429_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Lenovo",
+"modelo_ui": "ZAHD0824BR",
+"nome_loja": "Tablet Lenovo Idea Tab Pro, 8GB RAM, 128GB, 13\" 3.5K 144Hz, Android 16, Wi-Fi, Caneta + Teclado - ZAHD0824BR",
+"ean": "199275592416",
+"imagem": "http://images8.kabum.com.br/produtos/fotos/1075018/tablet-lenovo-idea-tab-pro-8gb-ram-128gb-13-3-5k-144hz-android-16-wi-fi-caneta-teclado-zahd0824br_1793821180_g.jpg",
+"lojas": [
+"Kabum"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Soldiers Nutrition",
+"modelo_ui": "1468974403",
+"nome_loja": "Kit Femme Burn 90 Tabletes + Thermo Dark 60 Cápsulas",
+"ean": "7892198549248",
+"imagem": "https://cdn.shopify.com/s/files/1/0787/8397/1577/files/KitFemmeBurn90Tablets_ThermoDark60Capsulas.png?v=1786710786",
+"lojas": [
+"Soldiers Nutrition"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Soldiers Nutrition",
+"modelo_ui": "14601388974",
+"nome_loja": "Kit Multivitamínico Íntera Glow 30 Cáps + Femme Burn 90 Tabletes",
+"ean": "",
+"imagem": "https://cdn.shopify.com/s/files/1/0787/8397/1577/files/KitMultivitaminicoCabeloseUnhas30Caps_FemmeBurn90Tabletes_2.png?v=1786986397",
+"lojas": [
+"Soldiers Nutrition"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Soldiers Nutrition",
+"modelo_ui": "14611386974",
+"nome_loja": "Kit AZ Mulher 60 Cáps + Femme Burn 90 Tabletes",
+"ean": "",
+"imagem": "https://cdn.shopify.com/s/files/1/0787/8397/1577/files/KitAZMulher60Caps_FemmeBurn90Tabletes_2.png?v=1787244868",
+"lojas": [
+"Soldiers Nutrition"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Soldiers Nutrition",
+"modelo_ui": "14691392974",
+"nome_loja": "Kit Colágeno Tipo II 30 Cáps + Femme Burn 90 Tabletes",
+"ean": "7896700458295",
+"imagem": "https://cdn.shopify.com/s/files/1/0787/8397/1577/files/KitColagenoTipoII30Caps_FemmeBurn90Tabletes.png?v=1786986214",
+"lojas": [
+"Soldiers Nutrition"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+},
+{
+"marca": "Soldiers Nutrition",
+"modelo_ui": "1471667669974",
+"nome_loja": "Kit Femme Burn 90 Tabletes + Coqueteleira Slim Pink 600ml",
+"ean": "7897991826886",
+"imagem": "https://cdn.shopify.com/s/files/1/0787/8397/1577/files/KitFemmeBurn90Tabletes_CoqueteleiraSlimPink600ml.png?v=1786735540",
+"lojas": [
+"Soldiers Nutrition"
+],
+"fonte": {
+"id": "ofertas-awin",
+"nome": "Feeds de produtos das lojas parceiras (Awin)",
+"url": "https://www.awin.com/br",
+"coletado_em": "2026-12-17",
+"metodo": "catálogo das lojas, sem verificação técnica"
+}
+}
+]
+}
