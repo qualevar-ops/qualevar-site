@@ -1,15 +1,15 @@
 # Saúde do site
 
-Atualizado em 2026-12-17T23:39:51.877Z
+Atualizado em 2026-12-18T01:39:42.864Z
 
-- Mudanças que afetam o site desde o último build: 6 (ex.: content/social/2026-12-16-ar-nome-da-linha/meta.json, content/social/2026-12-16-reel-ar-inverter/meta.json, content/social/2026-12-17-recursos-que-nao-precisa/meta.json)
-- Builds no mês (estimativa por commits sem marca): 4 de 500
+- Mudanças que afetam o site desde o último build: 0
+- Builds no mês (estimativa por commits sem marca): 5 de 500
 - versao.json: HTTP 200, commit 03d2a60, gerado em 2026-12-17T19:49:07.636Z
-- Último commit publicável: 0ea010b (2026-12-17T22:13:43Z) — ainda não no ar (86 min)
+- Último commit publicável: 299f8ad (2026-12-17T23:39:52Z) — ainda não no ar (120 min)
 - MIDIA_TOKEN: não configurado (a mídia segue pelo envio manual registrado em MIDIA-PENDENTE.md)
-- Janelas de publicação hoje: 4 vencidas, 1 sem execução do kits (12h BRT)
-- Publicação disparada (lote)
+- Janelas de publicação hoje: 0 vencidas, 0 sem execução do kits
+- Publicação disparada (retentativa)
 
 ## Alertas
 
-- Janela de publicação das 12h (Brasília) sem execução do workflow kits: agendador externo e agendamento do GitHub falharam.
+- Site desatualizado: 299f8ad está há 120 min sem aparecer em https://qualevar.com.br/versao.json. Verifique o painel do Cloudflare Pages (build falhou, limite atingido ou integração desconectada).
